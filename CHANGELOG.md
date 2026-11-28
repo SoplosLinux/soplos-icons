@@ -17,6 +17,8 @@ All notable changes to Soplos Icons are documented in this file.
 - App systemsettings and preferences-system icons
 - Many symbolic icons
 - App System monitor icons
+- App thunar
+- App xfce-appfinder
 - Places folder-appimages, folder-kernel_build and folder-mega and folder-soplos
 - Actions application-menu 
 
