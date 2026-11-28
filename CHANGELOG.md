@@ -10,11 +10,13 @@ All notable changes to Soplos Icons are documented in this file.
 - Trash full with paper around it
 - Desktop icons with Soplos wallpaper
 - Many symbolic icons modified
+- Sound mimetypes improved
 
 ### Added
 
 - systemsettings and preferences-system icons
 - Many symbolic icons added
+- System monitor icons added
 
 ## [1.0.0-1] - 2026-11-27
 
