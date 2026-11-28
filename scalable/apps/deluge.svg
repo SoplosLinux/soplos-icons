@@ -1,22 +1,60 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Soplos Modern - file sharing">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    
+    <linearGradient id="dropSoplos" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffb800" />
+      <stop offset="52%" stop-color="#ff7a00" />
+      <stop offset="100%" stop-color="#e03e14" />
+    </linearGradient>
 
- <defs>
-   <linearGradient id="gold" x1=".1" y1="0" x2=".92" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffde3a"/><stop offset=".37" stop-color="#ffb800"/><stop offset=".72" stop-color="#ff9100"/><stop offset="1" stop-color="#fa5b07"/></linearGradient>
-   <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffc313"/><stop offset=".48" stop-color="#ff8500"/><stop offset="1" stop-color="#f34c15"/></linearGradient>
-   <linearGradient id="fire" x1=".2" y1="0" x2=".7" y2="1"><stop stop-color="#ffe100"/><stop offset=".43" stop-color="#ff8b08"/><stop offset=".8" stop-color="#f84d25"/><stop offset="1" stop-color="#e82058"/></linearGradient>
-   <linearGradient id="red" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#ffb350"/><stop offset=".5" stop-color="#ff5e21"/><stop offset="1" stop-color="#e52544"/></linearGradient>
-   <linearGradient id="metal" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#fcfdff"/><stop offset=".38" stop-color="#e5e8ec"/><stop offset=".75" stop-color="#aeb4c0"/><stop offset="1" stop-color="#737b89"/></linearGradient>
-   <linearGradient id="light" x1=".1" y1="0" x2=".8" y2="1"><stop stop-color="#ffffff"/><stop offset=".48" stop-color="#e9ebef"/><stop offset="1" stop-color="#b5bac4"/></linearGradient>
-   <linearGradient id="dark" x1=".2" y1="0" x2=".7" y2="1"><stop stop-color="#858b96"/><stop offset=".23" stop-color="#4b525e"/><stop offset=".65" stop-color="#313744"/><stop offset="1" stop-color="#1f242e"/></linearGradient>
-   <linearGradient id="panel" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#444a55"/><stop offset="1" stop-color="#191d25"/></linearGradient>
-   <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b6bbc4"/><stop offset=".23" stop-color="#5e6571"/><stop offset="1" stop-color="#20242d"/></linearGradient>
-   <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7ed74d"/><stop offset="1" stop-color="#1f8b36"/></linearGradient>
-   <linearGradient id="screen" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#f7a42a"/><stop offset=".58" stop-color="#fa6427"/><stop offset="1" stop-color="#e9274c"/></linearGradient>
-   <linearGradient id="azure" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8895a9"/><stop offset=".6" stop-color="#464e61"/><stop offset="1" stop-color="#2a303c"/></linearGradient>
-   <filter id="shadow" x="-20%" y="-20%" width="150%" height="160%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/><feOffset dy="3"/><feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-   <filter id="softshadow" x="-15%" y="-15%" width="140%" height="150%"><feGaussianBlur in="SourceAlpha" stdDeviation="1.5"/><feOffset dy="2"/><feComponentTransfer><feFuncA type="linear" slope=".25"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- </defs>
+    
+    <linearGradient id="waterWaveSoplos" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe066" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#b91c1c" stop-opacity="0.14" />
+    </linearGradient>
 
-<g><g><rect x="14" y="24" width="100" height="86" rx="10" fill="url(#light)" /><rect x="24" y="36" width="80" height="58" rx="6" fill="url(#dark)" /><rect x="44" y="67" width="40" height="34" rx="3" fill="#323844" /><rect x="45" y="92" width="5" height="11" rx="1" fill="url(#gold)" /><rect x="54" y="92" width="5" height="11" rx="1" fill="url(#gold)" /><rect x="63" y="92" width="5" height="11" rx="1" fill="url(#gold)" /><rect x="72" y="92" width="5" height="11" rx="1" fill="url(#gold)" /><rect x="81" y="92" width="5" height="11" rx="1" fill="url(#gold)" /></g></g>
+    
+    <linearGradient id="rimGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5a6370" />
+      <stop offset="100%" stop-color="#373d47" />
+    </linearGradient>
+
+    
+    <filter id="dropShadow" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="1.8" stdDeviation="1.3" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+
+  <g filter="url(#dropShadow)" stroke-linejoin="round" stroke-linecap="round">
+    
+    <path fill="url(#dropSoplos)" stroke="url(#rimGrad)" stroke-width="1.4" d="
+      M 32 7
+      C 32 7 13 27.5 13 40.5
+      C 13 51.0 21.5 58 32 58
+      C 42.5 58 51 51.0 51 40.5
+      C 51 27.5 32 7 32 7
+      Z" />
+
+    
+    <path fill="url(#waterWaveSoplos)" d="
+      M 14.3 38.5
+      C 21.5 34.5 29.0 42.5 37.5 39.5
+      C 42.8 37.6 46.8 35.0 49.7 36.2
+      C 50.2 37.6 50.3 39.1 50.3 40.5
+      C 50.3 50.5 42.1 57.3 32 57.3
+      C 21.9 57.3 13.7 50.5 13.7 40.5
+      C 13.7 39.8 13.9 39.1 14.3 38.5
+      Z" />
+
+    
+    <path fill="none" stroke="#ffffff" stroke-width="2.6" stroke-opacity="0.55" d="
+      M 21.5 27.5
+      C 18.8 32.2 17.8 36.8 18.4 41.5" />
+
+    
+    <g fill="#ffffff" fill-opacity="0.94">
+      <rect x="29.8" y="29" width="4.4" height="11" rx="1.4" />
+      <polygon points="24.5,38.5 39.5,38.5 32,47" />
+    </g>
+  </g>
 </svg>
