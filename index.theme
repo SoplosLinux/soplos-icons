@@ -74,12 +74,33 @@ MinSize=16
 MaxSize=512
 Context=Emblems
 
+[symbolic/apps]
+Size=16
+Type=Scalable
+MinSize=8
+MaxSize=64
+Context=Applications
+
 [symbolic/places]
 Size=16
 Type=Scalable
 MinSize=8
 MaxSize=64
 Context=Places
+
+[symbolic/devices]
+Size=16
+Type=Scalable
+MinSize=8
+MaxSize=64
+Context=Devices
+
+[symbolic/categories]
+Size=16
+Type=Scalable
+MinSize=8
+MaxSize=64
+Context=Categories
 
 [symbolic/actions]
 Size=16

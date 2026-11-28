@@ -6,12 +6,15 @@ All notable changes to Soplos Icons are documented in this file.
 
 ### Fixed
 
-- empty folders with orange corner
+- Empty folders with orange corner
 - Trash full with paper around it
+- Desktop icons with Soplos wallpaper
+- Many symbolic icons modified
 
 ### Added
 
 - systemsettings and preferences-system icons
+- Many symbolic icons added
 
 ## [1.0.0-1] - 2026-11-27
 

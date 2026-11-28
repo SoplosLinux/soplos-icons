@@ -1,19 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <defs>
-    <style id="current-color-scheme" type="text/css">
-      .ColorScheme-Text {
-        color: #252527;
-      }
-    </style>
-    <linearGradient id="batCautionGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#ffc313" />
-      <stop offset="100%" stop-color="#ff7d2e" />
-    </linearGradient>
-  </defs>
-
-  <g class="ColorScheme-Text">
-    <rect x="6" y="16" width="48" height="32" rx="8" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2.6" />
-    <rect x="55.5" y="25.5" width="3.5" height="13" rx="1.75" fill="currentColor" fill-opacity="0.72" />
-    <rect x="10.5" y="20.5" width="11" height="23" rx="4.5" fill="url(#batCautionGrad)" />
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 0 16 16" width="16px">
+    <defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#252527; } .ColorScheme-PositiveText { color:#26834a; } .ColorScheme-NeutralText { color:#a45b00; } .ColorScheme-NegativeText { color:#c42b35; }</style></defs><path d="m 7 0 c -1 0 -1 1 -1 1 v 1 h -1 s -0.707031 -0.015625 -1.449219 0.355469 c -0.738281 0.371093 -1.550781 1.3125 -1.550781 2.644531 v 8 s -0.015625 0.707031 0.355469 1.449219 c 0.371093 0.738281 1.3125 1.550781 2.644531 1.550781 h 2 v -2 h -2 c -0.554688 0 -1 -0.445312 -1 -1 v -8 c 0 -0.554688 0.445312 -1 1 -1 h 6 c 0.554688 0 1 0.445312 1 1 v 2 h 2 v -2 c 0 -1.332031 -0.8125 -2.273438 -1.550781 -2.644531 c -0.742188 -0.371094 -1.449219 -0.355469 -1.449219 -0.355469 h -1 v -1 c 0 -1 -1 -1 -1 -1 z m 0 0" fill="currentColor" class="ColorScheme-Text"/>
+    <path class="error ColorScheme-NegativeText error" d="m 5 12 v 1 h 2 v -1 z m 0 0" fill="currentColor"/>
+    <path class="warning ColorScheme-NeutralText warning" d="m 9.5 8 c -0.832031 0 -1.5 0.667969 -1.5 1.5 v 5 c 0 0.832031 0.667969 1.5 1.5 1.5 h 5 c 0.832031 0 1.5 -0.667969 1.5 -1.5 v -5 c 0 -0.832031 -0.667969 -1.5 -1.5 -1.5 z m 1.5 1 h 2 v 2.5 s 0 0.5 -0.5 0.5 h -1 c -0.5 0 -0.5 -0.5 -0.5 -0.5 z m 0.5 4 h 1 c 0.277344 0 0.5 0.222656 0.5 0.5 v 1 c 0 0.277344 -0.222656 0.5 -0.5 0.5 h -1 c -0.277344 0 -0.5 -0.222656 -0.5 -0.5 v -1 c 0 -0.277344 0.222656 -0.5 0.5 -0.5 z m 0 0" fill="currentColor"/>
 </svg>
