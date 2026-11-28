@@ -1,24 +1,56 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Soplos Modern - libreoffice writer">
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Soplos Linux - book">
+<defs>
+   <linearGradient id="soplosCover" x1=".1" y1="0" x2=".92" y2="1">
+     <stop offset="0%" stop-color="#ffd938" />
+     <stop offset="38%" stop-color="#ff9900" />
+     <stop offset="76%" stop-color="#f54d1b" />
+     <stop offset="100%" stop-color="#d92248" />
+   </linearGradient>
+   <linearGradient id="soplosSpine" x1="0" y1="0" x2="0" y2="1">
+     <stop offset="0%" stop-color="#68707e" />
+     <stop offset="55%" stop-color="#3c4350" />
+     <stop offset="100%" stop-color="#222731" />
+   </linearGradient>
+   <linearGradient id="soplosPages" x1="0" y1="0" x2="1" y2="0">
+     <stop offset="0%" stop-color="#d8dde6" />
+     <stop offset="45%" stop-color="#f4f6f9" />
+     <stop offset="100%" stop-color="#ffffff" />
+   </linearGradient>
+   <linearGradient id="soplosRim" x1=".15" y1="0" x2=".85" y2="1">
+     <stop offset="0%" stop-color="#fff078" />
+     <stop offset="50%" stop-color="#ff9e1b" />
+     <stop offset="100%" stop-color="#b81d3d" />
+   </linearGradient>
+   <filter id="shadow" x="-20%" y="-20%" width="150%" height="160%">
+     <feGaussianBlur in="SourceAlpha" stdDeviation="2.4" />
+     <feOffset dy="3" />
+     <feComponentTransfer><feFuncA type="linear" slope=".28" /></feComponentTransfer>
+     <feMerge><feMergeNode /><feMergeNode in="SourceGraphic" /></feMerge>
+   </filter>
+   <filter id="softshadow" x="-15%" y="-15%" width="130%" height="130%">
+     <feGaussianBlur in="SourceAlpha" stdDeviation="1.4" />
+     <feOffset dy="1.8" />
+     <feComponentTransfer><feFuncA type="linear" slope=".24" /></feComponentTransfer>
+     <feMerge><feMergeNode /><feMergeNode in="SourceGraphic" /></feMerge>
+   </filter>
+</defs>
 
- <defs>
-   <linearGradient id="gold" x1=".1" y1="0" x2=".92" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffde3a"/><stop offset=".37" stop-color="#ffb800"/><stop offset=".72" stop-color="#ff9100"/><stop offset="1" stop-color="#fa5b07"/></linearGradient>
-   <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffc313"/><stop offset=".48" stop-color="#ff8500"/><stop offset="1" stop-color="#f34c15"/></linearGradient>
-   <linearGradient id="fire" x1=".2" y1="0" x2=".7" y2="1"><stop stop-color="#ffe100"/><stop offset=".43" stop-color="#ff8b08"/><stop offset=".8" stop-color="#f84d25"/><stop offset="1" stop-color="#e82058"/></linearGradient>
-   <linearGradient id="red" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#ffb350"/><stop offset=".5" stop-color="#ff5e21"/><stop offset="1" stop-color="#e52544"/></linearGradient>
-   <linearGradient id="metal" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#fcfdff"/><stop offset=".38" stop-color="#e5e8ec"/><stop offset=".75" stop-color="#aeb4c0"/><stop offset="1" stop-color="#737b89"/></linearGradient>
-   <linearGradient id="light" x1=".1" y1="0" x2=".8" y2="1"><stop stop-color="#ffffff"/><stop offset=".48" stop-color="#e9ebef"/><stop offset="1" stop-color="#b5bac4"/></linearGradient>
-   <linearGradient id="dark" x1=".2" y1="0" x2=".7" y2="1"><stop stop-color="#858b96"/><stop offset=".23" stop-color="#4b525e"/><stop offset=".65" stop-color="#313744"/><stop offset="1" stop-color="#1f242e"/></linearGradient>
-   <linearGradient id="panel" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#444a55"/><stop offset="1" stop-color="#191d25"/></linearGradient>
-   <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b6bbc4"/><stop offset=".23" stop-color="#5e6571"/><stop offset="1" stop-color="#20242d"/></linearGradient>
-   <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7ed74d"/><stop offset="1" stop-color="#1f8b36"/></linearGradient>
-   <linearGradient id="screen" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#f7a42a"/><stop offset=".58" stop-color="#fa6427"/><stop offset="1" stop-color="#e9274c"/></linearGradient>
-   <linearGradient id="azure" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8895a9"/><stop offset=".6" stop-color="#464e61"/><stop offset="1" stop-color="#2a303c"/></linearGradient>
-   <filter id="shadow" x="-20%" y="-20%" width="150%" height="160%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/><feOffset dy="3"/><feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-   <filter id="softshadow" x="-15%" y="-15%" width="140%" height="150%"><feGaussianBlur in="SourceAlpha" stdDeviation="1.5"/><feOffset dy="2"/><feComponentTransfer><feFuncA type="linear" slope=".25"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- </defs>
+<g filter="url(#shadow)">
+  
+  <path d="M 93 8 H 105 C 114.2 8 121.6 15.4 121.6 24.6 V 106.9 C 121.6 116.1 114.2 123.5 105 123.5 H 80.7 V 8 Z" fill="url(#soplosPages)" stroke="#9aa2b1" stroke-width="1.2" />
 
-<g><g><path d="M29 12H78L106 40V107Q106 116 97 116H29Q22 116 22 108V20Q22 12 29 12Z" fill="url(#light)" stroke="#bbc0c7" stroke-width="1"/>
-        <path d="M78 12V39H106" fill="url(#orange)"/>
-        <path d="M78 12 106 40H83Q78 39 78 34Z" fill="#ffe3a0" opacity=".5"/><path d="M37 59H88M37 72H88M37 85H80M37 98H70" fill="none" stroke="#66717d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+  
+  <path d="M 64 8.4 L 105.9 4.2 C 111.8 3.6 114.4 6.8 114.4 13.2 L 114.2 117.5 C 114.1 124.6 111 128.3 104.8 128.6 L 64.5 123.6 L 22.8 123.5 C 13.8 123.5 6.1 116.4 6.2 106.9 C 6.2 106.9 6 111.8 6 24.8 C 6 15.7 13.5 8.2 22.6 8.2 Z" fill="url(#soplosCover)" stroke="url(#soplosRim)" stroke-width="1.4" />
+
+  
+  <path d="M 114.2 115.3 C 114.1 122.4 111 126.1 104.8 126.4 L 64 121.4 V 6.3 L 105.9 2.1 C 111.8 1.5 114.4 4.7 114.4 11.1 Z" fill="#1f242e" opacity="0.16" />
+
+  
+  <path d="M 16 22 C 26 12 45 9 62 9.5 V 17 C 43 16.5 27 20 16 29 Z" fill="#ffffff" opacity="0.22" />
+</g>
+
+
+<g filter="url(#softshadow)" transform="matrix(2.6667 0 0 2.6667 0 0)">
+  <path d="m11.55 33.655c-.011-5.353 7.731-20.818 11.336-20.894 1.802-.044 4.503 3.381 6.772 7.806 2.273 4.423 4.115 9.852 4.202 13.817 0 0-8.722-17.038-10.897-17.085-2.212-.061-8.229 12.001-7.511 13.341.701 1.311 13.66-2.912 13.66-2.912-.28.428-8.74 6.024-15.084 7.339-.959-.04-2.397 0-2.477-1.413" fill="#252c38" />
+</g>
 </svg>

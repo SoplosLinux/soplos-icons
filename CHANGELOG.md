@@ -10,6 +10,7 @@ All notable changes to Soplos Icons are documented in this file.
 - Trash full with paper around it
 - Desktop icons with Soplos wallpaper
 - Many symbolic icons modified
+- Many apps icons modified
 - Sound mimetypes improved
 
 ### Added
