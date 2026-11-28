@@ -17,6 +17,7 @@ All notable changes to Soplos Icons are documented in this file.
 - systemsettings and preferences-system icons
 - Many symbolic icons added
 - System monitor icons added
+- folder-appimages, folder-kernel_build, folder-mega and folder-soplos
 
 ## [1.0.0-1] - 2026-11-27
 
