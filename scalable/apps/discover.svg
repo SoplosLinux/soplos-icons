@@ -1,25 +1,73 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Soplos Modern - system software install">
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Soplos Linux - app-store">
+<defs>
+   <linearGradient id="bagBody" x1=".12" y1="0" x2=".88" y2="1">
+     <stop offset="0%" stop-color="#4b525e" />
+     <stop offset="55%" stop-color="#2c323d" />
+     <stop offset="100%" stop-color="#191d25" />
+   </linearGradient>
+   <linearGradient id="bagTop" x1="0" y1="0" x2="0" y2="1">
+     <stop offset="0%" stop-color="#68707e" />
+     <stop offset="100%" stop-color="#3c4350" />
+   </linearGradient>
+   <linearGradient id="bagFold" x1="0" y1="0" x2="1" y2="0">
+     <stop offset="0%" stop-color="#858b96" />
+     <stop offset="100%" stop-color="#535a65" />
+   </linearGradient>
+   <linearGradient id="metalHandle" x1="0" y1="0" x2=".4" y2="1">
+     <stop offset="0%" stop-color="#fcfdff" />
+     <stop offset=".45" stop-color="#e5e8ec" />
+     <stop offset=".8" stop-color="#aeb4c0" />
+     <stop offset="100%" stop-color="#737b89" />
+   </linearGradient>
+   <linearGradient id="soplosSymbol" x1=".1" y1="0" x2=".92" y2="1">
+     <stop offset="0%" stop-color="#ffde3a" />
+     <stop offset=".37" stop-color="#ffb800" />
+     <stop offset=".72" stop-color="#ff9100" />
+     <stop offset="100%" stop-color="#fa5b07" />
+   </linearGradient>
+   <linearGradient id="rimLight" x1="0" y1="0" x2="1" y2="1">
+     <stop offset="0%" stop-color="#aeb4c0" />
+     <stop offset="100%" stop-color="#3d434f" />
+   </linearGradient>
+   <filter id="shadow" x="-20%" y="-20%" width="150%" height="160%">
+     <feGaussianBlur in="SourceAlpha" stdDeviation="2.4" />
+     <feOffset dy="3" />
+     <feComponentTransfer><feFuncA type="linear" slope=".28" /></feComponentTransfer>
+     <feMerge><feMergeNode /><feMergeNode in="SourceGraphic" /></feMerge>
+   </filter>
+   <filter id="softshadow" x="-15%" y="-15%" width="130%" height="130%">
+     <feGaussianBlur in="SourceAlpha" stdDeviation="1.5" />
+     <feOffset dy="1.8" />
+     <feComponentTransfer><feFuncA type="linear" slope=".28" /></feComponentTransfer>
+     <feMerge><feMergeNode /><feMergeNode in="SourceGraphic" /></feMerge>
+   </filter>
+</defs>
 
- <defs>
-   <linearGradient id="gold" x1=".1" y1="0" x2=".92" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffde3a"/><stop offset=".37" stop-color="#ffb800"/><stop offset=".72" stop-color="#ff9100"/><stop offset="1" stop-color="#fa5b07"/></linearGradient>
-   <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffc313"/><stop offset=".48" stop-color="#ff8500"/><stop offset="1" stop-color="#f34c15"/></linearGradient>
-   <linearGradient id="fire" x1=".2" y1="0" x2=".7" y2="1"><stop stop-color="#ffe100"/><stop offset=".43" stop-color="#ff8b08"/><stop offset=".8" stop-color="#f84d25"/><stop offset="1" stop-color="#e82058"/></linearGradient>
-   <linearGradient id="red" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#ffb350"/><stop offset=".5" stop-color="#ff5e21"/><stop offset="1" stop-color="#e52544"/></linearGradient>
-   <linearGradient id="metal" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#fcfdff"/><stop offset=".38" stop-color="#e5e8ec"/><stop offset=".75" stop-color="#aeb4c0"/><stop offset="1" stop-color="#737b89"/></linearGradient>
-   <linearGradient id="light" x1=".1" y1="0" x2=".8" y2="1"><stop stop-color="#ffffff"/><stop offset=".48" stop-color="#e9ebef"/><stop offset="1" stop-color="#b5bac4"/></linearGradient>
-   <linearGradient id="dark" x1=".2" y1="0" x2=".7" y2="1"><stop stop-color="#858b96"/><stop offset=".23" stop-color="#4b525e"/><stop offset=".65" stop-color="#313744"/><stop offset="1" stop-color="#1f242e"/></linearGradient>
-   <linearGradient id="panel" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#444a55"/><stop offset="1" stop-color="#191d25"/></linearGradient>
-   <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b6bbc4"/><stop offset=".23" stop-color="#5e6571"/><stop offset="1" stop-color="#20242d"/></linearGradient>
-   <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7ed74d"/><stop offset="1" stop-color="#1f8b36"/></linearGradient>
-   <linearGradient id="screen" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#f7a42a"/><stop offset=".58" stop-color="#fa6427"/><stop offset="1" stop-color="#e9274c"/></linearGradient>
-   <linearGradient id="azure" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8895a9"/><stop offset=".6" stop-color="#464e61"/><stop offset="1" stop-color="#2a303c"/></linearGradient>
-   <filter id="shadow" x="-20%" y="-20%" width="150%" height="160%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/><feOffset dy="3"/><feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-   <filter id="softshadow" x="-15%" y="-15%" width="140%" height="150%"><feGaussianBlur in="SourceAlpha" stdDeviation="1.5"/><feOffset dy="2"/><feComponentTransfer><feFuncA type="linear" slope=".25"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- </defs>
 
-<g><g><path d="M27 44Q27 34 37 34H91Q101 34 101 44L111 108Q112 115 103 115H25Q16 115 17 107Z" fill="url(#red)"/>
-    <path d="M43 44V28Q43 8 64 8Q85 8 85 29V43" stroke="url(#metal)" stroke-width="8" fill="none" stroke-linecap="round"/>
-    <path d="M85 51 46 66 68 74 41 95 84 84 64 77 96 66Z" fill="#ffcc00"/>
-    <path d="M64 77 91 67 85 80 41 96Z" fill="#ff7600"/></g></g>
+<g filter="url(#shadow)">
+  
+  <g transform="matrix(2.6264 0 0 2.6264 .9658 .9859)">
+    <path d="m4 3h40v10h-40z" fill="url(#bagTop)" />
+    <path d="m4 3v27l3.5-24.5z" fill="url(#bagFold)" fill-rule="nonzero" />
+    <path d="m44 3v5l-3.5-2.5z" fill="url(#bagFold)" fill-rule="nonzero" />
+    <path d="m7.5 5.5 7.7 5.5h-11.2z" fill="#000000" fill-opacity=".18" fill-rule="nonzero" />
+  </g>
+
+  
+  <path d="M 121.78 24.62 V 105.17 C 121.78 114.34 114.34 121.78 105.17 121.78 H 22.83 C 13.66 121.78 6.22 114.34 6.22 105.17 V 24.62 Z" fill="url(#bagBody)" stroke="url(#rimLight)" stroke-width="1.3" />
+
+  
+  <path transform="matrix(2.6264 0 0 2.6264 .9658 .9859)" d="m46 9h-5.5v-3.5z" fill="url(#bagFold)" fill-rule="nonzero" />
+  <path transform="matrix(2.6264 0 0 2.6264 .9658 .9859)" d="m7.5 5.5-5.5 3.5h5.5z" fill="url(#bagFold)" fill-rule="nonzero" />
+
+  
+  <circle cx="37.74" cy="37.76" r="5.25" fill="#11141b" opacity="0.7" />
+  <circle cx="90.26" cy="37.76" r="5.25" fill="#11141b" opacity="0.7" />
+  <path transform="matrix(2.6264 0 0 2.6264 .9658 .9859)" d="m34 13c0-5.486-4.514-10-10-10s-10 4.514-10 10" fill="none" stroke="url(#metalHandle)" stroke-width="2.4" />
+</g>
+
+
+<g filter="url(#softshadow)" transform="matrix(2.1005 0 0 2.1005 13.589 28.468)">
+  <path d="m31.416 34.066c-2.076 1.532-4.641 2.438-7.416 2.438-6.901 0-12.504-5.603-12.504-12.504s5.603-12.504 12.504-12.504c2.775 0 5.34.906 7.416 2.438v-1.671h5.088v23.474h-5.088zm2.82-11.211c-.033-.289-.371-.506-.664-.506-.942 0-1.779-.554-2.13-1.412-.361-.877-.128-1.902.574-2.547.222-.201.248-.54.063-.777-.483-.613-1.033-1.167-1.632-1.648-.234-.188-.58-.161-.781.064-.615.679-1.718.933-2.57.576-.886-.372-1.446-1.271-1.391-2.236.018-.302-.204-.566-.507-.601-.769-.09-1.543-.091-2.316-.006-.299.033-.52.291-.511.588.034.956-.533 1.84-1.41 2.199-.841.343-1.938.094-2.549-.581-.203-.221-.541-.249-.779-.065-.616.484-1.179 1.039-1.666 1.648-.189.236-.162.579.061.783.72.649.951 1.682.577 2.569-.355.847-1.235 1.392-2.24 1.392-.328-.009-.56.209-.595.506-.092.775-.092 1.562-.006 2.342.033.291.382.508.675.508.897-.024 1.759.531 2.121 1.411.36.878.129 1.901-.576 2.546-.221.203-.249.542-.063.777.478.611 1.026 1.164 1.63 1.648.235.192.579.163.784-.061.615-.682 1.719-.934 2.567-.579.888.372 1.448 1.271 1.393 2.237-.018.303.204.565.507.602.393.044.789.069 1.187.069.376 0 .753-.022 1.129-.064.299-.033.521-.291.511-.59-.034-.955.531-1.837 1.409-2.196.847-.346 1.939-.093 2.551.581.202.22.539.248.777.065.617-.485 1.176-1.038 1.667-1.648.189-.236.162-.58-.061-.783-.717-.649-.952-1.682-.579-2.57.352-.835 1.198-1.397 2.108-1.397l.128.004c.295.025.566-.204.601-.504.092-.775.092-1.563.006-2.344zm-10.22 4.602c-1.894 0-3.435-1.541-3.435-3.436 0-1.894 1.541-3.436 3.435-3.436 1.895 0 3.436 1.542 3.436 3.436 0 1.895-1.541 3.436-3.436 3.436z" fill="url(#soplosSymbol)" />
+</g>
 </svg>

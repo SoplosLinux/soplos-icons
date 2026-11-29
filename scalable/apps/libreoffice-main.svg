@@ -1,24 +1,18 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Soplos Modern - libreoffice startcenter">
-
- <defs>
-   <linearGradient id="gold" x1=".1" y1="0" x2=".92" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffde3a"/><stop offset=".37" stop-color="#ffb800"/><stop offset=".72" stop-color="#ff9100"/><stop offset="1" stop-color="#fa5b07"/></linearGradient>
-   <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffc313"/><stop offset=".48" stop-color="#ff8500"/><stop offset="1" stop-color="#f34c15"/></linearGradient>
-   <linearGradient id="fire" x1=".2" y1="0" x2=".7" y2="1"><stop stop-color="#ffe100"/><stop offset=".43" stop-color="#ff8b08"/><stop offset=".8" stop-color="#f84d25"/><stop offset="1" stop-color="#e82058"/></linearGradient>
-   <linearGradient id="red" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#ffb350"/><stop offset=".5" stop-color="#ff5e21"/><stop offset="1" stop-color="#e52544"/></linearGradient>
-   <linearGradient id="metal" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#fcfdff"/><stop offset=".38" stop-color="#e5e8ec"/><stop offset=".75" stop-color="#aeb4c0"/><stop offset="1" stop-color="#737b89"/></linearGradient>
-   <linearGradient id="light" x1=".1" y1="0" x2=".8" y2="1"><stop stop-color="#ffffff"/><stop offset=".48" stop-color="#e9ebef"/><stop offset="1" stop-color="#b5bac4"/></linearGradient>
-   <linearGradient id="dark" x1=".2" y1="0" x2=".7" y2="1"><stop stop-color="#858b96"/><stop offset=".23" stop-color="#4b525e"/><stop offset=".65" stop-color="#313744"/><stop offset="1" stop-color="#1f242e"/></linearGradient>
-   <linearGradient id="panel" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#444a55"/><stop offset="1" stop-color="#191d25"/></linearGradient>
-   <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b6bbc4"/><stop offset=".23" stop-color="#5e6571"/><stop offset="1" stop-color="#20242d"/></linearGradient>
-   <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7ed74d"/><stop offset="1" stop-color="#1f8b36"/></linearGradient>
-   <linearGradient id="screen" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#f7a42a"/><stop offset=".58" stop-color="#fa6427"/><stop offset="1" stop-color="#e9274c"/></linearGradient>
-   <linearGradient id="azure" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8895a9"/><stop offset=".6" stop-color="#464e61"/><stop offset="1" stop-color="#2a303c"/></linearGradient>
-   <filter id="shadow" x="-20%" y="-20%" width="150%" height="160%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/><feOffset dy="3"/><feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-   <filter id="softshadow" x="-15%" y="-15%" width="140%" height="150%"><feGaussianBlur in="SourceAlpha" stdDeviation="1.5"/><feOffset dy="2"/><feComponentTransfer><feFuncA type="linear" slope=".25"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- </defs>
-
-<g><g><path d="M26 11H82L109 40V108Q109 115 102 115H26Q18 115 18 107V19Q18 11 26 11Z" fill="url(#light)" stroke="#34a445" stroke-width="2.5"/>
-      <path d="M82 11V39H109" fill="url(#green)"/><rect x="33" y="57" width="63" height="42" fill="#44a144" rx="3"/>
-      <path d="M34 70H96M34 83H96M54 57V100M75 57V100" stroke="white" stroke-width="3"/></g></g>
+<svg clip-rule="evenodd" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="2" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+ <linearGradient id="a" x2="1" gradientTransform="matrix(-.00109739 -43.1476 43.1476 -.00109739 508.492 45.351)" gradientUnits="userSpaceOnUse">
+  <stop stop-color="#d9dfdf" offset="0"/>
+  <stop stop-color="#fff" offset="1"/>
+ </linearGradient>
+ <linearGradient id="b" x2="1" gradientTransform="matrix(0 -42.3209 42.3209 0 230.457 44.5075)" gradientUnits="userSpaceOnUse">
+  <stop stop-color="#b8bdc1" offset="0"/>
+  <stop stop-color="#f4f4f4" offset="1"/>
+ </linearGradient>
+ <linearGradient id="c" x2="1" gradientTransform="matrix(-.18 -43.196 43.196 -.18 88.8956 45.2584)" gradientUnits="userSpaceOnUse">
+  <stop stop-color="#5b5b5b" offset="0"/>
+  <stop stop-color="#969696" offset="1"/>
+ </linearGradient>
+ <path d="m35.071 2.164h4.369c3.438 0 6.228 2.79 6.228 6.228v30.88c0 3.438-2.79 6.228-6.228 6.228h-9.129v-43.319z" fill="url(#a)"/>
+ <path transform="matrix(.978749 0 0 .978749 .479902 .511557)" d="m24 2.332 15.714-1.556c2.209-.225 3.174.967 3.191 3.355l-.068 39.119c-.04 2.656-1.222 4.047-3.552 4.145l-15.105-1.867-15.62-.028c-3.388-.018-6.252-2.672-6.228-6.228 0 0-.072 1.829-.072-30.736 0-3.41 2.818-6.228 6.228-6.228z" fill="url(#b)"/>
+ <path d="m3.477 42.912c-.62-.914-.665-1.1-.856-1.704-.358-1.132-.325-2.329-.328-3.233-.015-4.117-.033-15.207-.033-29.439 0-3.41 2.818-6.228 6.228-6.228l15.512.024 15.714-1.556c2.209-.225 3.174.967 3.191 3.355l-.068 39.119c-.04 2.656-1.222 4.047-3.552 4.145l-15.105-1.867-15.62-.028c-2.069-.011-3.943-1.005-5.083-2.588zm3.576-3.862s.009.32.01.254c-.006.852.708 1.459 1.519 1.465l15.606.028c.192 0 .383.012.572.036l13.347 1.649c.008-4.616.053-30.202.064-36.799l-13.705 1.357c-.157.016-.315.023-.473.023l-15.506-.024c-.819 0-1.496.678-1.496 1.497 0 25.923.062 30.514.062 30.514z" fill="url(#c)"/>
+ <path d="m42.837 43.25c-.04 2.656-1.222 4.047-3.552 4.145l-15.285-1.888v-43.175l15.714-1.556c2.209-.225 3.174.967 3.191 3.355z" fill-opacity=".15"/>
 </svg>
