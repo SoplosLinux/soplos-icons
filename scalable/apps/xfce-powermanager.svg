@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bat-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#434a56" />
+      <stop offset="100%" stop-color="#272c34" />
+    </linearGradient>
+    <linearGradient id="bolt-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fec431" />
+      <stop offset="100%" stop-color="#ff7d2e" />
+    </linearGradient>
+  </defs>
+  <rect x="19" y="5" width="10" height="4" rx="1.5" fill="#bcc2cc" />
+  <rect x="12" y="9" width="24" height="35" rx="5" fill="#181b20" opacity="0.35" />
+  <rect x="12" y="8" width="24" height="35" rx="5" fill="url(#bat-body)" />
+  <path d="M17 8h14a5 5 0 0 1 5 5v1a5 5 0 0 0-5-5H17a5 5 0 0 0-5 5v-1a5 5 0 0 1 5-5z" fill="#ffffff" opacity="0.18" />
+  <path d="M25.5 14L17 26.5h6.5L22 37l9-12.5h-6.5L25.5 14z" fill="url(#bolt-grad)" />
+</svg>

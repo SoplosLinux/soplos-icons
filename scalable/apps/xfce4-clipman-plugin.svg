@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bg-orange" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fec431" />
+      <stop offset="100%" stop-color="#ff7d2e" />
+    </linearGradient>
+    <linearGradient id="clip-metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e2e5ea" />
+      <stop offset="100%" stop-color="#9aa2ae" />
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="32" height="36" rx="5" fill="#181b20" opacity="0.35" />
+  <rect x="8" y="7" width="32" height="36" rx="5" fill="url(#bg-orange)" />
+  <path d="M13 7h22a5 5 0 0 1 5 5v1a5 5 0 0 0-5-5H13a5 5 0 0 0-5 5v-1a5 5 0 0 1 5-5z" fill="#ffffff" opacity="0.3" />
+  <rect x="13" y="13" width="22" height="25" rx="2.5" fill="#f4f6f8" />
+  <path d="M17 19h14v2.5H17zm0 5.5h14V27H17zm0 5.5h9v2.5h-9z" fill="#373d47" />
+  <rect x="17" y="4" width="14" height="7" rx="2.5" fill="url(#clip-metal)" />
+  <circle cx="24" cy="7.5" r="1.5" fill="#373d47" />
+</svg>

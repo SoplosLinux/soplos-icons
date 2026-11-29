@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="chip-slate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#434a56" />
+      <stop offset="100%" stop-color="#272c34" />
+    </linearGradient>
+    <linearGradient id="thermo-grad" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#ef5a33" />
+      <stop offset="50%" stop-color="#ff7d2e" />
+      <stop offset="100%" stop-color="#fec431" />
+    </linearGradient>
+  </defs>
+  <g fill="#bcc2cc">
+    <rect x="14" y="4" width="3" height="5" rx="1" /><rect x="22.5" y="4" width="3" height="5" rx="1" /><rect x="31" y="4" width="3" height="5" rx="1" />
+    <rect x="14" y="39" width="3" height="5" rx="1" /><rect x="22.5" y="39" width="3" height="5" rx="1" /><rect x="31" y="39" width="3" height="5" rx="1" />
+    <rect x="4" y="14" width="5" height="3" rx="1" /><rect x="4" y="22.5" width="5" height="3" rx="1" /><rect x="4" y="31" width="5" height="3" rx="1" />
+    <rect x="39" y="14" width="5" height="3" rx="1" /><rect x="39" y="22.5" width="5" height="3" rx="1" /><rect x="39" y="31" width="5" height="3" rx="1" />
+  </g>
+  <rect x="9" y="10" width="30" height="30" rx="5" fill="#181b20" opacity="0.35" />
+  <rect x="9" y="9" width="30" height="30" rx="5" fill="url(#chip-slate)" />
+  <path d="M24 13a3 3 0 0 0-3 3v10.2a5.5 5.5 0 1 0 6 0V16a3 3 0 0 0-3-3z" fill="#e2e5ea" />
+  <circle cx="24" cy="30.5" r="3.5" fill="url(#thermo-grad)" />
+  <rect x="22.5" y="17" width="3" height="12" rx="1.5" fill="url(#thermo-grad)" />
+</svg>

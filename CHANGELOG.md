@@ -19,6 +19,7 @@ All notable changes to Soplos Icons are documented in this file.
 - Places folder-appimages, folder-kernel_build, folder-mega, folder-soplos
 - Actions application-menu
 - Many symbolic icons
+- Specific xfce apps
 
 ## [1.0.0-1] - 2026-11-27
 

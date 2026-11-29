@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="win-slate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#434a56" />
+      <stop offset="100%" stop-color="#272c34" />
+    </linearGradient>
+    <linearGradient id="slider-orange" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff7d2e" />
+      <stop offset="100%" stop-color="#fec431" />
+    </linearGradient>
+  </defs>
+  <rect x="5" y="7" width="38" height="36" rx="6" fill="#181b20" opacity="0.35" />
+  <rect x="5" y="6" width="38" height="36" rx="6" fill="url(#win-slate)" />
+  <path d="M11 6h26a6 6 0 0 1 6 6v1a6 6 0 0 0-6-6H11a6 6 0 0 0-6 6v-1a6 6 0 0 1 6-6z" fill="#ffffff" opacity="0.18" />
+  <rect x="11" y="15" width="26" height="3" rx="1.5" fill="#1b1f24" />
+  <rect x="11" y="15" width="16" height="3" rx="1.5" fill="url(#slider-orange)" />
+  <circle cx="27" cy="16.5" r="3.5" fill="#e2e5ea" />
+  <rect x="11" y="23.5" width="26" height="3" rx="1.5" fill="#1b1f24" />
+  <rect x="11" y="23.5" width="8" height="3" rx="1.5" fill="url(#slider-orange)" />
+  <circle cx="19" cy="25" r="3.5" fill="#e2e5ea" />
+  <rect x="11" y="32" width="26" height="3" rx="1.5" fill="#1b1f24" />
+  <rect x="11" y="32" width="21" height="3" rx="1.5" fill="url(#slider-orange)" />
+  <circle cx="32" cy="33.5" r="3.5" fill="#e2e5ea" />
+</svg>

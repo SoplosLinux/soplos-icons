@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bubble-slate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#434a56" />
+      <stop offset="100%" stop-color="#272c34" />
+    </linearGradient>
+    <linearGradient id="bell-orange" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fec431" />
+      <stop offset="100%" stop-color="#ff7d2e" />
+    </linearGradient>
+  </defs>
+  <path d="M11 8h26a6 6 0 0 1 6 6v16a6 6 0 0 1-6 6H21l-8 7v-7h-2a6 6 0 0 1-6-6V14a6 6 0 0 1 6-6z" fill="#181b20" opacity="0.35" />
+  <path d="M11 7h26a6 6 0 0 1 6 6v16a6 6 0 0 1-6 6H21l-8 7v-7h-2a6 6 0 0 1-6-6V13a6 6 0 0 1 6-6z" fill="url(#bubble-slate)" />
+  <path d="M24 12a6.5 6.5 0 0 0-6.5 6.5v4.2L15.5 25v1.5h17V25l-2-2.3v-4.2A6.5 6.5 0 0 0 24 12zm-2.3 16a2.3 2.3 0 0 0 4.6 0h-4.6z" fill="url(#bell-orange)" />
+  <circle cx="37" cy="11" r="5" fill="#ef5a33" />
+</svg>
