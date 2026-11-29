@@ -4,7 +4,10 @@ All notable changes to Soplos Icons are documented in this file.
 
 ## [1.0.0-3] - Not yed published
 
-# Added
+### Fixed
+- Many apps icons modified
+
+### Added
 - Specific xfce apps
 
 
