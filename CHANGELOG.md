@@ -2,9 +2,12 @@
 
 All notable changes to Soplos Icons are documented in this file.
 
-## [1.0.0-2] - Not yet published
+## [1.0.0-2] - 2026-11-29
 
 ### Fixed
+
+- `index.theme` did not list the `symbolic/apps`, `symbolic/devices` and
+  `symbolic/categories` folders, so the desktop did not use their icons.
 
 - Empty folders with orange corner
 - Trash full with paper around it
