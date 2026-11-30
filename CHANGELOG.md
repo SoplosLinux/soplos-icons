@@ -2,14 +2,16 @@
 
 All notable changes to Soplos Icons are documented in this file.
 
-## [1.0.0-3] - Not yed published
+## [1.0.0-3] - 2026-11-30
 
 ### Fixed
+- `index.theme` did not list the new `symbolic/mimetypes` folder, so the
+  desktop did not use its icons.
 - Many apps icons modified
 - Accurate computer and desktop icons with real Soplos logo inside
 - Many status icons modified for better viewing
 - Many actions icons modified for better viewing
-- Improve folder-gaming incon
+- Improve folder-gaming icon
 
 ### Added
 - Specific xfce apps
