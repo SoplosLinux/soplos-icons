@@ -9,6 +9,7 @@ All notable changes to Soplos Icons are documented in this file.
 - Accurate computer and desktop icons with real Soplos logo inside
 - Many status icons modified for better viewing
 - Many actions icons modified for better viewing
+- Improve folder-gaming incon
 
 ### Added
 - Specific xfce apps
