@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <filter id="drop-shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+
+    <linearGradient id="soplos-orange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff8c00" />
+      <stop offset="55%" stop-color="#ff6a00" />
+      <stop offset="100%" stop-color="#e64e00" />
+    </linearGradient>
+
+    <linearGradient id="ws-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2b303a" />
+      <stop offset="100%" stop-color="#1c2026" />
+    </linearGradient>
+
+    <linearGradient id="cell-inactive" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3a4150" />
+      <stop offset="100%" stop-color="#282d37" />
+    </linearGradient>
+  </defs>
+
+  <g filter="url(#drop-shadow)">
+    
+    <rect x="6" y="10" width="52" height="44" rx="8" ry="8" fill="url(#ws-bg)" />
+
+    
+    <rect x="6" y="10" width="52" height="44" rx="8" ry="8" fill="none" stroke="url(#soplos-orange)" stroke-width="2.5" />
+
+    
+    <path d="M 14 11.25 L 50 11.25 C 53.7 11.25 56.75 14.3 56.75 18 L 56.75 19 C 56.75 15.3 53.7 12.25 50 12.25 L 14 12.25 C 10.3 12.25 7.25 15.3 7.25 19 L 7.25 18 C 7.25 14.3 10.3 11.25 14 11.25 Z" fill="#ffffff" opacity="0.3" />
+
+    
+    <rect x="11.5" y="15.5" width="19" height="15" rx="3" fill="url(#cell-inactive)" stroke="#f2f4f7" stroke-width="1" opacity="0.7" />
+    <rect x="14" y="18" width="9" height="2" rx="1" fill="#f2f4f7" opacity="0.35" />
+
+    
+    <rect x="33.5" y="15.5" width="19" height="15" rx="3" fill="url(#soplos-orange)" />
+    <rect x="36" y="18" width="11" height="2.2" rx="1" fill="#ffffff" opacity="0.9" />
+    <rect x="36" y="22.5" width="7" height="2" rx="1" fill="#ffffff" opacity="0.55" />
+
+    
+    <rect x="11.5" y="33.5" width="19" height="15" rx="3" fill="url(#cell-inactive)" stroke="#f2f4f7" stroke-width="1" opacity="0.7" />
+    <rect x="14" y="36" width="10" height="2" rx="1" fill="#f2f4f7" opacity="0.35" />
+
+    
+    <rect x="33.5" y="33.5" width="19" height="15" rx="3" fill="url(#cell-inactive)" stroke="#f2f4f7" stroke-width="1" opacity="0.7" />
+    <rect x="36" y="36" width="8" height="2" rx="1" fill="#f2f4f7" opacity="0.35" />
+  </g>
+</svg>

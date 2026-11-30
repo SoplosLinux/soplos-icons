@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <clipPath id="clip-path-1">
+      <path d="M-1.8 3.4 L65.8 3.4 L65.8 60.6 L-1.8 60.6 Z"/>
+    </clipPath>
+    <filter id="filter-1" filterUnits="userSpaceOnUse" x="-3.25" y="0.75" width="71" height="63" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.5"/><feOffset dx="0" dy="2" result="shadow"/><feFlood flood-color="#000000" flood-opacity="0.35"/><feComposite in2="shadow" operator="in" result="paint"/><feMerge><feMergeNode in="paint"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="linear-gradient-1" x1="6" y1="10" x2="6" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3a4150"/>
+      <stop offset="1" stop-color="#262b36"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="18" y1="21" x2="18" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2b303a"/>
+      <stop offset="1" stop-color="#1c2026"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="18" y1="21" x2="50.399" y2="60.271" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff8c00"/>
+      <stop offset="0.55" stop-color="#ff6a00"/>
+      <stop offset="1" stop-color="#e64e00"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="19.25" y1="22.25" x2="19.25" y2="30.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f2f4f7"/>
+      <stop offset="1" stop-color="#cfd4dc"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-5" x1="24" y1="36" x2="24.736" y2="41.094" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff8c00"/>
+      <stop offset="0.55" stop-color="#ff6a00"/>
+      <stop offset="1" stop-color="#e64e00"/>
+    </linearGradient>
+  </defs>
+  <title>org.xfce.xfwm4.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <g clip-path="url(#clip-path-1)">
+      <g filter="url(#filter-1)">
+        <g>
+          <path d="M13 10 L37 10 C40.866 10 44 13.134 44 17 L44 33 C44 36.866 40.866 40 37 40 L13 40 C9.134 40 6 36.866 6 33 L6 17 C6 13.134 9.134 10 13 10 Z" fill="url(#linear-gradient-1)" stroke="#8b94a5" stroke-width="1.5" opacity="0.88"/>
+          <path d="M6.75 17 C6.75 13.7 9.45 11 12.75 11 L37.25 11 C40.55 11 43.25 13.7 43.25 17 L43.25 18.5 L6.75 18.5 Z" fill="#4b5466" opacity="0.85"/>
+          <circle cx="11.5" cy="15" r="1.4" fill="#cfd4dc" opacity="0.7"/>
+          <circle cx="16" cy="15" r="1.4" fill="#cfd4dc" opacity="0.5"/>
+          <path d="M25.5 21 L50.5 21 C54.642 21 58 24.358 58 28.5 L58 46.5 C58 50.642 54.642 54 50.5 54 L25.5 54 C21.358 54 18 50.642 18 46.5 L18 28.5 C18 24.358 21.358 21 25.5 21 Z" fill="url(#linear-gradient-2)"/>
+          <path d="M25.5 21 L50.5 21 C54.642 21 58 24.358 58 28.5 L58 46.5 C58 50.642 54.642 54 50.5 54 L25.5 54 C21.358 54 18 50.642 18 46.5 L18 28.5 C18 24.358 21.358 21 25.5 21 Z" fill="none" stroke="url(#linear-gradient-3)" stroke-width="2.5"/>
+          <path d="M19.25 28.5 C19.25 25 22 22.25 25.5 22.25 L50.5 22.25 C54 22.25 56.75 25 56.75 28.5 L56.75 30.5 L19.25 30.5 Z" fill="url(#linear-gradient-4)"/>
+          <circle cx="24.5" cy="26.4" r="1.8" fill="#ff6a00"/>
+          <circle cx="29.8" cy="26.4" r="1.8" fill="#8b94a5"/>
+          <circle cx="35.1" cy="26.4" r="1.8" fill="#8b94a5"/>
+          <path d="M25.3 36 L40.7 36 C41.418 36 42 36.582 42 37.3 L42 37.3 C42 38.018 41.418 38.6 40.7 38.6 L25.3 38.6 C24.582 38.6 24 38.018 24 37.3 L24 37.3 C24 36.582 24.582 36 25.3 36 Z" fill="url(#linear-gradient-5)"/>
+          <path d="M25.1 42 L48.9 42 C49.508 42 50 42.492 50 43.1 L50 43.1 C50 43.708 49.508 44.2 48.9 44.2 L25.1 44.2 C24.492 44.2 24 43.708 24 43.1 L24 43.1 C24 42.492 24.492 42 25.1 42 Z" fill="#f2f4f7" opacity="0.45"/>
+          <path d="M25.1 47 L36.9 47 C37.508 47 38 47.492 38 48.1 L38 48.1 C38 48.708 37.508 49.2 36.9 49.2 L25.1 49.2 C24.492 49.2 24 48.708 24 48.1 L24 48.1 C24 47.492 24.492 47 25.1 47 Z" fill="#f2f4f7" opacity="0.3"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
