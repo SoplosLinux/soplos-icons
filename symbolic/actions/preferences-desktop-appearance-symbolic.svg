@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" height="16px" viewBox="0 0 16 16" width="16px">
-    <defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#252527; } .ColorScheme-PositiveText { color:#26834a; } .ColorScheme-NeutralText { color:#a45b00; } .ColorScheme-NegativeText { color:#c42b35; }</style></defs><filter id="a" height="100%" width="100%" x="0%" y="0%">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" height="16" viewBox="0 0 16 16" width="16">
+    <defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#767676; } .ColorScheme-PositiveText { color:#26834a; } .ColorScheme-NeutralText { color:#a45b00; } .ColorScheme-NegativeText { color:#c42b35; }</style></defs><g transform="translate(8.00000 8.00000) scale(0.84375) translate(-8.00000 -8.00000)"><filter id="a" height="100%" width="100%" x="0%" y="0%">
         <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0"/>
     </filter>
     <mask id="b">
@@ -105,4 +105,4 @@
         <path d="m 181.503906 635.25 h 2.25 v 9 h -2.25 z m 0 0" fill="currentColor" class="ColorScheme-Text"/>
     </g>
     <path d="m 5 14 c -1.105469 0 -2 0.894531 -2 2 h 10 c 0 -1.105469 -0.894531 -2 -2 -2 z m 0 0" fill="currentColor" class="ColorScheme-Text"/>
-</svg>
+</g></svg>

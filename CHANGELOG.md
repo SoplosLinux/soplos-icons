@@ -7,9 +7,13 @@ All notable changes to Soplos Icons are documented in this file.
 ### Fixed
 - Many apps icons modified
 - Accurate computer and desktop icons with real Soplos logo inside
+- Many status icons modified for better viewing
+- Many actions icons modified for better viewing
 
 ### Added
 - Specific xfce apps
+- Symbolic mimetypes
+- Many symbolic emblems and places icons for better viewing
 
 
 ## [1.0.0-2] - 2026-11-29

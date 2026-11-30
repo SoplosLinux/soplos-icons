@@ -74,26 +74,19 @@ MinSize=16
 MaxSize=512
 Context=Emblems
 
+[symbolic/actions]
+Size=16
+Type=Scalable
+MinSize=8
+MaxSize=64
+Context=Actions
+
 [symbolic/apps]
 Size=16
 Type=Scalable
 MinSize=8
 MaxSize=64
 Context=Applications
-
-[symbolic/places]
-Size=16
-Type=Scalable
-MinSize=8
-MaxSize=64
-Context=Places
-
-[symbolic/devices]
-Size=16
-Type=Scalable
-MinSize=8
-MaxSize=64
-Context=Devices
 
 [symbolic/categories]
 Size=16
@@ -102,19 +95,12 @@ MinSize=8
 MaxSize=64
 Context=Categories
 
-[symbolic/actions]
+[symbolic/devices]
 Size=16
 Type=Scalable
 MinSize=8
 MaxSize=64
-Context=Actions
-
-[symbolic/status]
-Size=16
-Type=Scalable
-MinSize=8
-MaxSize=64
-Context=Status
+Context=Devices
 
 [symbolic/emblems]
 Size=16
@@ -122,3 +108,17 @@ Type=Scalable
 MinSize=8
 MaxSize=64
 Context=Emblems
+
+[symbolic/places]
+Size=16
+Type=Scalable
+MinSize=8
+MaxSize=64
+Context=Places
+
+[symbolic/status]
+Size=16
+Type=Scalable
+MinSize=8
+MaxSize=64
+Context=Status
