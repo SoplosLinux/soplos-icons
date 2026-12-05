@@ -2,6 +2,15 @@
 
 All notable changes to Soplos Icons are documented in this file.
 
+## [1.0.0-4] - Not yet published
+
+### Fixed
+- Remove unnecessary icons
+
+### Added
+- System power (restart, reboot) icons for xfce
+- `system-run` apps icon
+
 ## [1.0.0-3] - 2026-11-30
 
 ### Fixed
@@ -11,7 +20,7 @@ All notable changes to Soplos Icons are documented in this file.
 - Accurate computer and desktop icons with real Soplos logo inside
 - Many status icons modified for better viewing
 - Many actions icons modified for better viewing
-- Improve folder-gaming icon
+- Improve `folder-gaming` icon
 
 ### Added
 - Specific xfce apps
