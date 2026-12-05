@@ -1,3 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" height="16" viewBox="0 0 16 16" width="16">
-    <defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#767676; } .ColorScheme-PositiveText { color:#26834a; } .ColorScheme-NeutralText { color:#a45b00; } .ColorScheme-NegativeText { color:#c42b35; }</style></defs><g transform="translate(8.00000 8.00000) scale(0.84375) translate(-8.00000 -8.00000)"><path d="m 8 0 c -0.550781 0 -1 0.449219 -1 1 v 5 c 0 0.550781 0.449219 1 1 1 s 1 -0.449219 1 -1 v -5 c 0 -0.550781 -0.449219 -1 -1 -1 z m -7 1 l 2.050781 2.050781 c -2.117187 2.117188 -2.652343 5.355469 -1.332031 8.039063 c 1.324219 2.683594 4.214844 4.238281 7.179688 3.851562 c 2.96875 -0.386718 5.367187 -2.625 5.960937 -5.554687 c 0.59375 -2.933594 -0.75 -5.929688 -3.335937 -7.433594 c -0.476563 -0.28125 -1.089844 -0.117187 -1.367188 0.359375 s -0.117188 1.089844 0.359375 1.367188 c 1.851563 1.078124 2.808594 3.207031 2.382813 5.3125 c -0.421876 2.101562 -2.128907 3.691406 -4.253907 3.96875 c -2.128906 0.273437 -4.183593 -0.828126 -5.128906 -2.753907 s -0.566406 -4.226562 0.949219 -5.742187 l 1.535156 1.535156 v -4.003906 c 0 -0.519532 -0.449219 -0.996094 -1 -0.996094 z m 0 0" fill="currentColor" class="ColorScheme-Text"/>
-</g></svg>
+<svg clip-rule="evenodd" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="2" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+ <linearGradient id="a" x2="1" gradientTransform="matrix(.797685 -42.8718 42.8718 .797685 245.191 50.5858)" gradientUnits="userSpaceOnUse">
+  <stop stop-color="#1b1b1e" offset="0"/>
+  <stop stop-color="#3a3a40" offset="1"/>
+ </linearGradient>
+ <linearGradient id="b" x2="1" gradientTransform="matrix(-.298557 -22.4518 71.3842 -.949244 23.793 37.4974)" gradientUnits="userSpaceOnUse">
+  <stop stop-color="#ff7d2e" offset="0"/>
+  <stop stop-color="#ffb070" offset="1"/>
+ </linearGradient>
+ <path d="m46.744 24c0 12.488-10.276 22.764-22.764 22.764s-22.764-10.276-22.764-22.764 10.276-22.764 22.764-22.764 22.764 10.276 22.764 22.764z" fill="url(#a)"/>
+ <path d="m36.776 28.115c.189-.655.059-1.361-.351-1.906s-1.038-.883-1.72-.894c-.046-.001-.08 0-.112 0-.975.002-1.832.646-2.106 1.582-1.069 3.66-4.456 6.322-8.47 6.322-4.897 0-8.862-3.961-8.862-8.85 0-4.845 3.993-8.782 8.826-8.85v1.438c0 .655.466.948 1.037.655l7.388-3.781c.57-.293.57-.767 0-1.06l-7.388-3.773c-.571-.293-1.037 0-1.037.651v1.45c-7.283.069-13.257 5.99-13.257 13.278 0 7.331 5.95 13.277 13.294 13.277 6.042 0 11.145-4.025 12.758-9.539z" fill="url(#b)"/>
+</svg>
