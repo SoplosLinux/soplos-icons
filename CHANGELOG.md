@@ -6,10 +6,19 @@ All notable changes to Soplos Icons are documented in this file.
 
 ### Fixed
 - Remove unnecessary icons
+- Refactor mimetypes with lower descriptive label badges
 
 ### Added
 - System power (restart, reboot) icons for xfce
 - `system-run` apps icon
+- Mimetypes package & installer (Flatpak, Snap, APK, MSI, XPI, ASAR, PAK, SRPM, DSC, ORIG.GZ)
+- Mimetypes archive & compression (TAR.XZ, TAR.ZST, LZMA, LZ4, LZ, CAB, JAR, ARJ, ZOO, DAR, ACE, CPIO, SHAR, LHA, PAR2)
+- Mimetypes programming, web, config & DevOps (C, C++, C#, Kotlin, Swift, Dart, R, Scala, Nim, Zig, Crystal, Fortran, Cobol, Pascal, Assembly, Haskell, Erlang, Elixir, Clojure, Groovy, ActionScript, CoffeeScript, Vue, Svelte, Astro, JSX, TSX, TypeScript, SQL scripts, GraphQL, IPYNB, Makefile, CMake, Dockerfile, docker-compose, Vagrantfile, Ansible, Terraform, .htaccess, nginx, INI, CONF, .ENV, PO/POT/MO, XSLT, XSD, DTD, Parquet, Avro, Protobuf, Thrift, jq)
+- Mimetypes Office, publishing, e-book, notes & font (PUB, VSDX, WPS, WPD, ODG, ODC, ODF, SXW, SXC, SXI, ABW, KWD, Pages, Numbers, Keynote, Scribus, CHM, XPS/OXPS, RST, AsciiDoc, Org, POD, LaTeX/TeX/BibTeX/DVI, WOFF/WOFF2/BDF/PCF/SFD)
+- Mimetypes Image, RAW, texture, 3D/CAD & geo/scientific (PSD, EPS, JXL, TGA, PCX, SGI, XPM, XBM, EXR, HDR, DDS, KTX, RAW, CR2, NEF, DNG, ARW, RW2, ORF, RAF, PEF, STL, OBJ, glTF/GLB, Blender, DWG, DXF, FreeCAD, OpenSCAD, KML/KMZ, GPX, HDF5, NetCDF)
+- Mimetypes Audio, playlist, score, video & subtitle (AIFF, AIFC, WMA, AC3, DSD, WV, SHN, AMR, GSM, RA, CAF, SPX, MPC, MOD, S3M, XM, IT, APE, TTA, M3U, PLS, ASX, XSPF, Audacity, Ardour, LMMS, MuseScore, MusicXML, LilyPond, WMV, 3GP, TS, M4V, DV, NUT, MNG, RM/RMVB, DivX, XviD, HEVC, AV1, SRT, VTT, LRC, SMI, ASS)
+- Mimetypes Disk image, virtualization, security, mail/calendar & inode/system (VMDK, OVA, OVF, VBOX, QCOW/QCOW2, VDI, RAW, Partclone, CUE, Torrent, PEM, CERT, PKCS12, PGP, EML, MSG, PST, MBOX, VCF, ICS, systemd, service, cron, lockfile, swap, core, inode types)
+
 
 ## [1.0.0-3] - 2026-11-30
 

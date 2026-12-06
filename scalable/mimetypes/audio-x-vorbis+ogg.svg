@@ -1,34 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
-  <defs>
-    <linearGradient id="linear-gradient-1" x1="30.4" y1="12" x2="107.093" y2="100.492" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="0.48" stop-color="#e9ebef"/>
-      <stop offset="1" stop-color="#b5bac4"/>
-    </linearGradient>
-    <linearGradient id="linear-gradient-2" x1="78" y1="12" x2="104.982" y2="39.981" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#ffc313"/>
-      <stop offset="0.48" stop-color="#ff8500"/>
-      <stop offset="1" stop-color="#f34c15"/>
-    </linearGradient>
-    <linearGradient id="linear-gradient-3" x1="47.742" y1="41.345" x2="83.787" y2="98.226" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#858b96"/>
-      <stop offset="0.23" stop-color="#4b525e"/>
-      <stop offset="0.65" stop-color="#313744"/>
-      <stop offset="1" stop-color="#1f242e"/>
-    </linearGradient>
-  </defs>
-  <title>audio-aac.svg</title>
-  <g id="Layer_1" data-name="Layer 1">
-    <g>
-      <path d="M29 12 L78 12 L106 40 L106 107 C106 113 103 116 97 116 L29 116 C24.333 116 22 113.333 22 108 L22 20 C22 14.667 24.333 12 29 12 Z" fill="url(#linear-gradient-1)" stroke="#bbc0c7"/>
-      <polyline points="78,12 78,39 106,39" fill="url(#linear-gradient-2)"/>
-      <path d="M78 12 L106 40 L83 40 C79.667 39.333 78 37.333 78 34 Z" fill="#ffe3a0" opacity="0.5"/>
-      <g>
-        <path d="M62.789 48.14 L88 41.345 L88 86.365 C87.44 89.762 85.479 92.311 82.118 94.009 L72.874 95.708 L72.874 89.762 L80.437 86.365 L80.437 52.387 L66.991 55.785 L66.991 94.009 C66.991 99.106 63.91 102.221 57.747 103.353 C49.344 106.185 43.461 105.618 40.1 101.654 C36.178 96.558 37.019 91.744 42.621 87.214 C46.543 84.383 51.865 83.816 58.588 85.515 L58.588 56.634 C58.588 52.104 59.988 49.273 62.789 48.14 Z" fill="url(#linear-gradient-3)"/>
-        <ellipse cx="49.344" cy="98.257" rx="8.404" ry="8.494" fill="#333a43"/>
-        <ellipse cx="74.554" cy="91.461" rx="8.404" ry="8.494" fill="#333a43"/>
-      </g>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Soplos Modern - vorbis ogg audio">
+ <defs>
+   <linearGradient id="gold" x1=".1" y1="0" x2=".92" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffde3a"/><stop offset=".37" stop-color="#ffb800"/><stop offset=".72" stop-color="#ff9100"/><stop offset="1" stop-color="#fa5b07"/></linearGradient>
+   <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffc313"/><stop offset=".48" stop-color="#ff8500"/><stop offset="1" stop-color="#f34c15"/></linearGradient>
+   <linearGradient id="fire" x1=".2" y1="0" x2=".7" y2="1"><stop stop-color="#ffe100"/><stop offset=".43" stop-color="#ff8b08"/><stop offset=".8" stop-color="#f84d25"/><stop offset="1" stop-color="#e82058"/></linearGradient>
+   <linearGradient id="red" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#ffb350"/><stop offset=".5" stop-color="#ff5e21"/><stop offset="1" stop-color="#e52544"/></linearGradient>
+   <linearGradient id="metal" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#fcfdff"/><stop offset=".38" stop-color="#e5e8ec"/><stop offset=".75" stop-color="#aeb4c0"/><stop offset="1" stop-color="#737b89"/></linearGradient>
+   <linearGradient id="light" x1=".1" y1="0" x2=".8" y2="1"><stop stop-color="#ffffff"/><stop offset=".48" stop-color="#e9ebef"/><stop offset="1" stop-color="#b5bac4"/></linearGradient>
+   <linearGradient id="dark" x1=".2" y1="0" x2=".7" y2="1"><stop stop-color="#858b96"/><stop offset=".23" stop-color="#4b525e"/><stop offset=".65" stop-color="#313744"/><stop offset="1" stop-color="#1f242e"/></linearGradient>
+   <linearGradient id="panel" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#444a55"/><stop offset="1" stop-color="#191d25"/></linearGradient>
+   <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b6bbc4"/><stop offset=".23" stop-color="#5e6571"/><stop offset="1" stop-color="#20242d"/></linearGradient>
+   <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7ed74d"/><stop offset="1" stop-color="#1f8b36"/></linearGradient>
+   <linearGradient id="screen" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#f7a42a"/><stop offset=".58" stop-color="#fa6427"/><stop offset="1" stop-color="#e9274c"/></linearGradient>
+   <linearGradient id="azure" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8895a9"/><stop offset=".6" stop-color="#464e61"/><stop offset="1" stop-color="#2a303c"/></linearGradient>
+   <filter id="shadow" x="-20%" y="-20%" width="150%" height="160%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/><feOffset dy="3"/><feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+   <filter id="softshadow" x="-15%" y="-15%" width="140%" height="150%"><feGaussianBlur in="SourceAlpha" stdDeviation="1.5"/><feOffset dy="2"/><feComponentTransfer><feFuncA type="linear" slope=".25"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ </defs>
+<g><g>
+  <path d="M29 12H78L106 40V107Q106 116 97 116H29Q22 116 22 108V20Q22 12 29 12Z" fill="url(#light)" stroke="#bbc0c7" stroke-width="1"/>
+  <path d="M78 12V39H106" fill="url(#orange)"/>
+  <path d="M78 12 106 40H83Q78 39 78 34Z" fill="#ffe3a0" opacity=".5"/>
+  
+  <g transform="translate(64,63)" fill="url(#fire)">
+    <rect x="-18" y="-6" width="4" height="12" rx="2"/>
+    <rect x="-11" y="-14" width="4" height="28" rx="2"/>
+    <rect x="-4" y="-18" width="4" height="36" rx="2"/>
+    <rect x="3" y="-11" width="4" height="22" rx="2"/>
+    <rect x="10" y="-15" width="4" height="30" rx="2"/>
+    <rect x="17" y="-7" width="4" height="14" rx="2"/>
   </g>
+  <rect x="28" y="88" width="72" height="20" rx="5" fill="url(#fire)"/>
+  <text x="64" y="102" font-family="Inter, Ubuntu, Cantarell, sans-serif" font-weight="800" font-size="11.5" fill="#ffffff" text-anchor="middle" letter-spacing="0.4">OGG</text>
+</g></g>
 </svg>
