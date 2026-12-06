@@ -1,31 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Soplos Modern - debian package">
- <defs>
-   <linearGradient id="gold" x1=".1" y1="0" x2=".92" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffde3a"/><stop offset=".37" stop-color="#ffb800"/><stop offset=".72" stop-color="#ff9100"/><stop offset="1" stop-color="#fa5b07"/></linearGradient>
-   <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffc313"/><stop offset=".48" stop-color="#ff8500"/><stop offset="1" stop-color="#f34c15"/></linearGradient>
-   <linearGradient id="fire" x1=".2" y1="0" x2=".7" y2="1"><stop stop-color="#ffe100"/><stop offset=".43" stop-color="#ff8b08"/><stop offset=".8" stop-color="#f84d25"/><stop offset="1" stop-color="#e82058"/></linearGradient>
-   <linearGradient id="red" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#ffb350"/><stop offset=".5" stop-color="#ff5e21"/><stop offset="1" stop-color="#e52544"/></linearGradient>
-   <linearGradient id="metal" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#fcfdff"/><stop offset=".38" stop-color="#e5e8ec"/><stop offset=".75" stop-color="#aeb4c0"/><stop offset="1" stop-color="#737b89"/></linearGradient>
-   <linearGradient id="light" x1=".1" y1="0" x2=".8" y2="1"><stop stop-color="#ffffff"/><stop offset=".48" stop-color="#e9ebef"/><stop offset="1" stop-color="#b5bac4"/></linearGradient>
-   <linearGradient id="dark" x1=".2" y1="0" x2=".7" y2="1"><stop stop-color="#858b96"/><stop offset=".23" stop-color="#4b525e"/><stop offset=".65" stop-color="#313744"/><stop offset="1" stop-color="#1f242e"/></linearGradient>
-   <linearGradient id="panel" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#444a55"/><stop offset="1" stop-color="#191d25"/></linearGradient>
-   <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b6bbc4"/><stop offset=".23" stop-color="#5e6571"/><stop offset="1" stop-color="#20242d"/></linearGradient>
-   <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7ed74d"/><stop offset="1" stop-color="#1f8b36"/></linearGradient>
-   <linearGradient id="screen" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#f7a42a"/><stop offset=".58" stop-color="#fa6427"/><stop offset="1" stop-color="#e9274c"/></linearGradient>
-   <linearGradient id="azure" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8895a9"/><stop offset=".6" stop-color="#464e61"/><stop offset="1" stop-color="#2a303c"/></linearGradient>
-   <filter id="shadow" x="-20%" y="-20%" width="150%" height="160%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/><feOffset dy="3"/><feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-   <filter id="softshadow" x="-15%" y="-15%" width="140%" height="150%"><feGaussianBlur in="SourceAlpha" stdDeviation="1.5"/><feOffset dy="2"/><feComponentTransfer><feFuncA type="linear" slope=".25"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- </defs>
-<g><g>
-  <path d="M29 12H78L106 40V107Q106 116 97 116H29Q22 116 22 108V20Q22 12 29 12Z" fill="url(#light)" stroke="#bbc0c7" stroke-width="1"/>
-  <path d="M78 12V39H106" fill="url(#orange)"/>
-  <path d="M78 12 106 40H83Q78 39 78 34Z" fill="#ffe3a0" opacity=".5"/>
-  
-  <g transform="translate(64,63)">
-    <circle cx="0" cy="0" r="19" fill="url(#red)"/>
-    <path d="M2,-10 C8,-10 12,-5 11,1 C10,7 4,11 -2,10 C-8,9 -11,3 -10,-2 C-9,-7 -4,-10 1,-9 C5,-8 7,-4 6,0 C5,4 1,6 -2,5 C-5,4 -6,1 -5,-2" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="linear-gradient-1" x1="30.4" y1="12" x2="107.093" y2="100.492" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.48" stop-color="#e9ebef"/>
+      <stop offset="1" stop-color="#b5bac4"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="78" y1="12" x2="104.982" y2="39.981" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc313"/>
+      <stop offset="0.48" stop-color="#ff8500"/>
+      <stop offset="1" stop-color="#f34c15"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="45" y1="44" x2="77.3" y2="82" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffb350"/>
+      <stop offset="0.5" stop-color="#ff5e21"/>
+      <stop offset="1" stop-color="#e52544"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="28" y1="88" x2="35.705" y2="120.631" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffb350"/>
+      <stop offset="0.5" stop-color="#ff5e21"/>
+      <stop offset="1" stop-color="#e52544"/>
+    </linearGradient>
+  </defs>
+  <title>application-x-deb-debian.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <g>
+      <path d="M29 12 L78 12 L106 40 L106 107 C106 113 103 116 97 116 L29 116 C24.333 116 22 113.333 22 108 L22 20 C22 14.667 24.333 12 29 12 Z" fill="url(#linear-gradient-1)" stroke="#bbc0c7"/>
+      <polyline points="78,12 78,39 106,39" fill="url(#linear-gradient-2)"/>
+      <path d="M78 12 L106 40 L83 40 C79.667 39.333 78 37.333 78 34 Z" fill="#ffe3a0" opacity="0.5"/>
+      <g>
+        <circle cx="64" cy="63" r="19" fill="url(#linear-gradient-3)"/>
+        <g>
+          <path d="M60.83 63.314 C59.34 63.314 58.595 61.886 59.34 60.458 C60.085 58.316 63.064 57.602 65.299 59.03 C68.278 61.172 68.278 65.456 65.299 68.312 C61.574 71.881 55.616 71.167 52.636 66.884 C48.912 61.172 51.146 54.033 57.85 51.177 C65.299 48.321 73.492 51.891 75.727 59.744 C77.217 65.456 74.982 71.881 69.768 75.451" fill="none" stroke="#ffffff" stroke-width="3.04" stroke-linecap="round"/>
+          <ellipse cx="61.574" cy="62.6" rx="1.117" ry="1.071" fill="#ffffff"/>
+        </g>
+      </g>
+      <path d="M33 88 L95 88 C97.761 88 100 90.239 100 93 L100 103 C100 105.761 97.761 108 95 108 L33 108 C30.239 108 28 105.761 28 103 L28 93 C28 90.239 30.239 88 33 88 Z" fill="url(#linear-gradient-4)"/>
+      <text transform="matrix(1 0 0 1 63.8 102)" x="0.2" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="11.5" font-weight="800" fill="#ffffff" letter-spacing="0.4" text-anchor="middle"><tspan x="0.2" y="0">DEB</tspan></text>
+    </g>
   </g>
-  <rect x="28" y="88" width="72" height="20" rx="5" fill="url(#red)"/>
-  <text x="64" y="102" font-family="Inter, Ubuntu, Cantarell, sans-serif" font-weight="800" font-size="11.5" fill="#ffffff" text-anchor="middle" letter-spacing="0.4">DEB</text>
-</g></g>
 </svg>
