@@ -2,6 +2,11 @@
 
 All notable changes to Soplos Icons are documented in this file.
 
+## [1.0.0-5] - Not yet published
+
+### Added
+- More place home folders
+
 ## [1.0.0-4] - 2026-12-07
 
 ### Fixed
