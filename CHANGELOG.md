@@ -2,7 +2,7 @@
 
 All notable changes to Soplos Icons are documented in this file.
 
-## [1.0.0-4] - Not yet published
+## [1.0.0-4] - 2026-12-07
 
 ### Fixed
 - Remove unnecessary icons

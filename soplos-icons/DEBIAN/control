@@ -1,5 +1,5 @@
 Package: soplos-icons
-Version: 1.0.0-3
+Version: 1.0.0-4
 Section: x11
 Priority: optional
 Architecture: all
@@ -12,4 +12,4 @@ Description: Soplos Icons, the original icon theme of Soplos Linux
  installed.
  .
  Artwork by Sergi Perich and Juanjo Menent.
- Build date: 2026-11-30
+ Build date: 2026-12-07
