@@ -6,6 +6,7 @@ All notable changes to Soplos Icons are documented in this file.
 
 ### Added
 - More place home folders
+- More place recent folders
 
 ## [1.0.0-4] - 2026-12-07
 
