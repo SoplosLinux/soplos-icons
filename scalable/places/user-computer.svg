@@ -34,17 +34,23 @@
       <stop offset="0.55" stop-color="#c96414" stop-opacity="0.16" />
       <stop offset="1" stop-color="#1f150c" stop-opacity="0" />
     </radialGradient>
+    <radialGradient id="soplos-v2-ring-spark" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.95" />
+      <stop offset="0.35" stop-color="#ffe082" stop-opacity="0.75" />
+      <stop offset="0.7" stop-color="#f59b1d" stop-opacity="0.25" />
+      <stop offset="1" stop-color="#f59b1d" stop-opacity="0" />
+    </radialGradient>
     <linearGradient id="soplos-v2-orange" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0" stop-color="#ff7a1a" />
-      <stop offset="1" stop-color="#e8530c" />
+      <stop offset="0" stop-color="#ff6d14" />
+      <stop offset="1" stop-color="#e54e08" />
     </linearGradient>
     <linearGradient id="soplos-v2-gold" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0" stop-color="#ffc93c" />
-      <stop offset="1" stop-color="#f59b1d" />
+      <stop offset="0" stop-color="#ffc533" />
+      <stop offset="1" stop-color="#f29416" />
     </linearGradient>
     <linearGradient id="soplos-v2-darkwave" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0" stop-color="#23282e" />
-      <stop offset="1" stop-color="#15181c" />
+      <stop offset="0" stop-color="#21262c" />
+      <stop offset="1" stop-color="#14171b" />
     </linearGradient>
 
     
@@ -119,17 +125,21 @@
       <circle cx="32" cy="28.5" r="16" fill="url(#soplos-v2-glow)" />
 
       
-      <path d="M8.5 12 L24 12 C19.5 15.5 15.5 17 12.5 20.5 C10.5 22.8 9.2 24.5 8.5 25.5 Z" fill="url(#soplos-v2-darkwave)" />
-      <path d="M8.5 12 L19.5 12 C16 14.5 12.8 16.2 8.5 19.5 Z" fill="url(#soplos-v2-orange)" />
+      <path d="M8.5 12 L31.1 12 C24.5 12.5 20.2 16.5 15.6 19.8 C12.5 22.0 10.4 22.9 8.5 23.5 Z" fill="url(#soplos-v2-darkwave)" />
+      <path d="M8.5 12 L27.3 12 C21.5 12.2 17.5 15.2 13.5 17.6 C11.2 19.0 9.8 19.8 8.5 20.2 Z" fill="url(#soplos-v2-orange)" />
 
       
-      <path d="M55.5 34.5 C50.5 37.5 45.5 40.5 39.5 45 L55.5 45 Z" fill="url(#soplos-v2-darkwave)" />
-      <path d="M55.5 38.5 C51.5 40.8 47.5 43 43.5 45 L55.5 45 Z" fill="url(#soplos-v2-orange)" />
-      <path d="M55.5 41.8 C52.5 43 50 44 48 45 L55.5 45 Z" fill="url(#soplos-v2-gold)" />
+      <path d="M35.5 45 C39.8 44.8 42.6 42.2 46.4 40.4 C50.2 38.6 52.8 35.8 55.5 31.2 L55.5 45 Z" fill="url(#soplos-v2-darkwave)" />
+      <path d="M40.8 45 C44.2 44.8 46.8 43.2 49.8 41.6 C52.4 40.2 54.1 38.2 55.5 35.4 L55.5 45 Z" fill="url(#soplos-v2-orange)" />
+      <path d="M46.2 45 C48.8 44.9 50.8 44.1 52.6 43.1 C54.1 42.3 54.9 41.2 55.5 39.8 L55.5 45 Z" fill="url(#soplos-v2-gold)" />
 
       
       <circle cx="32" cy="28.5" r="8.8" fill="none" stroke="#e6b145" stroke-width="0.3" opacity="0.28" />
       <circle cx="32" cy="28.5" r="7.2" fill="none" stroke="#d97b29" stroke-width="0.3" stroke-dasharray="1.6 1.2" opacity="0.32" />
+
+      
+      <circle cx="37.1" cy="23.4" r="1.5" fill="url(#soplos-v2-ring-spark)" />
+      <circle cx="37.1" cy="23.4" r="0.45" fill="#ffffff" opacity="0.9" />
 
       
       <circle cx="15.2" cy="34.2" r="1.9" fill="url(#soplos-v2-soft-orange)" />
