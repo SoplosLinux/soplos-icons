@@ -2,7 +2,7 @@
 
 All notable changes to Soplos Icons are documented in this file.
 
-## [1.0.0-7] - Not yed published
+## [1.0.0-7] - 2026-12-08
 
 ### Added
 - Add more apps icons
@@ -10,7 +10,7 @@ All notable changes to Soplos Icons are documented in this file.
 ### Changed
 - Improve inherits
 - Improve actions icons
-- Computer and destkop places icons with new 2027 style
+- Computer and desktop places icons with new 2027 style
 
 ## [1.0.0-6] - 2026-12-08
 
