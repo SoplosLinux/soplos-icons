@@ -4,6 +4,9 @@ All notable changes to Soplos Icons are documented in this file.
 
 ## [1.0.0-6] - Not yet published
 
+### Added
+- Add more actions icons
+
 
 ### Changed
 - Inherits changed to tela-soplos for better homogenization
