@@ -2,14 +2,18 @@
 
 All notable changes to Soplos Icons are documented in this file.
 
-## [1.0.0-6] - Not yet published
+## [1.0.0-6] - 2026-12-08
 
 ### Added
 - Add more actions icons
 
-
 ### Changed
 - Inherits changed to tela-soplos for better homogenization
+- Improve category icons (development, engineering, programming, science)
+- Update home place icons
+
+### Fixed
+- Remove problematic symbolic links in places
 
 
 ## [1.0.0-5] - 2026-12-07
