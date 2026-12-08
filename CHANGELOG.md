@@ -10,6 +10,7 @@ All notable changes to Soplos Icons are documented in this file.
 ### Changed
 - Improve inherits
 - Improve actions icons
+- Computer and destkop places icons with new 2027 style
 
 ## [1.0.0-6] - 2026-12-08
 
