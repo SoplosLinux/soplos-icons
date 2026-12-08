@@ -2,6 +2,15 @@
 
 All notable changes to Soplos Icons are documented in this file.
 
+## [1.0.0-7] - Not yed published
+
+### Added
+- Add more apps icons
+
+### Changed
+- Improve inherits
+- Improve actions icons
+
 ## [1.0.0-6] - 2026-12-08
 
 ### Added
