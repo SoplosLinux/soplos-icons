@@ -30,8 +30,8 @@
       <stop offset="1" stop-color="#140e08" />
     </linearGradient>
     <radialGradient id="soplos-v2-glow" cx="32" cy="28.5" r="16" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#f79c24" stop-opacity="0.55" />
-      <stop offset="0.55" stop-color="#c96414" stop-opacity="0.18" />
+      <stop offset="0" stop-color="#f79c24" stop-opacity="0.5" />
+      <stop offset="0.55" stop-color="#c96414" stop-opacity="0.16" />
       <stop offset="1" stop-color="#1f150c" stop-opacity="0" />
     </radialGradient>
     <linearGradient id="soplos-v2-orange" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -45,6 +45,21 @@
     <linearGradient id="soplos-v2-darkwave" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0" stop-color="#23282e" />
       <stop offset="1" stop-color="#15181c" />
+    </linearGradient>
+
+    
+    <pattern id="soplos-v2-grid" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M 4 0 L 0 0 0 4" fill="none" stroke="#e6b145" stroke-width="0.2" opacity="0.16" />
+    </pattern>
+
+    
+    <linearGradient id="soplos-v2-soft-orange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#e87a2e" stop-opacity="0.55" />
+      <stop offset="1" stop-color="#b85418" stop-opacity="0.4" />
+    </linearGradient>
+    <linearGradient id="soplos-v2-soft-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#e6b145" stop-opacity="0.5" />
+      <stop offset="1" stop-color="#b88425" stop-opacity="0.35" />
     </linearGradient>
 
     
@@ -100,6 +115,7 @@
     
     <g clip-path="url(#clip-path-1)">
       <rect x="8.5" y="12" width="47" height="33" fill="url(#soplos-v2-bg)" />
+      <rect x="8.5" y="12" width="47" height="33" fill="url(#soplos-v2-grid)" />
       <circle cx="32" cy="28.5" r="16" fill="url(#soplos-v2-glow)" />
 
       
@@ -112,8 +128,25 @@
       <path d="M55.5 41.8 C52.5 43 50 44 48 45 L55.5 45 Z" fill="url(#soplos-v2-gold)" />
 
       
-      <circle cx="32" cy="28.5" r="8.8" fill="none" stroke="#f7b348" stroke-width="0.35" opacity="0.45" />
-      <circle cx="32" cy="28.5" r="7.2" fill="none" stroke="#ff8c24" stroke-width="0.35" stroke-dasharray="1.6 1.2" opacity="0.5" />
+      <circle cx="32" cy="28.5" r="8.8" fill="none" stroke="#e6b145" stroke-width="0.3" opacity="0.28" />
+      <circle cx="32" cy="28.5" r="7.2" fill="none" stroke="#d97b29" stroke-width="0.3" stroke-dasharray="1.6 1.2" opacity="0.32" />
+
+      
+      <circle cx="15.2" cy="34.2" r="1.9" fill="url(#soplos-v2-soft-orange)" />
+      <circle cx="18.6" cy="38.6" r="1.2" fill="url(#soplos-v2-soft-gold)" />
+      <circle cx="46.5" cy="19.5" r="1.8" fill="url(#soplos-v2-soft-gold)" />
+      <circle cx="50.4" cy="23.4" r="1.15" fill="url(#soplos-v2-soft-orange)" />
+
+      
+      <circle cx="26.5" cy="15.2" r="0.45" fill="#e6b145" opacity="0.35" />
+      <circle cx="37.8" cy="14.6" r="0.4" fill="#d97b29" opacity="0.3" />
+      <circle cx="41.2" cy="18.2" r="0.5" fill="#f2d488" opacity="0.4" />
+      <circle cx="13.5" cy="26.8" r="0.4" fill="#e6b145" opacity="0.3" />
+      <circle cx="22.8" cy="40.5" r="0.45" fill="#d97b29" opacity="0.32" />
+      <circle cx="29.4" cy="42.1" r="0.4" fill="#e6b145" opacity="0.3" />
+      <circle cx="44.2" cy="31.4" r="0.45" fill="#e6b145" opacity="0.3" />
+      <circle cx="48.8" cy="28.9" r="0.4" fill="#d97b29" opacity="0.28" />
+      <circle cx="39.6" cy="38.2" r="0.4" fill="#e6b145" opacity="0.28" />
 
       
       <polygon points="8.5,12 55.5,12 35,28" fill="url(#linear-gradient-7)" />
