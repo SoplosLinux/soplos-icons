@@ -2,6 +2,11 @@
 
 All notable changes to Soplos Icons are documented in this file.
 
+## [1.0.0-8] - Not yet published
+
+### Added
+- Add more categories icons
+
 ## [1.0.0-7] - 2026-12-08
 
 ### Added

@@ -1,27 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <defs>
-    <linearGradient id="soplos-prog-grad" x1="0%" y1="100%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ef5a33" />
-      <stop offset="50%" stop-color="#ff7d2e" />
-      <stop offset="100%" stop-color="#fec431" />
+    
+    <linearGradient id="win-border-prog" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffc119" />
+      <stop offset="100%" stop-color="#f26419" />
     </linearGradient>
 
-    <filter id="soplos-prog-shadow" x="-15%" y="-15%" width="130%" height="130%">
-      <feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#000000" flood-opacity="0.35" />
+    
+    <linearGradient id="badge-grad-prog" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffc82c" />
+      <stop offset="100%" stop-color="#f26419" />
+    </linearGradient>
+
+    
+    <filter id="drop-shadow-prog" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.32" />
+    </filter>
+
+    
+    <filter id="warm-glow-prog" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="4.5" />
     </filter>
   </defs>
 
-  <g filter="url(#soplos-prog-shadow)" fill="none" stroke="url(#soplos-prog-grad)" stroke-linecap="round" stroke-linejoin="round">
+  
+  <ellipse cx="62" cy="96" rx="46" ry="4.5" fill="#ff9d42" fill-opacity="0.55" filter="url(#warm-glow-prog)" />
+
+  
+  <g filter="url(#drop-shadow-prog)">
     
-    <path d="M 19 14 C 14 14 13 17 13 21 L 13 27 C 13 30 10.5 32 8 32 C 10.5 32 13 34 13 37 L 13 43 C 13 47 14 50 19 50" stroke-width="4.2" />
+    <rect x="12" y="16" width="84" height="69" rx="7.5" ry="7.5" fill="#4b4d52" stroke="url(#win-border-prog)" stroke-width="1.6" />
 
     
-    <path d="M 45 14 C 50 14 51 17 51 21 L 51 27 C 51 30 53.5 32 56 32 C 53.5 32 51 34 51 37 L 51 43 C 51 47 50 50 45 50" stroke-width="4.2" />
+    <circle cx="22.5" cy="25.5" r="2.8" fill="#ff5f56" />
+    <circle cx="30.5" cy="25.5" r="2.8" fill="#ffbd2e" />
+    <circle cx="38.5" cy="25.5" r="2.8" fill="#27c93f" />
 
     
-    <polyline points="22,26 29,32 22,38" stroke-width="4.2" />
+    <rect x="17" y="32.5" width="74" height="47.5" rx="4" ry="4" fill="#1f2124" stroke="#f58a1f" stroke-width="0.9" />
 
     
-    <line x1="33" y1="39" x2="42" y2="39" stroke-width="4.2" />
+    <g stroke="#f5931e" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <polyline points="22.5,39.5 28,44 22.5,48.5" />
+      <line x1="31.5" y1="48.5" x2="39" y2="48.5" />
+    </g>
+
+    
+    <rect x="22.5" y="54" width="17" height="2.6" rx="1.3" fill="#f7a824" />
+    <rect x="41.5" y="54" width="24" height="2.6" rx="1.3" fill="#dcd6c8" />
+
+    <rect x="27" y="59.5" width="29" height="2.6" rx="1.3" fill="#dcd6c8" />
+    <rect x="27" y="65" width="22" height="2.6" rx="1.3" fill="#dcd6c8" />
+    <rect x="27" y="70.5" width="15" height="2.6" rx="1.3" fill="#8c8881" />
+
+    
+    <rect x="22.5" y="75.5" width="3.6" height="2.6" rx="1.3" fill="#dcd6c8" />
+  </g>
+
+  
+  <g filter="url(#drop-shadow-prog)">
+    <circle cx="88.5" cy="80.5" r="18.5" fill="#2c2e33" stroke="url(#badge-grad-prog)" stroke-width="2.4" />
+    <g stroke="url(#badge-grad-prog)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      
+      <path d="M 83.5 72.5 C 80.8 72.5 80.2 74.2 80.2 76.2 L 80.2 78.5 C 80.2 79.8 79 80.5 77.5 80.5 C 79 80.5 80.2 81.2 80.2 82.5 L 80.2 84.8 C 80.2 86.8 80.8 88.5 83.5 88.5" />
+      
+      <path d="M 93.5 72.5 C 96.2 72.5 96.8 74.2 96.8 76.2 L 96.8 78.5 C 96.8 79.8 98 80.5 99.5 80.5 C 98 80.5 96.8 81.2 96.8 82.5 L 96.8 84.8 C 96.8 86.8 96.2 88.5 93.5 88.5" />
+    </g>
   </g>
 </svg>

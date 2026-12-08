@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="win-border-gam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffc119" />
+      <stop offset="100%" stop-color="#f26419" />
+    </linearGradient>
+
+    <linearGradient id="pad-grad-gam" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffc82c" />
+      <stop offset="100%" stop-color="#f26419" />
+    </linearGradient>
+
+    <filter id="drop-shadow-gam" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.32" />
+    </filter>
+
+    <filter id="warm-glow-gam" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="4.5" />
+    </filter>
+  </defs>
+
+  
+  <ellipse cx="62" cy="96" rx="46" ry="4.5" fill="#ff9d42" fill-opacity="0.55" filter="url(#warm-glow-gam)" />
+
+  
+  <g filter="url(#drop-shadow-gam)">
+    <rect x="12" y="16" width="84" height="69" rx="7.5" ry="7.5" fill="#4b4d52" stroke="url(#win-border-gam)" stroke-width="1.6" />
+
+    <circle cx="22.5" cy="25.5" r="2.8" fill="#ff5f56" />
+    <circle cx="30.5" cy="25.5" r="2.8" fill="#ffbd2e" />
+    <circle cx="38.5" cy="25.5" r="2.8" fill="#27c93f" />
+
+    <rect x="17" y="32.5" width="74" height="47.5" rx="4" ry="4" fill="#1f2124" stroke="#f58a1f" stroke-width="0.9" />
+
+    
+    <polygon points="30,36.5 32.1,40.8 36.8,41.5 33.4,44.8 34.2,49.5 30,47.3 25.8,49.5 26.6,44.8 23.2,41.5 27.9,40.8" fill="none" stroke="#f5931e" stroke-width="1.5" stroke-linejoin="round" />
+
+    
+    <rect x="22.5" y="54" width="17" height="2.6" rx="1.3" fill="#f7a824" />
+    <rect x="41.5" y="54" width="24" height="2.6" rx="1.3" fill="#dcd6c8" />
+
+    <rect x="27" y="59.5" width="29" height="2.6" rx="1.3" fill="#dcd6c8" />
+    <rect x="27" y="65" width="22" height="2.6" rx="1.3" fill="#dcd6c8" />
+    <rect x="27" y="70.5" width="15" height="2.6" rx="1.3" fill="#8c8881" />
+
+    <rect x="22.5" y="75.5" width="3.6" height="2.6" rx="1.3" fill="#dcd6c8" />
+  </g>
+
+  
+  <g filter="url(#drop-shadow-gam)">
+    <path d="M 73.5 69 L 101.5 69 C 106.5 69 110 73 111 78.5 L 113 88.5 C 113.8 92.5 110.5 96 106.5 95.5 C 104 95.2 102 93.2 100.5 90.5 L 98 86 L 77 86 L 74.5 90.5 C 73 93.2 71 95.2 68.5 95.5 C 64.5 96 61.2 92.5 62 88.5 L 64 78.5 C 65 73 68.5 69 73.5 69 Z" fill="#2c2e33" stroke="url(#pad-grad-gam)" stroke-width="1.8" stroke-linejoin="round" />
+
+    
+    <line x1="74.5" y1="74.5" x2="74.5" y2="81.5" stroke="#ffc119" stroke-width="2.4" stroke-linecap="round" />
+    <line x1="71" y1="78" x2="78" y2="78" stroke="#ffc119" stroke-width="2.4" stroke-linecap="round" />
+
+    
+    <circle cx="99.5" cy="75.5" r="1.8" fill="#ffc82c" />
+    <circle cx="103" cy="78.5" r="1.8" fill="#f7941d" />
+    <circle cx="96" cy="78.5" r="1.8" fill="#f7941d" />
+    <circle cx="99.5" cy="81.5" r="1.8" fill="#f26419" />
+  </g>
+</svg>
