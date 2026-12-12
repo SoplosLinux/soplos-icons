@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="soplos-grad-rson" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd043" />
+      <stop offset="55%" stop-color="#ff7d2e" />
+      <stop offset="100%" stop-color="#e85318" />
+    </linearGradient>
+    <linearGradient id="soplos-dark-rson" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#383c44" />
+      <stop offset="100%" stop-color="#202328" />
+    </linearGradient>
+    <filter id="shadow-rson" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.38" />
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow-rson)">
+    
+    <circle cx="60" cy="60" r="38" fill="url(#soplos-dark-rson)" stroke="url(#soplos-grad-rson)" stroke-width="2.6" />
+    <circle cx="60" cy="60" r="29" fill="url(#soplos-grad-rson)" opacity="0.18" />
+
+    
+    <path d="M 60 36 A 14 14 0 0 1 71 59 C 68.5 62 67 64.5 67 68 H 53 C 53 64.5 51.5 62 49 59 A 14 14 0 0 1 60 36 Z" fill="url(#soplos-grad-rson)" />
+    <line x1="54" y1="73" x2="66" y2="73" stroke="#ffd043" stroke-width="2.8" stroke-linecap="round" />
+    <line x1="56" y1="78" x2="64" y2="78" stroke="#ff9d42" stroke-width="2.6" stroke-linecap="round" />
+
+    
+    <line x1="60" y1="26" x2="60" y2="30" stroke="#ffd043" stroke-width="2.4" stroke-linecap="round" />
+    <line x1="38" y1="36" x2="41" y2="39" stroke="#ffd043" stroke-width="2.4" stroke-linecap="round" />
+    <line x1="82" y1="36" x2="79" y2="39" stroke="#ffd043" stroke-width="2.4" stroke-linecap="round" />
+    <line x1="32" y1="54" x2="36" y2="54" stroke="#ff9d42" stroke-width="2.4" stroke-linecap="round" />
+    <line x1="88" y1="54" x2="84" y2="54" stroke="#ff9d42" stroke-width="2.4" stroke-linecap="round" />
+  </g>
+
+  
+  <g filter="url(#shadow-rson)">
+    <circle cx="94" cy="94" r="14.5" fill="url(#soplos-grad-rson)" stroke="#23262b" stroke-width="2.5" />
+    <polyline points="89.5,94.5 92.8,97.8 99,90.5" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

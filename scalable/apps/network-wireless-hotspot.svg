@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="soplos-grad-nwh" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd043" />
+      <stop offset="55%" stop-color="#ff7d2e" />
+      <stop offset="100%" stop-color="#e85318" />
+    </linearGradient>
+    <linearGradient id="soplos-dark-nwh" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#383c44" />
+      <stop offset="100%" stop-color="#202328" />
+    </linearGradient>
+    <filter id="shadow-nwh" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.38" />
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow-nwh)">
+    
+    <circle cx="60" cy="60" r="38" fill="url(#soplos-dark-nwh)" stroke="url(#soplos-grad-nwh)" stroke-width="2.6" />
+    <circle cx="60" cy="60" r="30" fill="#181b20" stroke="#4a505c" stroke-width="1.2" />
+
+    
+    <path d="M 38 45 A 26 26 0 0 1 82 45" fill="none" stroke="#ffd043" stroke-width="2.8" stroke-linecap="round" />
+    <path d="M 44 52 A 18 18 0 0 1 76 52" fill="none" stroke="#ff9d42" stroke-width="2.8" stroke-linecap="round" />
+    <path d="M 50 59 A 10.5 10.5 0 0 1 70 59" fill="none" stroke="#e85318" stroke-width="2.8" stroke-linecap="round" />
+
+    
+    <line x1="60" y1="66" x2="60" y2="83" stroke="url(#soplos-grad-nwh)" stroke-width="3.4" stroke-linecap="round" />
+    <line x1="53" y1="83" x2="67" y2="83" stroke="#ff9d42" stroke-width="2.8" stroke-linecap="round" />
+    <circle cx="60" cy="65" r="4.5" fill="url(#soplos-grad-nwh)" />
+  </g>
+
+  
+  <g filter="url(#shadow-nwh)">
+    <circle cx="94" cy="94" r="14.5" fill="url(#soplos-grad-nwh)" stroke="#23262b" stroke-width="2.5" />
+    <path d="M 88.5 92.5 A 7.5 7.5 0 0 1 99.5 92.5" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" />
+    <path d="M 91 95 A 4.2 4.2 0 0 1 97 95" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" />
+    <circle cx="94" cy="98" r="1.4" fill="#ffffff" />
+  </g>
+</svg>

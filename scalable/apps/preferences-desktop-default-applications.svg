@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="soplos-grad-pdda" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd043" />
+      <stop offset="55%" stop-color="#ff7d2e" />
+      <stop offset="100%" stop-color="#e85318" />
+    </linearGradient>
+    <linearGradient id="soplos-dark-pdda" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#383c44" />
+      <stop offset="100%" stop-color="#202328" />
+    </linearGradient>
+    <filter id="shadow-pdda" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.38" />
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow-pdda)">
+    
+    <rect x="20" y="20" width="80" height="80" rx="22" fill="url(#soplos-dark-pdda)" stroke="url(#soplos-grad-pdda)" stroke-width="2.6" />
+    <rect x="26" y="26" width="68" height="68" rx="17" fill="#181b20" stroke="#4a505c" stroke-width="1.2" />
+
+    
+    <rect x="33" y="33" width="21" height="21" rx="6" fill="url(#soplos-grad-pdda)" />
+    <polygon points="41,38.5 48,43.5 41,48.5" fill="#181b20" />
+
+    <rect x="60" y="33" width="21" height="21" rx="6" fill="#252932" stroke="#ff9d42" stroke-width="1.8" />
+    <circle cx="70.5" cy="43.5" r="5" fill="none" stroke="#ffd043" stroke-width="2" />
+
+    <rect x="33" y="60" width="21" height="21" rx="6" fill="#252932" stroke="#4a505c" stroke-width="1.5" />
+    <line x1="38" y1="67.5" x2="49" y2="67.5" stroke="#dcd6c8" stroke-width="2" stroke-linecap="round" />
+    <line x1="38" y1="73" x2="46" y2="73" stroke="#8e96a4" stroke-width="2" stroke-linecap="round" />
+
+    <rect x="60" y="60" width="21" height="21" rx="6" fill="#252932" stroke="#4a505c" stroke-width="1.5" />
+    <circle cx="67.5" cy="70.5" r="2.2" fill="#ffd043" />
+    <circle cx="73.5" cy="70.5" r="2.2" fill="#ff7d2e" />
+  </g>
+
+  
+  <g filter="url(#shadow-pdda)">
+    <circle cx="94" cy="94" r="14.5" fill="#23262b" stroke="url(#soplos-grad-pdda)" stroke-width="2.5" />
+    <path d="M 88.5 94.5 L 92.2 98.2 L 99.8 90.2" fill="none" stroke="#ffd043" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>
