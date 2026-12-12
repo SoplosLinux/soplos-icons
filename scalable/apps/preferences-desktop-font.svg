@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="soplos-grad-pdf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd043" />
+      <stop offset="55%" stop-color="#ff7d2e" />
+      <stop offset="100%" stop-color="#e85318" />
+    </linearGradient>
+    <linearGradient id="soplos-dark-pdf" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#383c44" />
+      <stop offset="100%" stop-color="#202328" />
+    </linearGradient>
+    <filter id="shadow-pdf" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.38" />
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow-pdf)">
+    
+    <rect x="22" y="22" width="80" height="80" rx="14" fill="url(#soplos-dark-pdf)" stroke="url(#soplos-grad-pdf)" stroke-width="2.6" />
+    <rect x="29" y="29" width="66" height="66" rx="9" fill="#181b20" stroke="#4a505c" stroke-width="1.3" />
+
+    
+    <path d="M 38 78 L 51 40 L 64 78 M 42.5 66 H 59.5" fill="none" stroke="url(#soplos-grad-pdf)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+
+    
+    <rect x="70" y="45" width="18" height="3.2" rx="1.6" fill="#ffd043" />
+    <rect x="70" y="54" width="15" height="2.8" rx="1.4" fill="#ff9d42" />
+    <rect x="70" y="63" width="18" height="2.8" rx="1.4" fill="#dcd6c8" />
+    <rect x="70" y="72" width="12" height="2.8" rx="1.4" fill="#f26419" />
+  </g>
+
+  
+  <g filter="url(#shadow-pdf)">
+    <circle cx="94" cy="94" r="14.5" fill="#23262b" stroke="url(#soplos-grad-pdf)" stroke-width="2.5" />
+    <path d="M 90.5 98 L 94 90 L 97.5 98 M 91.8 95.3 H 96.2" fill="none" stroke="#ffd043" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

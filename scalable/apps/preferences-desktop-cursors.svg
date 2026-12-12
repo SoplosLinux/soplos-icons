@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="soplos-grad-pdc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd043" />
+      <stop offset="55%" stop-color="#ff7d2e" />
+      <stop offset="100%" stop-color="#e85318" />
+    </linearGradient>
+    <linearGradient id="soplos-dark-pdc" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#383c44" />
+      <stop offset="100%" stop-color="#202328" />
+    </linearGradient>
+    <filter id="shadow-pdc" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.38" />
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow-pdc)">
+    
+    <polygon points="32,20 32,88 50,70 62,94 73,89 61,65 84,65" fill="url(#soplos-dark-pdc)" stroke="url(#soplos-grad-pdc)" stroke-width="2.8" stroke-linejoin="round" />
+    
+    <line x1="40" y1="34" x2="40" y2="70" stroke="#ffd043" stroke-width="2" stroke-linecap="round" />
+  </g>
+
+  
+  <g filter="url(#shadow-pdc)">
+    <circle cx="94" cy="94" r="14.5" fill="#23262b" stroke="url(#soplos-grad-pdc)" stroke-width="2.5" />
+    <polygon points="90,89 90,99 93.5,95.5 96,100 98.5,98.8 96,94.3 100.5,94.3" fill="#ffd043" />
+  </g>
+</svg>

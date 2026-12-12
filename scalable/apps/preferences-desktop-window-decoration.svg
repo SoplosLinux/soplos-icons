@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="soplos-grad-pdwd" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd043" />
+      <stop offset="55%" stop-color="#ff7d2e" />
+      <stop offset="100%" stop-color="#e85318" />
+    </linearGradient>
+    <linearGradient id="soplos-dark-pdwd" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#383c44" />
+      <stop offset="100%" stop-color="#202328" />
+    </linearGradient>
+    <filter id="shadow-pdwd" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.38" />
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow-pdwd)">
+    
+    <rect x="20" y="24" width="84" height="68" rx="11" fill="url(#soplos-dark-pdwd)" stroke="url(#soplos-grad-pdwd)" stroke-width="2.6" />
+    
+    <path d="M 21.5 35 A 9.5 9.5 0 0 1 31 25.5 H 93 A 9.5 9.5 0 0 1 102.5 35 V 42 H 21.5 Z" fill="#2c3038" />
+    <line x1="21.5" y1="42" x2="102.5" y2="42" stroke="#ff9d42" stroke-width="1.6" />
+
+    
+    <circle cx="76" cy="34" r="3.4" fill="#ffd043" />
+    <circle cx="85" cy="34" r="3.4" fill="#ff9d42" />
+    <circle cx="94" cy="34" r="3.4" fill="#f26419" />
+
+    
+    <rect x="30" y="52" width="44" height="4" rx="2" fill="#4a505c" />
+    <rect x="30" y="62" width="32" height="4" rx="2" fill="#4a505c" />
+    <rect x="30" y="72" width="52" height="4" rx="2" fill="#4a505c" />
+  </g>
+
+  
+  <g filter="url(#shadow-pdwd)">
+    <circle cx="94" cy="94" r="14.5" fill="url(#soplos-grad-pdwd)" stroke="#23262b" stroke-width="2.5" />
+    <circle cx="94" cy="94" r="5" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="3.2 1.8" />
+    <circle cx="94" cy="94" r="1.7" fill="#ffffff" />
+  </g>
+</svg>

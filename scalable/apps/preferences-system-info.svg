@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="soplos-grad-psin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd043" />
+      <stop offset="55%" stop-color="#ff7d2e" />
+      <stop offset="100%" stop-color="#e85318" />
+    </linearGradient>
+    <linearGradient id="soplos-dark-psin" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#383c44" />
+      <stop offset="100%" stop-color="#202328" />
+    </linearGradient>
+    <filter id="shadow-psin" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.38" />
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow-psin)">
+    
+    <circle cx="60" cy="60" r="38" fill="url(#soplos-dark-psin)" stroke="url(#soplos-grad-psin)" stroke-width="2.6" />
+    <circle cx="60" cy="60" r="31.5" fill="none" stroke="#4a505c" stroke-width="1.3" />
+
+    
+    <circle cx="60" cy="40" r="4.2" fill="#ffd043" />
+    <rect x="56.8" y="51" width="6.4" height="28" rx="3.2" fill="url(#soplos-grad-psin)" />
+  </g>
+
+  
+  <g filter="url(#shadow-psin)">
+    <circle cx="94" cy="94" r="14.5" fill="url(#soplos-grad-psin)" stroke="#23262b" stroke-width="2.5" />
+    <circle cx="94" cy="94" r="5" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="3.2 1.8" />
+    <circle cx="94" cy="94" r="1.7" fill="#ffffff" />
+  </g>
+</svg>

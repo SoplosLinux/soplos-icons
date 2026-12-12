@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="soplos-grad-pdks" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd043" />
+      <stop offset="55%" stop-color="#ff7d2e" />
+      <stop offset="100%" stop-color="#e85318" />
+    </linearGradient>
+    <linearGradient id="soplos-dark-pdks" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#383c44" />
+      <stop offset="100%" stop-color="#202328" />
+    </linearGradient>
+    <filter id="shadow-pdks" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.38" />
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow-pdks)">
+    
+    <rect x="22" y="28" width="32" height="32" rx="8" fill="url(#soplos-dark-pdks)" stroke="url(#soplos-grad-pdks)" stroke-width="2.4" />
+    <rect x="28" y="34" width="20" height="20" rx="4" fill="none" stroke="#ffd043" stroke-width="1.8" />
+
+    <rect x="64" y="28" width="32" height="32" rx="8" fill="url(#soplos-dark-pdks)" stroke="#ff9d42" stroke-width="2.2" />
+    <line x1="74" y1="44" x2="86" y2="44" stroke="#ffd043" stroke-width="2.4" stroke-linecap="round" />
+    <line x1="80" y1="38" x2="80" y2="50" stroke="#ffd043" stroke-width="2.4" stroke-linecap="round" />
+
+    
+    <rect x="34" y="68" width="50" height="24" rx="7" fill="url(#soplos-dark-pdks)" stroke="url(#soplos-grad-pdks)" stroke-width="2.4" />
+    <rect x="44" y="78" width="30" height="4" rx="2" fill="url(#soplos-grad-pdks)" />
+  </g>
+
+  
+  <g filter="url(#shadow-pdks)">
+    <circle cx="94" cy="94" r="14.5" fill="#23262b" stroke="url(#soplos-grad-pdks)" stroke-width="2.5" />
+    <polyline points="90,94 94,90 98,94" fill="none" stroke="#ffd043" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="94" y1="90.5" x2="94" y2="99.5" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" />
+  </g>
+</svg>

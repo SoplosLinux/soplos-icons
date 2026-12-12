@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="soplos-grad-tcs" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd043" />
+      <stop offset="55%" stop-color="#ff7d2e" />
+      <stop offset="100%" stop-color="#e85318" />
+    </linearGradient>
+    <linearGradient id="soplos-dark-tcs" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#383c44" />
+      <stop offset="100%" stop-color="#202328" />
+    </linearGradient>
+    <filter id="shadow-tcs" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.38" />
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow-tcs)">
+    
+    <path d="M 28 20 H 74 L 92 38 V 88 C 92 93.5 87.5 98 82 98 H 28 C 22.5 98 18 93.5 18 88 V 30 C 18 24.5 22.5 20 28 20 Z" fill="url(#soplos-dark-tcs)" stroke="url(#soplos-grad-tcs)" stroke-width="2.6" stroke-linejoin="round" />
+    
+    <path d="M 74 20 V 38 H 92" fill="none" stroke="#ff9d42" stroke-width="2.2" stroke-linejoin="round" />
+
+    
+    <path d="M 32 56 L 41 34 L 50 56 M 35 49 H 47" fill="none" stroke="#ffd043" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+
+    
+    <line x1="56" y1="44" x2="68" y2="44" stroke="#8e96a4" stroke-width="2.6" stroke-linecap="round" />
+    <line x1="56" y1="53" x2="78" y2="53" stroke="#8e96a4" stroke-width="2.6" stroke-linecap="round" />
+    <line x1="32" y1="68" x2="78" y2="68" stroke="#dcd6c8" stroke-width="2.6" stroke-linecap="round" />
+
+    <path d="M 32 79 Q 38 75 44 79 T 56 79 T 68 79 T 80 79" fill="none" stroke="url(#soplos-grad-tcs)" stroke-width="2.6" stroke-linecap="round" />
+  </g>
+
+  
+  <g filter="url(#shadow-tcs)">
+    <circle cx="94" cy="94" r="14.5" fill="url(#soplos-grad-tcs)" stroke="#23262b" stroke-width="2.5" />
+    <polyline points="89.5,94.5 92.8,97.8 99,90.5" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

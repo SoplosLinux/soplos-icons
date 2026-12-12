@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="soplos-grad-pssu" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd043" />
+      <stop offset="55%" stop-color="#ff7d2e" />
+      <stop offset="100%" stop-color="#e85318" />
+    </linearGradient>
+    <linearGradient id="soplos-dark-pssu" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#383c44" />
+      <stop offset="100%" stop-color="#202328" />
+    </linearGradient>
+    <filter id="shadow-pssu" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.38" />
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow-pssu)">
+    
+    <rect x="24" y="24" width="72" height="72" rx="14" fill="url(#soplos-dark-pssu)" stroke="url(#soplos-grad-pssu)" stroke-width="2.6" />
+    <line x1="25.5" y1="45" x2="94.5" y2="45" stroke="#4a505c" stroke-width="1.6" />
+    <line x1="60" y1="25.5" x2="60" y2="45" stroke="#ff9d42" stroke-width="1.8" />
+
+    
+    <line x1="60" y1="53" x2="60" y2="79" stroke="#ffd043" stroke-width="3.6" stroke-linecap="round" />
+    <polyline points="49,69 60,80 71,69" fill="none" stroke="url(#soplos-grad-pssu)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  
+  <g filter="url(#shadow-pssu)">
+    <circle cx="94" cy="94" r="14.5" fill="url(#soplos-grad-pssu)" stroke="#23262b" stroke-width="2.5" />
+    <polyline points="90,94 93,97 99,91" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>
