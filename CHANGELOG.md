@@ -2,7 +2,7 @@
 
 All notable changes to Soplos Icons are documented in this file.
 
-## [1.0.0-8] - Not yet published
+## [1.0.0-8] - 2026-12-12
 
 ### Added
 - System Monitor & Task Managers: `system-monitor`, `utilities-system-monitor`, `org.kde.plasma-systemmonitor`, `org.xfce.taskmanager`, `xfce4-taskmanager`.
