@@ -1,74 +1,51 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <defs>
-    
-    <linearGradient id="win-border" x1="0%" y1="0%" x2="0%" y2="100%">
+    <linearGradient id="win-border-dev" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#ffc119" />
       <stop offset="100%" stop-color="#f26419" />
     </linearGradient>
 
-    
-    <linearGradient id="pencil-body" x1="0%" y1="100%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ff8c1a" />
-      <stop offset="100%" stop-color="#ffc82c" />
+    <linearGradient id="badge-grad-dev" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffc82c" />
+      <stop offset="100%" stop-color="#f26419" />
     </linearGradient>
 
-    
-    <filter id="drop-shadow" x="-15%" y="-15%" width="135%" height="135%">
+    <filter id="drop-shadow-dev" x="-15%" y="-15%" width="135%" height="135%">
       <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.32" />
     </filter>
 
-    
-    <filter id="warm-glow" x="-20%" y="-40%" width="140%" height="180%">
+    <filter id="warm-glow-dev" x="-20%" y="-40%" width="140%" height="180%">
       <feGaussianBlur stdDeviation="4.5" />
     </filter>
   </defs>
 
-  
-  <ellipse cx="62" cy="96" rx="46" ry="4.5" fill="#ff9d42" fill-opacity="0.55" filter="url(#warm-glow)" />
+  <ellipse cx="62" cy="96" rx="46" ry="4.5" fill="#ff9d42" fill-opacity="0.55" filter="url(#warm-glow-dev)" />
 
-  
-  <g filter="url(#drop-shadow)">
-    
-    <rect x="12" y="16" width="84" height="69" rx="7.5" ry="7.5" fill="#4b4d52" stroke="url(#win-border)" stroke-width="1.6" />
+  <g filter="url(#drop-shadow-dev)">
+    <rect x="12" y="16" width="84" height="69" rx="7.5" ry="7.5" fill="#4b4d52" stroke="url(#win-border-dev)" stroke-width="1.6" />
 
-    
     <circle cx="22.5" cy="25.5" r="2.8" fill="#ff5f56" />
     <circle cx="30.5" cy="25.5" r="2.8" fill="#ffbd2e" />
     <circle cx="38.5" cy="25.5" r="2.8" fill="#27c93f" />
 
-    
     <rect x="17" y="32.5" width="74" height="47.5" rx="4" ry="4" fill="#1f2124" stroke="#f58a1f" stroke-width="0.9" />
 
     
-    <g stroke="#f5931e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
-      <polyline points="28,39 23,43.5 28,48" />
-      <line x1="35" y1="38" x2="31" y2="49" />
-      <polyline points="38,39 43,43.5 38,48" />
-    </g>
+    <polyline points="32,44 23,53 32,62" fill="none" stroke="#ffc119" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline points="48,44 57,53 48,62" fill="none" stroke="#f26419" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="43" y1="41" x2="37" y2="65" stroke="#ff9d42" stroke-width="2.2" stroke-linecap="round" />
 
     
-    <rect x="22.5" y="53" width="17" height="2.6" rx="1.3" fill="#f7a824" />
-    <rect x="41.5" y="53" width="25" height="2.6" rx="1.3" fill="#dcd6c8" />
-
-    <rect x="28" y="58.5" width="31" height="2.6" rx="1.3" fill="#dcd6c8" />
-    <rect x="28" y="64" width="24.5" height="2.6" rx="1.3" fill="#dcd6c8" />
-    <rect x="28" y="69.5" width="17" height="2.6" rx="1.3" fill="#8c8881" />
-
-    
-    <rect x="22.5" y="75" width="3.6" height="2.6" rx="1.3" fill="#dcd6c8" />
+    <rect x="63" y="43" width="21" height="2.8" rx="1.4" fill="#ffc82c" />
+    <rect x="67" y="49.5" width="17" height="2.6" rx="1.3" fill="#dcd6c8" />
+    <rect x="67" y="55.5" width="13" height="2.6" rx="1.3" fill="#ff9d42" />
+    <rect x="63" y="61.5" width="19" height="2.6" rx="1.3" fill="#8c8881" />
+    <rect x="63" y="67.5" width="11" height="2.6" rx="1.3" fill="#f26419" />
   </g>
 
   
-  <g filter="url(#drop-shadow)" transform="translate(89, 75) rotate(45)">
-    
-    <path d="M -5.8 -22 C -5.8 -25.2 -3.2 -27.8 0 -27.8 C 3.2 -27.8 5.8 -25.2 5.8 -22 L 5.8 -15 L -5.8 -15 Z" fill="#f25c19" />
-    
-    <rect x="-5.8" y="-15" width="11.6" height="6.5" fill="#2c2e33" />
-    
-    <rect x="-5.8" y="-8.5" width="11.6" height="19" fill="url(#pencil-body)" />
-    
-    <polygon points="-5.8,10.5 5.8,10.5 0,21.5" fill="#f7d6a8" />
-    
-    <polygon points="-2.1,17.5 2.1,17.5 0,21.5" fill="#232529" />
+  <g filter="url(#drop-shadow-dev)">
+    <circle cx="91" cy="79" r="17.5" fill="#2c2e33" stroke="url(#badge-grad-dev)" stroke-width="1.8" />
+    <path d="M 86.5 84.5 L 94.5 76.5 M 93.5 73.5 A 3.2 3.2 0 0 1 97.5 77.5 L 89.5 85.5 A 3.2 3.2 0 0 1 85.5 81.5 Z" fill="none" stroke="#ffc119" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
   </g>
 </svg>

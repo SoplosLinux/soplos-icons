@@ -1,22 +1,37 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Soplos Modern - accessibility">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="soplos-grad-orc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd043" />
+      <stop offset="55%" stop-color="#ff7d2e" />
+      <stop offset="100%" stop-color="#e85318" />
+    </linearGradient>
+    <linearGradient id="soplos-dark-orc" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#383c44" />
+      <stop offset="100%" stop-color="#202328" />
+    </linearGradient>
+    <filter id="shadow-orc" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.38" />
+    </filter>
+  </defs>
 
- <defs>
-   <linearGradient id="gold" x1=".1" y1="0" x2=".92" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffde3a"/><stop offset=".37" stop-color="#ffb800"/><stop offset=".72" stop-color="#ff9100"/><stop offset="1" stop-color="#fa5b07"/></linearGradient>
-   <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffc313"/><stop offset=".48" stop-color="#ff8500"/><stop offset="1" stop-color="#f34c15"/></linearGradient>
-   <linearGradient id="fire" x1=".2" y1="0" x2=".7" y2="1"><stop stop-color="#ffe100"/><stop offset=".43" stop-color="#ff8b08"/><stop offset=".8" stop-color="#f84d25"/><stop offset="1" stop-color="#e82058"/></linearGradient>
-   <linearGradient id="red" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#ffb350"/><stop offset=".5" stop-color="#ff5e21"/><stop offset="1" stop-color="#e52544"/></linearGradient>
-   <linearGradient id="metal" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#fcfdff"/><stop offset=".38" stop-color="#e5e8ec"/><stop offset=".75" stop-color="#aeb4c0"/><stop offset="1" stop-color="#737b89"/></linearGradient>
-   <linearGradient id="light" x1=".1" y1="0" x2=".8" y2="1"><stop stop-color="#ffffff"/><stop offset=".48" stop-color="#e9ebef"/><stop offset="1" stop-color="#b5bac4"/></linearGradient>
-   <linearGradient id="dark" x1=".2" y1="0" x2=".7" y2="1"><stop stop-color="#858b96"/><stop offset=".23" stop-color="#4b525e"/><stop offset=".65" stop-color="#313744"/><stop offset="1" stop-color="#1f242e"/></linearGradient>
-   <linearGradient id="panel" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#444a55"/><stop offset="1" stop-color="#191d25"/></linearGradient>
-   <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b6bbc4"/><stop offset=".23" stop-color="#5e6571"/><stop offset="1" stop-color="#20242d"/></linearGradient>
-   <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7ed74d"/><stop offset="1" stop-color="#1f8b36"/></linearGradient>
-   <linearGradient id="screen" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#f7a42a"/><stop offset=".58" stop-color="#fa6427"/><stop offset="1" stop-color="#e9274c"/></linearGradient>
-   <linearGradient id="azure" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8895a9"/><stop offset=".6" stop-color="#464e61"/><stop offset="1" stop-color="#2a303c"/></linearGradient>
-   <filter id="shadow" x="-20%" y="-20%" width="150%" height="160%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/><feOffset dy="3"/><feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-   <filter id="softshadow" x="-15%" y="-15%" width="140%" height="150%"><feGaussianBlur in="SourceAlpha" stdDeviation="1.5"/><feOffset dy="2"/><feComponentTransfer><feFuncA type="linear" slope=".25"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- </defs>
+  <g filter="url(#shadow-orc)">
+    
+    <circle cx="62" cy="62" r="38" fill="url(#soplos-dark-orc)" stroke="url(#soplos-grad-orc)" stroke-width="2.6" />
+    <circle cx="62" cy="62" r="31.5" fill="none" stroke="#4a505c" stroke-width="1.3" />
 
-<g><path d="M64 13 111 29V58Q111 99 64 116Q17 99 17 58V29Z" fill="url(#metal)" /><path d="M64 25 100 36V59Q100 87 64 104Z" fill="#dfe2e7" /><path d="M40 65 57 81 89 47" fill="none" stroke="#398e35" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" /></g>
+    
+    <path d="M 33 54 H 43 L 56 43 V 81 L 43 70 H 33 Z" fill="url(#soplos-grad-orc)" stroke="#ffe07d" stroke-width="1.2" stroke-linejoin="round" />
+
+    
+    <path d="M 64 52 A 13 13 0 0 1 64 72" fill="none" stroke="#ffd043" stroke-width="2.8" stroke-linecap="round" />
+    <path d="M 71 45 A 22 22 0 0 1 71 79" fill="none" stroke="#ff9d42" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 78 39 A 30 30 0 0 1 78 85" fill="none" stroke="#f26419" stroke-width="2.4" stroke-linecap="round" />
+  </g>
+
+  
+  <g filter="url(#shadow-orc)">
+    <circle cx="94" cy="94" r="14.5" fill="#23262b" stroke="url(#soplos-grad-orc)" stroke-width="2.5" />
+    <circle cx="94" cy="94" r="3.8" fill="none" stroke="#ffd043" stroke-width="1.8" />
+    <path d="M 99.5 89.5 A 7.5 7.5 0 0 1 99.5 98.5" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" />
+  </g>
 </svg>
