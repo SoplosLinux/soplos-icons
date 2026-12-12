@@ -1,28 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <defs>
-    <linearGradient id="win-border-sys" x1="0%" y1="0%" x2="0%" y2="100%">
+    <linearGradient id="win-border-cfg" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#ffc119" />
       <stop offset="100%" stop-color="#f26419" />
     </linearGradient>
 
-    <linearGradient id="badge-grad-sys" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="badge-grad-cfg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffc82c" />
       <stop offset="100%" stop-color="#f26419" />
     </linearGradient>
 
-    <filter id="drop-shadow-sys" x="-15%" y="-15%" width="135%" height="135%">
+    <filter id="drop-shadow-cfg" x="-15%" y="-15%" width="135%" height="135%">
       <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.32" />
     </filter>
 
-    <filter id="warm-glow-sys" x="-20%" y="-40%" width="140%" height="180%">
+    <filter id="warm-glow-cfg" x="-20%" y="-40%" width="140%" height="180%">
       <feGaussianBlur stdDeviation="4.5" />
     </filter>
   </defs>
 
-  <ellipse cx="62" cy="96" rx="46" ry="4.5" fill="#ff9d42" fill-opacity="0.55" filter="url(#warm-glow-sys)" />
+  <ellipse cx="62" cy="96" rx="46" ry="4.5" fill="#ff9d42" fill-opacity="0.55" filter="url(#warm-glow-cfg)" />
 
-  <g filter="url(#drop-shadow-sys)">
-    <rect x="12" y="16" width="84" height="69" rx="7.5" ry="7.5" fill="#4b4d52" stroke="url(#win-border-sys)" stroke-width="1.6" />
+  <g filter="url(#drop-shadow-cfg)">
+    <rect x="12" y="16" width="84" height="69" rx="7.5" ry="7.5" fill="#4b4d52" stroke="url(#win-border-cfg)" stroke-width="1.6" />
 
     <circle cx="22.5" cy="25.5" r="2.8" fill="#ff5f56" />
     <circle cx="30.5" cy="25.5" r="2.8" fill="#ffbd2e" />
@@ -31,32 +31,30 @@
     <rect x="17" y="32.5" width="74" height="47.5" rx="4" ry="4" fill="#1f2124" stroke="#f58a1f" stroke-width="0.9" />
 
     
-    <rect x="26" y="42" width="28" height="28" rx="4" fill="none" stroke="#f7a824" stroke-width="1.8" />
-    <rect x="33.5" y="49.5" width="13" height="13" rx="2" fill="none" stroke="#ffc82c" stroke-width="1.8" />
-    <line x1="31" y1="38" x2="31" y2="42" stroke="#ff9d42" stroke-width="1.8" stroke-linecap="round" />
-    <line x1="40" y1="38" x2="40" y2="42" stroke="#ff9d42" stroke-width="1.8" stroke-linecap="round" />
-    <line x1="49" y1="38" x2="49" y2="42" stroke="#ff9d42" stroke-width="1.8" stroke-linecap="round" />
-    <line x1="31" y1="70" x2="31" y2="74" stroke="#f26419" stroke-width="1.8" stroke-linecap="round" />
-    <line x1="40" y1="70" x2="40" y2="74" stroke="#f26419" stroke-width="1.8" stroke-linecap="round" />
-    <line x1="49" y1="70" x2="49" y2="74" stroke="#f26419" stroke-width="1.8" stroke-linecap="round" />
-    <line x1="22" y1="47" x2="26" y2="47" stroke="#ff9d42" stroke-width="1.8" stroke-linecap="round" />
-    <line x1="22" y1="56" x2="26" y2="56" stroke="#ff9d42" stroke-width="1.8" stroke-linecap="round" />
-    <line x1="22" y1="65" x2="26" y2="65" stroke="#ff9d42" stroke-width="1.8" stroke-linecap="round" />
-    <line x1="54" y1="47" x2="58" y2="47" stroke="#f26419" stroke-width="1.8" stroke-linecap="round" />
-    <line x1="54" y1="56" x2="58" y2="56" stroke="#f26419" stroke-width="1.8" stroke-linecap="round" />
-    <line x1="54" y1="65" x2="58" y2="65" stroke="#f26419" stroke-width="1.8" stroke-linecap="round" />
+    <line x1="23" y1="44" x2="55" y2="44" stroke="#4b4d52" stroke-width="3" stroke-linecap="round" />
+    <line x1="23" y1="44" x2="43" y2="44" stroke="#ffc82c" stroke-width="3" stroke-linecap="round" />
+    <circle cx="43" cy="44" r="4.2" fill="#1f2124" stroke="#ffc119" stroke-width="1.7" />
+
+    <line x1="23" y1="56.5" x2="55" y2="56.5" stroke="#4b4d52" stroke-width="3" stroke-linecap="round" />
+    <line x1="23" y1="56.5" x2="32" y2="56.5" stroke="#ff9d42" stroke-width="3" stroke-linecap="round" />
+    <circle cx="32" cy="56.5" r="4.2" fill="#1f2124" stroke="#ff9d42" stroke-width="1.7" />
+
+    <line x1="23" y1="69" x2="55" y2="69" stroke="#4b4d52" stroke-width="3" stroke-linecap="round" />
+    <line x1="23" y1="69" x2="48" y2="69" stroke="#f26419" stroke-width="3" stroke-linecap="round" />
+    <circle cx="48" cy="69" r="4.2" fill="#1f2124" stroke="#f26419" stroke-width="1.7" />
 
     
-    <rect x="62" y="44" width="22" height="3" rx="1.5" fill="#ffc82c" />
-    <rect x="62" y="51" width="17" height="2.6" rx="1.3" fill="#dcd6c8" />
-    <rect x="62" y="57" width="22" height="2.6" rx="1.3" fill="#ff9d42" />
-    <rect x="62" y="63" width="14" height="2.6" rx="1.3" fill="#f26419" />
+    <rect x="62" y="42" width="22" height="3" rx="1.5" fill="#ffc82c" />
+    <rect x="62" y="49" width="16" height="2.6" rx="1.3" fill="#dcd6c8" />
+    <rect x="62" y="55.5" width="22" height="2.6" rx="1.3" fill="#ff9d42" />
+    <rect x="62" y="62" width="13" height="2.6" rx="1.3" fill="#8c8881" />
+    <rect x="62" y="68.5" width="19" height="2.6" rx="1.3" fill="#f26419" />
   </g>
 
   
-  <g filter="url(#drop-shadow-sys)">
-    <circle cx="91" cy="79" r="17.5" fill="#2c2e33" stroke="url(#badge-grad-sys)" stroke-width="1.8" />
-    <circle cx="91" cy="79" r="5.5" fill="none" stroke="#ffc119" stroke-width="2.2" stroke-dasharray="3.2 2" />
-    <circle cx="91" cy="79" r="2.2" fill="#f26419" />
+  <g filter="url(#drop-shadow-cfg)">
+    <circle cx="91" cy="79" r="17.5" fill="#2c2e33" stroke="url(#badge-grad-cfg)" stroke-width="1.8" />
+    <circle cx="91" cy="79" r="6.2" fill="none" stroke="#ffc119" stroke-width="2" stroke-dasharray="3.8 2.2" />
+    <circle cx="91" cy="79" r="2.4" fill="#ffc82c" />
   </g>
 </svg>
