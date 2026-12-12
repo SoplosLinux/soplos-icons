@@ -1,44 +1,35 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48">
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
   <defs>
-    <linearGradient id="linear-gradient-1" x1="129.053" y1="44.29" x2="128.577" y2="-0.376" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#ef5a33"/>
-      <stop offset="0.55" stop-color="#ff7d2e"/>
-      <stop offset="1" stop-color="#fec431"/>
+    <linearGradient id="soplos-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3c424d" />
+      <stop offset="100%" stop-color="#22262d" />
     </linearGradient>
-    <linearGradient id="linear-gradient-2" x1="272.902" y1="45.905" x2="272.426" y2="1.239" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#d8dee8"/>
-      <stop offset="1" stop-color="#fdfdfe"/>
+    <linearGradient id="soplos-orange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fec431" />
+      <stop offset="55%" stop-color="#ff7d2e" />
+      <stop offset="100%" stop-color="#ef5a33" />
     </linearGradient>
-    <linearGradient id="linear-gradient-3" x1="34.969" y1="23.581" x2="32.951" y2="29.199" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#454a52"/>
-      <stop offset="1" stop-color="#252527"/>
-    </linearGradient>
-    <linearGradient id="linear-gradient-4" x1="32.636" y1="25.914" x2="35.952" y2="37.671" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#fec431"/>
-      <stop offset="0.55" stop-color="#ff7d2e"/>
-      <stop offset="1" stop-color="#ef5a33"/>
-    </linearGradient>
-    <linearGradient id="linear-gradient-5" x1="23.797" y1="34.753" x2="23.236" y2="44.019" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#fff3d6"/>
-      <stop offset="1" stop-color="#e5c89b"/>
-    </linearGradient>
+    <filter id="badge-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1.5" flood-color="#000000" flood-opacity="0.45" />
+    </filter>
   </defs>
-  <title>gedit.svg</title>
-  <g id="Layer_1" data-name="Layer 1">
-    <path d="M39.473 5.827 C39.473 3.044 37.217 0.787 34.434 0.787 L8.594 0.787 C5.811 0.787 3.555 3.044 3.555 5.827 L3.555 38.862 C3.555 41.645 5.811 43.902 8.594 43.902 L34.434 43.902 C37.217 43.902 39.473 41.645 39.473 38.862 Z" fill="url(#linear-gradient-1)"/>
-    <path d="M44.367 8.923 C44.367 6.14 42.111 3.883 39.328 3.883 L13.487 3.883 C10.704 3.883 8.448 6.14 8.448 8.923 L8.448 41.959 C8.448 44.742 10.704 46.999 13.487 46.999 L39.328 46.999 C42.111 46.999 44.367 44.742 44.367 41.959 Z" fill="url(#linear-gradient-2)"/>
-    <path d="M22.318 42.227 L12.089 42.227 L12.089 41.431 L22.318 41.431 Z M40.518 39.959 L12.089 39.959 L12.089 39.135 L40.518 39.135 Z M40.518 37.547 L12.089 37.547 L12.089 36.751 L40.518 36.751 Z M40.518 35.086 L12.089 35.086 L12.089 34.29 L40.518 34.29 Z M24.46 31.225 L12.243 31.225 L12.243 30.429 L24.46 30.429 Z M30.629 28.764 L12.243 28.764 L12.243 27.968 L30.629 27.968 Z M24.408 26.93 L12.336 26.93 L12.336 26.134 L24.408 26.134 Z M30.584 25.145 L12.143 25.145 L12.143 24.321 L30.584 24.321 Z M37.967 22.732 L12.143 22.732 L12.143 21.936 L37.967 21.936 Z M40.572 20.272 L12.143 20.272 L12.143 19.476 L40.572 19.476 Z M40.672 16.514 L12.243 16.514 L12.243 15.718 L40.672 15.718 Z M40.672 14.246 L12.243 14.246 L12.243 13.421 L40.672 13.421 Z M40.672 11.833 L12.243 11.833 L12.243 11.037 L40.672 11.037 Z M40.672 9.373 L12.243 9.373 L12.243 8.576 L40.672 8.576 Z" fill="#c0c0c0"/>
-    <polygon points="35.964,24.086 40.914,29.036 28.54,41.41 21.822,43.178 23.59,36.46" fill="#252527" opacity="0.18"/>
-    <g>
-      <path d="M36.525 22.025 C37.501 21.049 39.085 21.049 40.061 22.025 L41.475 23.439 C42.451 24.415 42.451 25.999 41.475 26.975 L39.707 28.743 L34.757 23.793 Z" fill="#ef5a33"/>
-      <polygon points="34.969,23.581 39.919,28.531 37.586,30.864 32.636,25.914" fill="url(#linear-gradient-3)"/>
-      <polygon points="34.333,24.217 39.283,29.167 38.859,29.591 33.909,24.641" fill="#c0c0c0" opacity="0.6"/>
-      <polygon points="33.485,25.066 38.434,30.015 38.01,30.44 33.06,25.49" fill="#c0c0c0" opacity="0.6"/>
-      <polygon points="32.636,25.914 37.586,30.864 28.747,39.703 23.797,34.753" fill="url(#linear-gradient-4)"/>
-      <polygon points="32.636,25.914 34.192,27.47 25.353,36.309 23.797,34.753" fill="#fec431" opacity="0.55"/>
-      <polygon points="23.797,34.753 28.747,39.703 21.888,41.612" fill="url(#linear-gradient-5)"/>
-      <polygon points="22.56,39.172 24.328,40.94 21.888,41.612" fill="#252527"/>
-    </g>
+
+  
+  <rect x="12" y="9" width="38" height="45" rx="5" fill="url(#soplos-dark)" stroke="#4c5361" stroke-width="1" />
+  
+  <path d="M 17 9 H 45 A 5 5 0 0 1 50 14 V 16 H 12 V 14 A 5 5 0 0 1 17 9 Z" fill="#191c22" />
+  <circle cx="17" cy="12.5" r="1.3" fill="#ff7d2e" />
+  <circle cx="21.5" cy="12.5" r="1.3" fill="#fec431" />
+
+  
+  <rect x="18" y="22" width="16" height="2.6" rx="1.3" fill="url(#soplos-orange)" />
+  <rect x="18" y="28" width="24" height="2.4" rx="1.2" fill="#8b93a3" />
+  <rect x="22" y="34" width="18" height="2.4" rx="1.2" fill="#fec431" />
+  <rect x="18" y="40" width="12" height="2.4" rx="1.2" fill="#8b93a3" />
+
+  
+  <g filter="url(#badge-shadow)">
+    <circle cx="48" cy="46" r="9" fill="url(#soplos-orange)" />
+    <path d="M 44.5 49.5 L 45.3 46.8 L 49.6 42.5 L 51.5 44.4 L 47.2 48.7 Z" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linejoin="round" />
   </g>
 </svg>
