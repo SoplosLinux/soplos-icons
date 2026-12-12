@@ -32,7 +32,7 @@ icons, rendered from the theme's SVG files.
 
 ## What is included
 
-- 1,228 SVG icon names, drawn by 1,095 files and their aliases: scalable icons
+- 3,788 SVG icon names, drawn by 2,244 files and their aliases: scalable icons
   across apps, places, devices, mimetypes, categories, actions, status and
   emblems, and symbolic icons for places, actions, status and emblems.
 - Freedesktop-compatible `index.theme` metadata.
