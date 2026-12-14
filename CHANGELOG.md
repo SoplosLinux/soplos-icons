@@ -8,6 +8,9 @@ All notable changes to Soplos Icons are documented in this file.
 - Place `folder-vmware`
 - Apps `vmware`
 
+### Changed
+- Remove unnecesary files
+
 ## [1.0.0-8] - 2026-12-12
 
 ### Added
