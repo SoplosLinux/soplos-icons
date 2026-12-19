@@ -1,68 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 128 128">
   <defs>
-    <linearGradient id="soplos-orange-vmw" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffd043" />
-      <stop offset="52%" stop-color="#ff7d2e" />
-      <stop offset="100%" stop-color="#e85318" />
-    </linearGradient>
-    <linearGradient id="soplos-amber-vmw" x1="0%" y1="100%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#e85318" />
-      <stop offset="100%" stop-color="#ffc13b" />
-    </linearGradient>
-    <linearGradient id="soplos-blue-vmw" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#5da9ff" />
-      <stop offset="55%" stop-color="#2b7de9" />
-      <stop offset="100%" stop-color="#1b4f9c" />
-    </linearGradient>
-    <filter id="shadow-vmw" x="-15%" y="-15%" width="135%" height="135%">
-      <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.42" />
-    </filter>
-
-    
-    <clipPath id="blue-over-1">
-      <rect x="64" y="34" width="22" height="22" rx="4" />
+    <style>
+      .cls-1{fill:none;stroke:url(#linear-gradient-1);stroke-width:6.5}
+      .cls-2{fill:none;stroke:url(#linear-gradient-2);stroke-width:6.5}
+      .cls-3{fill:none;stroke:url(#linear-gradient-3);stroke-width:6.5;stroke-linecap:round}
+      .cls-4{fill:url(#linear-gradient-4);stroke:#23262b;stroke-width:2.4}
+      .cls-5{fill:none;stroke:#ffffff;stroke-width:2}
+      .cls-6{fill:#ffffff}
+    </style>
+    <clipPath id="clip-path-2">
+      <path d="M9.43 8.9 L122.56 8.9 L122.56 108.8 L9.43 108.8 Z"/>
     </clipPath>
-
-    
-    <clipPath id="orange-over-2">
-      <rect x="38" y="64" width="22" height="22" rx="4" />
+    <filter id="filter-1" filterUnits="userSpaceOnUse" x="-6.257" y="-6.938" width="126.001" height="124.259" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="3.5"/><feOffset dx="0" dy="4" result="shadow"/><feFlood flood-color="#000000" flood-opacity="0.38"/><feComposite in2="shadow" operator="in" result="paint"/><feMerge><feMergeNode in="paint"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="linear-gradient-1" x1="13.493" y1="35.632" x2="75.423" y2="96.493" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="39.123" y1="12.812" x2="101.053" y2="73.674" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd043"/>
+      <stop offset="0.55" stop-color="#ff7d2e"/>
+      <stop offset="1" stop-color="#e85318"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="34.317" y1="35.632" x2="58.17" y2="72.257" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <clipPath id="clip-path-3">
+      <path d="M75.8 75.8 L113.6 75.8 L113.6 113.6 L75.8 113.6 Z"/>
     </clipPath>
+    <filter id="filter-2" filterUnits="userSpaceOnUse" x="62.3" y="62.3" width="63.4" height="63.4" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="3.5"/><feOffset dx="0" dy="4" result="shadow"/><feFlood flood-color="#000000" flood-opacity="0.42"/><feComposite in2="shadow" operator="in" result="paint"/><feMerge><feMergeNode in="paint"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="linear-gradient-4" x1="80" y1="108" x2="108" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e85318"/>
+      <stop offset="1" stop-color="#ffc13b"/>
+    </linearGradient>
   </defs>
-
-  <g filter="url(#shadow-vmw)">
-    
-    <rect x="24" y="42" width="52" height="52" rx="11" fill="none" stroke="#141e30" stroke-width="13" />
-    <rect x="24" y="42" width="52" height="52" rx="11" fill="none" stroke="url(#soplos-blue-vmw)" stroke-width="10" />
-    <rect x="24" y="42" width="52" height="52" rx="11" fill="none" stroke="#8cc4ff" stroke-width="1.2" opacity="0.55" />
-
-    
-    <rect x="46" y="20" width="52" height="52" rx="11" fill="none" stroke="#241610" stroke-width="13" />
-    <rect x="46" y="20" width="52" height="52" rx="11" fill="none" stroke="url(#soplos-orange-vmw)" stroke-width="10" />
-    <rect x="46" y="20" width="52" height="52" rx="11" fill="none" stroke="#ffe27a" stroke-width="1.2" opacity="0.65" />
-
-    
-    <g clip-path="url(#blue-over-1)">
-      <rect x="24" y="42" width="52" height="52" rx="11" fill="none" stroke="#141e30" stroke-width="14.5" />
-      <rect x="24" y="42" width="52" height="52" rx="11" fill="none" stroke="url(#soplos-blue-vmw)" stroke-width="10" />
-      <rect x="24" y="42" width="52" height="52" rx="11" fill="none" stroke="#8cc4ff" stroke-width="1.2" opacity="0.6" />
+  <title>vmware.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <g clip-path="url(#clip-path-2)">
+      <g filter="url(#filter-1)">
+        <g>
+          <path d="M25.507 35.632 L62.35 35.632 C68.985 35.632 74.364 41.105 74.364 47.856 L74.364 85.346 C74.364 92.098 68.985 97.571 62.35 97.571 L25.507 97.571 C18.872 97.571 13.493 92.098 13.493 85.346 L13.493 47.856 C13.493 41.105 18.872 35.632 25.507 35.632 Z" class="cls-1"/>
+          <path d="M51.137 12.812 L87.98 12.812 C94.615 12.812 99.994 18.285 99.994 25.037 L99.994 62.526 C99.994 69.278 94.615 74.751 87.98 74.751 L51.137 74.751 C44.502 74.751 39.123 69.278 39.123 62.526 L39.123 25.037 C39.123 18.285 44.502 12.812 51.137 12.812 Z" class="cls-2"/>
+          <path d="M34.317 35.632 L63.952 35.632 C69.703 35.632 74.364 40.375 74.364 46.226 L74.364 61.711" class="cls-3"/>
+        </g>
+      </g>
     </g>
-
-    
-    <g clip-path="url(#orange-over-2)">
-      <rect x="46" y="20" width="52" height="52" rx="11" fill="none" stroke="#241610" stroke-width="14.5" />
-      <rect x="46" y="20" width="52" height="52" rx="11" fill="none" stroke="url(#soplos-orange-vmw)" stroke-width="10" />
-      <rect x="46" y="20" width="52" height="52" rx="11" fill="none" stroke="#ffe27a" stroke-width="1.2" opacity="0.65" />
+    <g clip-path="url(#clip-path-3)">
+      <g filter="url(#filter-2)">
+        <g>
+          <circle cx="94" cy="94" r="14" class="cls-4"/>
+          <path d="M90.5 88 L97.5 88 C98.881 88 100 89.119 100 90.5 L100 97.5 C100 98.881 98.881 100 97.5 100 L90.5 100 C89.119 100 88 98.881 88 97.5 L88 90.5 C88 89.119 89.119 88 90.5 88 Z" class="cls-5"/>
+          <circle cx="94" cy="94" r="1.8" class="cls-6"/>
+        </g>
+      </g>
     </g>
-
-    
-    <circle cx="24" cy="28" r="2" fill="#ffd043" />
-    <circle cx="104" cy="40" r="1.8" fill="#ffffff" opacity="0.85" />
-  </g>
-
-  
-  <g filter="url(#shadow-vmw)">
-    <circle cx="94" cy="94" r="14" fill="url(#soplos-amber-vmw)" stroke="#23262b" stroke-width="2.4" />
-    <rect x="88" y="88" width="12" height="12" rx="2.5" fill="none" stroke="#ffffff" stroke-width="2" />
-    <circle cx="94" cy="94" r="1.8" fill="#ffffff" />
   </g>
 </svg>

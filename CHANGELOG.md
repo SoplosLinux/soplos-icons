@@ -2,6 +2,11 @@
 
 All notable changes to Soplos Icons are documented in this file.
 
+## [1.0.0-10] - Not yet published
+
+### Changed
+- Apps `vmware` improved
+
 ## [1.0.0-9] - 2026-12-18
 
 ### Added
