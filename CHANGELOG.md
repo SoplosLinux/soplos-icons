@@ -4,8 +4,13 @@ All notable changes to Soplos Icons are documented in this file.
 
 ## [1.0.0-10] - Not yet published
 
+### Added
+- Category `applications-accessories` 
+- Apps `org.xfce.mailreader`
+
 ### Changed
 - Apps `vmware` improved
+- Remove unnecesary files
 
 ## [1.0.0-9] - 2026-12-18
 
