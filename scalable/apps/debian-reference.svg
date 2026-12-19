@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    
+    <linearGradient id="bgDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#484E5A" />
+      <stop offset="100%" stop-color="#272B33" />
+    </linearGradient>
+
+    
+    <linearGradient id="spineDark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E222A" />
+      <stop offset="65%" stop-color="#2C313C" />
+      <stop offset="100%" stop-color="#1B1F26" />
+    </linearGradient>
+
+    
+    <linearGradient id="soplosOrange" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFD54F" />
+      <stop offset="48%" stop-color="#FF9800" />
+      <stop offset="100%" stop-color="#E65100" />
+    </linearGradient>
+
+    
+    <linearGradient id="soplosWarm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE082" />
+      <stop offset="100%" stop-color="#FF6D00" />
+    </linearGradient>
+
+    
+    <linearGradient id="pagesGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ECEFF1" />
+      <stop offset="100%" stop-color="#B0BEC5" />
+    </linearGradient>
+
+    
+    <filter id="dropShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+
+    
+    <filter id="emblemShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="1.8" flood-color="#000000" flood-opacity="0.45" />
+    </filter>
+  </defs>
+
+  
+  <ellipse cx="64" cy="113" rx="42" ry="6.5" fill="#000000" opacity="0.28" />
+
+  
+  <g filter="url(#dropShadow)">
+    
+    <path d="M 22 20 L 96 20 A 10 10 0 0 1 106 30 L 106 98 A 12 12 0 0 1 94 110 L 30 110 A 8 8 0 0 1 22 102 Z" fill="url(#bgDark)" />
+
+    
+    <rect x="27" y="92" width="75" height="14" rx="5" fill="url(#pagesGrad)" />
+    <line x1="30" y1="97" x2="98" y2="97" stroke="#90A4AE" stroke-width="1" opacity="0.5" />
+    <line x1="30" y1="101.5" x2="98" y2="101.5" stroke="#90A4AE" stroke-width="1" opacity="0.5" />
+
+    
+    <path d="M 22 24 A 10 10 0 0 1 32 14 L 96 14 A 10 10 0 0 1 106 24 L 106 86 A 10 10 0 0 1 96 96 L 32 96 A 10 10 0 0 1 22 86 Z" fill="url(#bgDark)" />
+
+    
+    <path d="M 22 24 A 10 10 0 0 1 32 14 L 38 14 L 38 110 L 30 110 A 8 8 0 0 1 22 102 Z" fill="url(#spineDark)" />
+
+    
+    <line x1="38" y1="14" x2="38" y2="96" stroke="#000000" stroke-width="1.5" opacity="0.35" />
+    <line x1="39.5" y1="14" x2="39.5" y2="96" stroke="#FFFFFF" stroke-width="1" opacity="0.1" />
+
+    
+    <path d="M 32 14 L 96 14 A 10 10 0 0 1 106 24 L 106 27 A 10 10 0 0 0 96 17 L 32 17 A 10 10 0 0 0 22 27 L 22 24 A 10 10 0 0 1 32 14 Z" fill="#FFFFFF" opacity="0.16" />
+  </g>
+
+  
+  <path d="M 84 96 L 94 96 L 94 116 L 89 111 L 84 116 Z" fill="url(#soplosOrange)" filter="url(#emblemShadow)" />
+
+  
+  <g filter="url(#emblemShadow)" transform="translate(72, 51)">
+    <path d="M 2 -23
+             C -12 -23, -22 -12, -21 2
+             C -20 15, -9 24, 5 23
+             C 16 22, 23 13, 22 2
+             C 21 -8, 13 -15, 3 -14
+             C -5 -13, -11 -6, -10 2
+             C -9 9, -3 13, 4 12
+             C 9 11, 12 6, 11 1
+             C 10 -3, 6 -6, 2 -5
+             C -1 -4, -3 -1, -2 2" fill="none" stroke="url(#soplosOrange)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+    
+    <path d="M 2 -23 C -9 -23, -18 -15, -20 -5" fill="none" stroke="url(#soplosWarm)" stroke-width="2" stroke-linecap="round" opacity="0.75" />
+  </g>
+
+  
+  <rect x="48" y="80" width="48" height="3.5" rx="1.75" fill="#FFFFFF" opacity="0.14" />
+  <rect x="48" y="86.5" width="32" height="3" rx="1.5" fill="url(#soplosOrange)" opacity="0.85" />
+</svg>
