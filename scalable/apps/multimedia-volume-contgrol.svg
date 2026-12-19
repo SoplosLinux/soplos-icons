@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    
+    <linearGradient id="bgDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#484E5A" />
+      <stop offset="100%" stop-color="#272B33" />
+    </linearGradient>
+
+    
+    <linearGradient id="panelBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#191D24" />
+      <stop offset="100%" stop-color="#2A303B" />
+    </linearGradient>
+
+    
+    <linearGradient id="soplosOrange" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFD54F" />
+      <stop offset="48%" stop-color="#FF9800" />
+      <stop offset="100%" stop-color="#E65100" />
+    </linearGradient>
+
+    
+    <linearGradient id="soplosWarm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF3C4" />
+      <stop offset="100%" stop-color="#FF6D00" />
+    </linearGradient>
+
+    
+    <filter id="dropShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+
+    
+    <filter id="audioShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.45" />
+    </filter>
+  </defs>
+
+  
+  <ellipse cx="64" cy="112" rx="46" ry="6.5" fill="#000000" opacity="0.28" />
+
+  
+  <g filter="url(#dropShadow)">
+    <rect x="12" y="18" width="104" height="84" rx="16" fill="url(#bgDark)" />
+    
+    <path d="M 28 18 L 100 18 A 16 16 0 0 1 116 34 L 116 37 A 16 16 0 0 0 100 21 L 28 21 A 16 16 0 0 0 12 37 L 12 34 A 16 16 0 0 1 28 18 Z" fill="#FFFFFF" opacity="0.16" />
+  </g>
+
+  
+  <rect x="19" y="25" width="90" height="70" rx="10" fill="url(#panelBg)" />
+
+  
+  <g filter="url(#audioShadow)" transform="translate(28, 36)">
+    
+    <path d="M 5 15 L 15 15 L 31 3 C 33 1.5, 36 3, 36 5.5 L 36 38.5 C 36 41, 33 42.5, 31 41 L 15 29 L 5 29 C 2.8 29, 1 27.2, 1 25 L 1 19 C 1 16.8, 2.8 15, 5 15 Z" fill="url(#soplosOrange)" />
+
+    
+    <path d="M 45 12.5 A 12 12 0 0 1 45 31.5" fill="none" stroke="url(#soplosWarm)" stroke-width="4.5" stroke-linecap="round" />
+    <path d="M 53 6.5 A 21 21 0 0 1 53 37.5" fill="none" stroke="url(#soplosOrange)" stroke-width="4.5" stroke-linecap="round" />
+    <path d="M 61 1.5 A 29 29 0 0 1 61 42.5" fill="none" stroke="#FF9800" stroke-width="4" stroke-linecap="round" opacity="0.78" />
+  </g>
+
+  
+  <g transform="translate(28, 84)">
+    <rect x="0" y="0" width="72" height="5.5" rx="2.75" fill="#181C22" />
+    <rect x="0" y="0" width="48" height="5.5" rx="2.75" fill="url(#soplosOrange)" />
+    
+    <circle cx="48" cy="2.75" r="5" fill="#FFE082" />
+    <circle cx="48" cy="2.75" r="2.3" fill="#E65100" />
+  </g>
+</svg>
