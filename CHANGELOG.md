@@ -2,7 +2,7 @@
 
 All notable changes to Soplos Icons are documented in this file.
 
-## [1.0.0-10] - Not yet published
+## [1.0.1] - 2026-12-19
 
 ### Added
 - Category `applications-accessories` 
@@ -11,6 +11,11 @@ All notable changes to Soplos Icons are documented in this file.
 ### Changed
 - Apps `vmware` improved
 - Remove unnecesary files
+- Package recommends `tela-soplos-icons`, the first theme it inherits from
+- Apps `vmware-workstation` and `vmware-player` use the `vmware` icon
+
+### Fixed
+- Broken symbolic links in actions: `bookmark`, `bookmarks`, `favorites`, `gtk-network`, `gtk-directory`, `folder-open-recent`
 
 ## [1.0.0-9] - 2026-12-18
 
