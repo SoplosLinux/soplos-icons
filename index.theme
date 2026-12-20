@@ -16,7 +16,7 @@ PanelDefault=32
 PanelSizes=16,22,24,32,48
 DialogDefault=48
 DialogSizes=16,22,24,32,48,64
-Directories=scalable/actions-16,scalable/apps,scalable/places,scalable/devices,scalable/mimetypes,scalable/categories,scalable/actions,scalable/status,scalable/emblems,symbolic/apps,symbolic/places,symbolic/devices,symbolic/mimetypes,symbolic/categories,symbolic/actions,symbolic/status,symbolic/emblems
+Directories=scalable/actions-16,scalable/actions-24,scalable/apps,scalable/places,scalable/devices,scalable/mimetypes,scalable/categories,scalable/actions,scalable/status,scalable/emblems,symbolic/apps,symbolic/places,symbolic/devices,symbolic/mimetypes,symbolic/categories,symbolic/actions,symbolic/status,symbolic/emblems
 
 [scalable/apps]
 Size=48
@@ -55,6 +55,11 @@ Context=Categories
 
 [scalable/actions-16]
 Size=16
+Type=Fixed
+Context=Actions
+
+[scalable/actions-24]
+Size=24
 Type=Fixed
 Context=Actions
 

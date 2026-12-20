@@ -7,6 +7,9 @@ All notable changes to Soplos Icons are documented in this file.
 ### Added
 - Apps `plasma-symbolic`,`plasmashell`,`tools-report-bug`,`get-hot-new-stuff`
 
+### Fixed
+- The home folder in the Thunar side pane also shows the colored icon at 24 px: a variant in `scalable/actions-24` points to `user-home`. Non-symbolic `go-home` buttons of that size show it too
+
 ## [1.0.1-1] - 2026-12-20
 
 ### Added
