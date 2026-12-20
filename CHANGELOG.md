@@ -2,13 +2,17 @@
 
 All notable changes to Soplos Icons are documented in this file.
 
-## [1.0.2] - Not yed published
+## [1.0.1-1] - 2026-12-20
 
 ### Added
 - Apps `imagemagick` ,`org.xfce.about`, `apps/scalable/debian-reference`,`mugshot`,`org.xfce.parole`,`org.xfce.ristretto`,`vmware`,`lightdm-gtk-greeter-settings`,`org.xfce.webbrowser`,`multimedia-volume-control`,`applications-other`,`emblem-favorite`,`mini-xterm`,`htop`,`btop`,`kfind`,`map-globe`,`system-user-promtp`,`dialog-password`,`bookmarks-organize`
 
 ### Changed
 - Category `applications-science`, `applications-photography`, `applications-security`, `applications-tools`, `applications-video`, `applications-communication`, `applications-system`, `applications-paint`, `applications-education`, `applications-email`, `applications-privacy`, `applications-productivity`, `applications-engineering`, `xfce4-session`
+
+### Fixed
+- Removed two broken symbolic links in actions: `diag_activity`, `umbrello_diagram_activity`
+- The home folder in the Thunar side pane shows the colored home folder icon: Thunar asks for `go-home` at 16 px, and a 16 px variant in `scalable/actions-16` now points to `user-home`. Other sizes, such as toolbar buttons, and `go-home-symbolic` keep the previous icon
 
 ## [1.0.1] - 2026-12-19
 
