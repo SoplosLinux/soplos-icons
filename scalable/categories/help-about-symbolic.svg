@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="linear-gradient-1" x1="14.001" y1="18.281" x2="105.116" y2="115.192" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c" />
+      <stop offset="1" stop-color="#e85318" />
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="30.033" y1="35.168" x2="90.52" y2="99.503" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c" />
+      <stop offset="1" stop-color="#e85318" />
+    </linearGradient>
+  </defs>
+  <title>help-about-symbolic.svg</title>
+  <g id="Layer_1">
+    
+    <ellipse cx="62.549" cy="63.925" rx="56.451" ry="53.075" fill="#181a1e" />
+    <ellipse cx="62.549" cy="63.925" rx="48.548" ry="45.644" fill="#262930" stroke="url(#linear-gradient-1)" stroke-width="5.5" />
+
+    
+    
+    <circle cx="62.549" cy="42" r="7.5" fill="url(#linear-gradient-2)" />
+
+    
+    <path d="M 52 56
+             H 73
+             M 62.549 56
+             V 84
+             M 50 84
+             H 75" fill="none" stroke="url(#linear-gradient-2)" stroke-width="11" stroke-linecap="round" />
+  </g>
+</svg>

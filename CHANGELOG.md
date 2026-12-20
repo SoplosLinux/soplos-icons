@@ -2,6 +2,13 @@
 
 All notable changes to Soplos Icons are documented in this file.
 
+## [1.0.1-3] - Not yet published
+
+### Added
+- Category `plasmashell`, `kde`, `help-about-symbolic`, `accessories-text-editor-symbolic`, `utilities-terminal-symbolic`,`preferences-desktop-accessibility-symbolic`, `user-desktop-symbolic`, `system-file-manager-symbolic` `preferences-desktop-peripherals-symbolic`, `office-calendar-symbolic`, `x-symbolic`, `applications-toys-symbolic`
+
+- Category symbolic link icons
+
 ## [1.0.1-2] - 2026-12-20
 
 ### Added

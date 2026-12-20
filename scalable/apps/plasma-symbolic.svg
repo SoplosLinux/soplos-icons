@@ -1,37 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
   <defs>
-    <linearGradient id="linear-gradient-1" x1="20" y1="16" x2="108" y2="112" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#ffd24c" />
-      <stop offset="1" stop-color="#e85318" />
+    <linearGradient id="linear-gradient-1" x1="14.001" y1="18.281" x2="105.116" y2="115.192" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c"/>
+      <stop offset="1" stop-color="#e85318"/>
     </linearGradient>
-    <linearGradient id="linear-gradient-2" x1="28" y1="24" x2="100" y2="104" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#ffd24c" />
-      <stop offset="1" stop-color="#e85318" />
+    <linearGradient id="linear-gradient-2" x1="30.033" y1="35.168" x2="90.52" y2="99.503" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c"/>
+      <stop offset="1" stop-color="#e85318"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="38.033" y1="30.168" x2="98.52" y2="94.503" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c"/>
+      <stop offset="1" stop-color="#e85318"/>
     </linearGradient>
   </defs>
-  <title>plasma-symbolic.svg</title>
+  <title>kde.svg</title>
   <g id="Layer_1">
-    
-    <g fill="#181a1e" stroke="#181a1e" stroke-width="10" stroke-linejoin="round">
-      <circle cx="38" cy="34" r="10.5" />
-      <circle cx="29" cy="68" r="8" />
-      <circle cx="52" cy="99" r="12" />
-      <polygon points="56,22 72,22 99,58 74,84 98,108 82,108 55,82 77,58" />
+    <ellipse cx="62.549" cy="63.925" rx="56.451" ry="53.075" fill="#181a1e"/>
+    <ellipse cx="62.549" cy="63.925" rx="48.548" ry="45.644" fill="#262930" stroke="url(#linear-gradient-1)" stroke-width="5.5"/>
+    <g>
+      <circle cx="43" cy="41" r="9" fill="#262930" stroke="#262930" stroke-width="8" stroke-linejoin="round"/>
+      <circle cx="36" cy="68" r="7" fill="#262930" stroke="#262930" stroke-width="8" stroke-linejoin="round"/>
+      <circle cx="54" cy="92" r="10" fill="#262930" stroke="#262930" stroke-width="8" stroke-linejoin="round"/>
+      <polygon points="57,32 71,32 94,62 67,92 56,82 75,60" fill="#262930" stroke="#262930" stroke-width="8" stroke-linejoin="round"/>
     </g>
-
-    
-    <circle cx="38" cy="34" r="10.5" fill="url(#linear-gradient-1)" />
-    <circle cx="29" cy="68" r="8" fill="url(#linear-gradient-1)" />
-    <circle cx="52" cy="99" r="12" fill="url(#linear-gradient-1)" />
-
-    
-    <path d="M 56 22
-             H 72
-             L 99 58
-             L 74 84
-             L 98 108
-             H 82
-             L 55 82
-             L 77 58 Z" fill="url(#linear-gradient-2)" />
+    <circle cx="43" cy="41" r="9" fill="url(#linear-gradient-2)"/>
+    <circle cx="36" cy="68" r="7" fill="url(#linear-gradient-2)"/>
+    <circle cx="54" cy="92" r="10" fill="url(#linear-gradient-2)"/>
+    <polygon points="65,27 79,27 102,57 75,87 64,77 83,55" fill="url(#linear-gradient-3)"/>
   </g>
 </svg>

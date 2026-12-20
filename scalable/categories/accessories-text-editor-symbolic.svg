@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="linear-gradient-1" x1="14.001" y1="18.281" x2="105.116" y2="115.192" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c" />
+      <stop offset="1" stop-color="#e85318" />
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="30.033" y1="35.168" x2="90.52" y2="99.503" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c" />
+      <stop offset="1" stop-color="#e85318" />
+    </linearGradient>
+  </defs>
+  <title>accessories-text-editor-symbolic.svg</title>
+  <g id="Layer_1">
+    
+    <ellipse cx="62.549" cy="63.925" rx="56.451" ry="53.075" fill="#181a1e" />
+    <ellipse cx="62.549" cy="63.925" rx="48.548" ry="45.644" fill="#262930" stroke="url(#linear-gradient-1)" stroke-width="5.5" />
+
+    
+    <path d="M 39 34
+             H 71
+             L 86 49
+             V 92
+             C 86 95.3 83.3 98 80 98
+             H 39
+             C 35.7 98 33 95.3 33 92
+             V 40
+             C 33 36.7 35.7 34 39 34 Z" fill="#181a1e" stroke="url(#linear-gradient-2)" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 71 34 V 49 H 86" fill="none" stroke="url(#linear-gradient-2)" stroke-width="5" stroke-linejoin="round" />
+
+    
+    <line x1="44" y1="58" x2="74" y2="58" stroke="url(#linear-gradient-2)" stroke-width="5.5" stroke-linecap="round" />
+    <line x1="44" y1="70" x2="74" y2="70" stroke="url(#linear-gradient-2)" stroke-width="5.5" stroke-linecap="round" />
+    <line x1="44" y1="82" x2="62" y2="82" stroke="url(#linear-gradient-2)" stroke-width="5.5" stroke-linecap="round" />
+  </g>
+</svg>
