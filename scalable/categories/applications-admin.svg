@@ -1,36 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
   <defs>
-    <linearGradient id="win-border-adm" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#ffc82c" />
-      <stop offset="100%" stop-color="#f26419" />
-    </linearGradient>
-
-    <linearGradient id="badge-grad-adm" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffd24c" />
-      <stop offset="100%" stop-color="#e85318" />
+    <linearGradient id="linear-gradient-1" x1="17.574" y1="18.907" x2="110.125" y2="112.69" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c"/>
+      <stop offset="1" stop-color="#e85318"/>
     </linearGradient>
   </defs>
-
-  
-  <rect x="10" y="14" width="92" height="82" rx="14" fill="#3a3e46" stroke="url(#win-border-adm)" stroke-width="6.5" />
-
-  
-  <path d="M 14 38 H 98" stroke="url(#win-border-adm)" stroke-width="5.5" stroke-linecap="round" />
-  <circle cx="27" cy="26" r="4.5" fill="#ff7d2e" />
-  <circle cx="41" cy="26" r="4.5" fill="#ffd24c" />
-
-  
-  <rect x="16" y="42" width="80" height="48" rx="7" fill="#181a1e" />
-
-  
-  <circle cx="35" cy="65" r="11" fill="none" stroke="#ffc82c" stroke-width="6" />
-  <line x1="46" y1="65" x2="72" y2="65" stroke="#ffc82c" stroke-width="6.5" stroke-linecap="round" />
-  <line x1="62" y1="65" x2="62" y2="75" stroke="#f26419" stroke-width="6" stroke-linecap="round" />
-  <line x1="71" y1="65" x2="71" y2="75" stroke="#f26419" stroke-width="6" stroke-linecap="round" />
-
-  
-  <circle cx="94" cy="94" r="25" fill="#181a1e" />
-  <circle cx="94" cy="94" r="21.5" fill="#262930" stroke="url(#badge-grad-adm)" stroke-width="5.5" />
-  <path d="M 94 79 L 106 84.5 V 94.5 C 106 102.5 99.5 107.5 94 110 C 88.5 107.5 82 102.5 82 94.5 V 84.5 Z" fill="#1b1e24" stroke="#ffc82c" stroke-width="4.5" stroke-linejoin="round" />
-  <polyline points="88.5,95 92.5,99.5 100.5,90.5" fill="none" stroke="#ff9d42" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <title>applications-admin.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <ellipse cx="64.47" cy="65.187" rx="54.53" ry="53.813" fill="#181a1e"/>
+    <ellipse cx="64.47" cy="65.187" rx="46.896" ry="46.28" fill="#262930" stroke="url(#linear-gradient-1)" stroke-width="5.5"/>
+    <path d="M64.47 32.898 L90.644 44.737 L90.644 66.263 C90.644 83.483 76.467 94.246 64.47 99.627 C52.473 94.246 38.296 83.483 38.296 66.263 L38.296 44.737 Z" fill="#1b1e24" stroke="#ffc82c" stroke-width="4.5" stroke-linejoin="round"/>
+    <polyline points="52.473,67.339 61.198,77.026 78.648,57.653" fill="none" stroke="#ff9d42" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
 </svg>

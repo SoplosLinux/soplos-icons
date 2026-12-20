@@ -1,34 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
   <defs>
-    <linearGradient id="win-border-acc" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#ffc82c" />
-      <stop offset="100%" stop-color="#f26419" />
+    <linearGradient id="linear-gradient-1" x1="14.001" y1="18.281" x2="105.116" y2="115.192" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c"/>
+      <stop offset="1" stop-color="#e85318"/>
     </linearGradient>
-
-    <linearGradient id="tool-grad-acc" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffd24c" />
-      <stop offset="100%" stop-color="#e85318" />
+    <linearGradient id="linear-gradient-2" x1="30.033" y1="35.168" x2="90.52" y2="99.503" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c"/>
+      <stop offset="1" stop-color="#e85318"/>
     </linearGradient>
   </defs>
-
-  
-  <rect x="10" y="14" width="92" height="82" rx="14" fill="#3a3e46" stroke="url(#win-border-acc)" stroke-width="6.5" />
-
-  
-  <path d="M 14 38 H 98" stroke="url(#win-border-acc)" stroke-width="5.5" stroke-linecap="round" />
-  <circle cx="27" cy="26" r="4.5" fill="#ff7d2e" />
-  <circle cx="41" cy="26" r="4.5" fill="#ffd24c" />
-
-  
-  <rect x="16" y="42" width="80" height="48" rx="7" fill="#181a1e" />
-
-  
-  <rect x="25" y="51" width="22" height="11" rx="3" fill="#ffc82c" />
-  <rect x="53" y="51" width="24" height="11" rx="3" fill="#e6e1d6" opacity="0.85" />
-  <rect x="25" y="69" width="38" height="8" rx="4" fill="#f26419" />
-
-  
-  <circle cx="94" cy="94" r="25" fill="#181a1e" />
-  <circle cx="94" cy="94" r="21.5" fill="#262930" stroke="url(#tool-grad-acc)" stroke-width="5.5" />
-  <path d="M 103.5 81 C 100 79.8 96 80.6 93.5 83.2 C 91.4 85.4 90.7 88.5 91.5 91.4 L 80.8 102.1 C 79.2 103.7 79.2 106.2 80.8 107.8 C 82.4 109.4 84.9 109.4 86.5 107.8 L 97.2 97.1 C 100.1 97.9 103.2 97.2 105.4 95.1 C 108 92.6 108.8 88.6 107.6 85.1 L 102.6 90.1 L 98.5 86 Z" fill="url(#tool-grad-acc)" />
+  <title>applications-accessories.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <line x1="14" y1="38" x2="98" y2="38" fill="#000000"/>
+    <ellipse cx="62.549" cy="63.925" rx="56.451" ry="53.075" fill="#181a1e"/>
+    <ellipse cx="62.549" cy="63.925" rx="48.548" ry="45.644" fill="#262930" stroke="url(#linear-gradient-1)" stroke-width="5.5"/>
+    <path d="M84 36.326 C76.097 33.779 67.065 35.477 61.42 40.997 C56.678 45.667 55.097 52.249 56.904 58.405 L32.743 81.121 C29.13 84.518 29.13 89.826 32.743 93.222 C36.356 96.619 42.001 96.619 45.614 93.222 L69.775 70.506 C76.323 72.205 83.323 70.719 88.291 66.26 C94.162 60.953 95.968 52.461 93.258 45.031 L81.968 55.645 L72.71 46.941 Z" fill="url(#linear-gradient-2)"/>
+  </g>
 </svg>

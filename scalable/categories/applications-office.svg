@@ -1,41 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
   <defs>
-    <linearGradient id="win-border-off" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#ffc82c" />
-      <stop offset="100%" stop-color="#f26419" />
+    <linearGradient id="linear-gradient-1" x1="14.001" y1="18.281" x2="105.116" y2="115.192" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c" />
+      <stop offset="1" stop-color="#e85318" />
     </linearGradient>
-
-    <linearGradient id="badge-grad-off" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffd24c" />
-      <stop offset="100%" stop-color="#e85318" />
+    <linearGradient id="linear-gradient-2" x1="30.033" y1="35.168" x2="90.52" y2="99.503" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c" />
+      <stop offset="1" stop-color="#e85318" />
     </linearGradient>
   </defs>
+  <title>applications-office.svg</title>
+  <g id="Layer_1">
+    
+    <ellipse cx="62.549" cy="63.925" rx="56.451" ry="53.075" fill="#181a1e" />
+    <ellipse cx="62.549" cy="63.925" rx="48.548" ry="45.644" fill="#262930" stroke="url(#linear-gradient-1)" stroke-width="5.5" />
 
-  
-  <rect x="10" y="14" width="92" height="82" rx="14" fill="#3a3e46" stroke="url(#win-border-off)" stroke-width="6.5" />
+    
+    <path d="M 38 30
+             H 73
+             L 90 47
+             V 94
+             C 90 97.5, 87.5 100, 84 100
+             H 38
+             C 34.5 100, 32 97.5, 32 94
+             V 36
+             C 32 32.5, 34.5 30, 38 30 Z" fill="url(#linear-gradient-2)" />
 
-  
-  <path d="M 14 38 H 98" stroke="url(#win-border-off)" stroke-width="5.5" stroke-linecap="round" />
-  <circle cx="27" cy="26" r="4.5" fill="#ff7d2e" />
-  <circle cx="41" cy="26" r="4.5" fill="#ffd24c" />
+    
+    <polygon points="71,30 90,49 71,49" fill="#262930" />
 
-  
-  <rect x="16" y="42" width="80" height="48" rx="7" fill="#181a1e" />
-
-  
-  <rect x="23" y="49" width="28" height="35" rx="4" fill="#252930" stroke="#ffc82c" stroke-width="4" />
-  <line x1="29" y1="59" x2="45" y2="59" stroke="#ffd24c" stroke-width="4" stroke-linecap="round" />
-  <line x1="29" y1="69" x2="43" y2="69" stroke="#e6e1d6" stroke-width="3.5" stroke-linecap="round" />
-
-  
-  <rect x="57" y="49" width="32" height="31" rx="4" fill="#252930" stroke="#ff9d42" stroke-width="4" />
-  <line x1="59" y1="61" x2="87" y2="61" stroke="#f26419" stroke-width="3.5" />
-  <rect x="64" y="66" width="16" height="8" rx="2" fill="#ffc82c" />
-
-  
-  <circle cx="94" cy="94" r="25" fill="#181a1e" />
-  <circle cx="94" cy="94" r="21.5" fill="#262930" stroke="url(#badge-grad-off)" stroke-width="5.5" />
-  <path d="M 88 85 V 81 A 2.5 2.5 0 0 1 90.5 78.5 H 97.5 A 2.5 2.5 0 0 1 100 81 V 85" fill="none" stroke="#ffd24c" stroke-width="4" />
-  <rect x="82" y="85" width="24" height="17" rx="3.5" fill="#1b1e24" stroke="#ffc82c" stroke-width="4.5" />
-  <rect x="91" y="91" width="6" height="5" rx="1.5" fill="#f26419" />
+    
+    <rect x="42" y="57" width="34" height="6.5" rx="3.25" fill="#262930" />
+    <rect x="42" y="70" width="34" height="6.5" rx="3.25" fill="#262930" />
+    <rect x="42" y="83" width="22" height="6.5" rx="3.25" fill="#262930" />
+  </g>
 </svg>

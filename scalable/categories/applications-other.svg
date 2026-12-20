@@ -1,80 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
   <defs>
-    
-    <linearGradient id="bgDark" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#484E5A" />
-      <stop offset="100%" stop-color="#272B33" />
+    <linearGradient id="linear-gradient-1" x1="14.001" y1="18.281" x2="105.116" y2="115.192" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c" />
+      <stop offset="1" stop-color="#e85318" />
     </linearGradient>
-
-    
-    <linearGradient id="panelBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#1A1E26" />
-      <stop offset="100%" stop-color="#2B313C" />
-    </linearGradient>
-
-    
-    <linearGradient id="soplosOrange" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#FFD54F" />
-      <stop offset="48%" stop-color="#FF9800" />
-      <stop offset="100%" stop-color="#E65100" />
-    </linearGradient>
-
-    
-    <linearGradient id="soplosWarm" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FFF3C4" />
-      <stop offset="100%" stop-color="#FF8F00" />
+    <linearGradient id="linear-gradient-2" x1="30.033" y1="35.168" x2="90.52" y2="99.503" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c" />
+      <stop offset="1" stop-color="#e85318" />
     </linearGradient>
   </defs>
+  <title>applications-other.svg</title>
+  <g id="Layer_1">
+    
+    <ellipse cx="62.549" cy="63.925" rx="56.451" ry="53.075" fill="#181a1e" />
+    <ellipse cx="62.549" cy="63.925" rx="48.548" ry="45.644" fill="#262930" stroke="url(#linear-gradient-1)" stroke-width="5.5" />
 
-  
-  <rect x="10" y="10" width="108" height="108" rx="22" fill="url(#bgDark)" />
-  
-  <path d="M 32 10 L 96 10 A 22 22 0 0 1 118 32 L 118 37 A 22 22 0 0 0 96 15 L 32 15 A 22 22 0 0 0 10 37 L 10 32 A 22 22 0 0 1 32 10 Z" fill="#FFFFFF" opacity="0.18" />
-
-  
-  <rect x="18" y="18" width="92" height="92" rx="16" fill="url(#panelBg)" />
-
-  
-  
-  
-  <rect x="24" y="24" width="22" height="22" rx="6.5" fill="url(#soplosOrange)" />
-  <g>
-    <rect x="52" y="24" width="24" height="22" rx="6.5" fill="#3B4252" />
-    <polygon points="61,31 69,35 61,39" fill="#FFB74D" />
+    
+    <g fill="url(#linear-gradient-2)">
+      <rect x="33" y="34" width="25" height="25" rx="6.5" />
+      <rect x="67" y="34" width="25" height="25" rx="6.5" />
+      <rect x="33" y="68" width="25" height="25" rx="6.5" />
+      <rect x="67" y="68" width="25" height="25" rx="6.5" />
+    </g>
   </g>
-  <rect x="82" y="24" width="22" height="22" rx="6.5" fill="url(#soplosOrange)" opacity="0.9" />
-
-  
-  <g>
-    <rect x="24" y="52" width="22" height="24" rx="6.5" fill="#3B4252" />
-    <rect x="29" y="60" width="12" height="3.5" rx="1.5" fill="#FFB74D" />
-    <rect x="29" y="66" width="10" height="3.5" rx="1.5" fill="#FFB74D" />
-  </g>
-
-  
-  <rect x="50" y="50" width="28" height="28" rx="8" fill="url(#soplosOrange)" />
-  <path d="M 64 52.5
-           L 67.5 60
-           L 75.5 61
-           L 69.5 67.5
-           L 71 75.5
-           L 64 71.5
-           L 57 75.5
-           L 58.5 67.5
-           L 52.5 61
-           L 60.5 60 Z" fill="url(#soplosWarm)" stroke="#D84315" stroke-width="1.2" stroke-linejoin="round" />
-
-  <g>
-    <rect x="82" y="52" width="22" height="24" rx="6.5" fill="#3B4252" />
-    <circle cx="93" cy="64" r="5" fill="none" stroke="#FFB74D" stroke-width="3" />
-  </g>
-
-  
-  <rect x="24" y="82" width="22" height="22" rx="6.5" fill="url(#soplosOrange)" opacity="0.9" />
-  <g>
-    <rect x="52" y="82" width="24" height="22" rx="6.5" fill="#3B4252" />
-    <circle cx="60" cy="93" r="3.2" fill="#FFB74D" />
-    <circle cx="68" cy="93" r="3.2" fill="#FFB74D" />
-  </g>
-  <rect x="82" y="82" width="22" height="22" rx="6.5" fill="url(#soplosOrange)" />
 </svg>

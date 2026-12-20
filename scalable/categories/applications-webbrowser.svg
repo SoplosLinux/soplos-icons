@@ -1,1 +1,18 @@
-applications-webbrowsers.svg
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="linear-gradient-1" x1="16.145" y1="16.264" x2="111.123" y2="109.067" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c"/>
+      <stop offset="1" stop-color="#e85318"/>
+    </linearGradient>
+  </defs>
+  <title>applications-internet.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <ellipse cx="62.559" cy="63.766" rx="53.97" ry="55.234" fill="#181a1e"/>
+    <ellipse cx="62.559" cy="63.766" rx="46.414" ry="47.502" fill="#262930" stroke="url(#linear-gradient-1)" stroke-width="5.5"/>
+    <line x1="13.969" y1="11.343" x2="165.11" y2="11.343" fill="#000000"/>
+    <ellipse cx="62.55" cy="64.227" rx="30.588" ry="32.108" fill="none" stroke="#ffc82c" stroke-width="5.5"/>
+    <ellipse cx="62.55" cy="64.227" rx="13.495" ry="32.108" fill="none" stroke="#ff9d42" stroke-width="4"/>
+    <line x1="31.962" y1="64.227" x2="93.138" y2="64.227" fill="#000000" stroke="#ff9d42" stroke-width="4"/>
+  </g>
+</svg>

@@ -1,78 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
   <defs>
-    
-    <linearGradient id="win-border-sci" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#ffc119" />
-      <stop offset="100%" stop-color="#f26419" />
+    <linearGradient id="linear-gradient-1" x1="14.001" y1="18.281" x2="105.116" y2="115.192" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c" />
+      <stop offset="1" stop-color="#e85318" />
     </linearGradient>
-
-    
-    <linearGradient id="flask-liquid" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#ffc82c" />
-      <stop offset="100%" stop-color="#f26419" />
+    <linearGradient id="linear-gradient-2" x1="30.033" y1="35.168" x2="90.52" y2="99.503" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c" />
+      <stop offset="1" stop-color="#e85318" />
     </linearGradient>
-
-    
-    <filter id="drop-shadow-sci" x="-15%" y="-15%" width="135%" height="135%">
-      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.32" />
-    </filter>
-
-    
-    <filter id="warm-glow-sci" x="-20%" y="-40%" width="140%" height="180%">
-      <feGaussianBlur stdDeviation="4.5" />
-    </filter>
   </defs>
-
-  
-  <ellipse cx="62" cy="96" rx="46" ry="4.5" fill="#ff9d42" fill-opacity="0.55" filter="url(#warm-glow-sci)" />
-
-  
-  <g filter="url(#drop-shadow-sci)">
+  <title>applications-science.svg</title>
+  <g id="Layer_1">
     
-    <rect x="12" y="16" width="84" height="69" rx="7.5" ry="7.5" fill="#4b4d52" stroke="url(#win-border-sci)" stroke-width="1.6" />
+    <ellipse cx="62.549" cy="63.925" rx="56.451" ry="53.075" fill="#181a1e" />
+    <ellipse cx="62.549" cy="63.925" rx="48.548" ry="45.644" fill="#262930" stroke="url(#linear-gradient-1)" stroke-width="5.5" />
 
     
-    <circle cx="22.5" cy="25.5" r="2.8" fill="#ff5f56" />
-    <circle cx="30.5" cy="25.5" r="2.8" fill="#ffbd2e" />
-    <circle cx="38.5" cy="25.5" r="2.8" fill="#27c93f" />
-
-    
-    <rect x="17" y="32.5" width="74" height="47.5" rx="4" ry="4" fill="#1f2124" stroke="#f58a1f" stroke-width="0.9" />
-
-    
-    <g transform="translate(32, 44)" stroke="#f5931e" stroke-width="1.5" fill="none">
-      <circle cx="0" cy="0" r="2" fill="#f5931e" stroke="none" />
-      <ellipse cx="0" cy="0" rx="9" ry="3.4" />
-      <ellipse cx="0" cy="0" rx="9" ry="3.4" transform="rotate(60)" />
-      <ellipse cx="0" cy="0" rx="9" ry="3.4" transform="rotate(120)" />
+    <g fill="none" stroke="url(#linear-gradient-2)" stroke-width="5.5" stroke-linecap="round">
+      <ellipse cx="62.549" cy="63.925" rx="33" ry="13.5" transform="rotate(0 62.549 63.925)" />
+      <ellipse cx="62.549" cy="63.925" rx="33" ry="13.5" transform="rotate(60 62.549 63.925)" />
+      <ellipse cx="62.549" cy="63.925" rx="33" ry="13.5" transform="rotate(-60 62.549 63.925)" />
     </g>
 
     
-    <rect x="22.5" y="55" width="16" height="2.6" rx="1.3" fill="#f7a824" />
-    <rect x="40.5" y="55" width="24" height="2.6" rx="1.3" fill="#dcd6c8" />
-
-    <rect x="27" y="60.5" width="29" height="2.6" rx="1.3" fill="#dcd6c8" />
-    <rect x="27" y="66" width="22" height="2.6" rx="1.3" fill="#dcd6c8" />
-    <rect x="27" y="71.5" width="15" height="2.6" rx="1.3" fill="#8c8881" />
-
-    
-    <rect x="22.5" y="76" width="3.6" height="2.6" rx="1.3" fill="#dcd6c8" />
-  </g>
-
-  
-  <g filter="url(#drop-shadow-sci)">
-    
-    <path d="M 82 54 L 92 54 L 92 66 L 106 89.5 C 107.6 92.2 105.6 95.5 102.5 95.5 L 71.5 95.5 C 68.4 95.5 66.4 92.2 68 89.5 L 82 66 Z" fill="#2c2e33" stroke="#ffc119" stroke-width="1.6" stroke-linejoin="round" />
-
-    
-    <path d="M 75.8 77.5 L 98.2 77.5 L 105.1 89.2 C 106.4 91.4 104.8 94.2 102.2 94.2 L 71.8 94.2 C 69.2 94.2 67.6 91.4 68.9 89.2 Z" fill="url(#flask-liquid)" />
-
-    
-    <circle cx="82" cy="87" r="2.1" fill="#fff3d1" fill-opacity="0.85" />
-    <circle cx="91" cy="83.5" r="1.6" fill="#fff3d1" fill-opacity="0.85" />
-    <circle cx="88.5" cy="90" r="2.4" fill="#fff3d1" fill-opacity="0.85" />
-
-    
-    <rect x="79.5" y="52" width="15" height="3.2" rx="1.6" fill="#ffc119" />
+    <circle cx="62.549" cy="63.925" r="10.5" fill="#262930" />
+    <circle cx="62.549" cy="63.925" r="7.5" fill="url(#linear-gradient-2)" />
   </g>
 </svg>
