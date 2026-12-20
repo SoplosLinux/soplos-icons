@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="linear-gradient-1" x1="22" y1="14" x2="106" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c" />
+      <stop offset="1" stop-color="#e85318" />
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="34" y1="22" x2="94" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c" />
+      <stop offset="1" stop-color="#e85318" />
+    </linearGradient>
+  </defs>
+  <title>bookmarks-organize.svg</title>
+  <g id="Layer_1">
+    
+    <path d="M 52 14
+             H 96
+             C 101.5 14, 106 18.5, 106 24
+             V 96
+             L 79 77
+             L 52 96
+             V 24
+             C 52 18.5, 56.5 14, 62 14 Z" fill="#181a1e" stroke="url(#linear-gradient-1)" stroke-width="5.5" stroke-linejoin="round" />
+
+    
+    <path d="M 22 28
+             H 80
+             C 85.5 28, 90 32.5, 90 38
+             V 114
+             L 51 87
+             L 12 114
+             V 38
+             C 12 32.5, 16.5 28, 22 28 Z" fill="#181a1e" stroke="#181a1e" stroke-width="11" stroke-linejoin="round" />
+
+    
+    <path d="M 22 28
+             H 80
+             C 85.5 28, 90 32.5, 90 38
+             V 114
+             L 51 87
+             L 12 114
+             V 38
+             C 12 32.5, 16.5 28, 22 28 Z" fill="#262930" stroke="url(#linear-gradient-2)" stroke-width="5.5" stroke-linejoin="round" />
+
+    
+    <path d="M 35 28 H 67 V 53 L 51 43 L 35 53 Z" fill="url(#linear-gradient-2)" />
+  </g>
+</svg>

@@ -5,10 +5,10 @@ All notable changes to Soplos Icons are documented in this file.
 ## [1.0.2] - Not yed published
 
 ### Added
-- Apps `imagemagick` ,`org.xfce.about`, `apps/scalable/debian-reference`,`mugshot`,`org.xfce.parole`,`org.xfce.ristretto`,`vmware`,`lightdm-gtk-greeter-settings`,`org.xfce.webbrowser`,`multimedia-volume-control`,`applications-other`,`emblem-favorite`,`mini-xterm`,`htop`,`btop`
+- Apps `imagemagick` ,`org.xfce.about`, `apps/scalable/debian-reference`,`mugshot`,`org.xfce.parole`,`org.xfce.ristretto`,`vmware`,`lightdm-gtk-greeter-settings`,`org.xfce.webbrowser`,`multimedia-volume-control`,`applications-other`,`emblem-favorite`,`mini-xterm`,`htop`,`btop`,`kfind`,`map-globe`,`system-user-promtp`,`dialog-password`,`bookmarks-organize`
 
 ### Changed
-Remove unnecesary files
+- Category `applications-science`, `applications-photography`, `applications-security`, `applications-tools`, `applications-video`, `applications-communication`, `applications-system`, `applications-paint`, `applications-education`, `applications-email`, `applications-privacy`, `applications-productivity`, `applications-engineering`, `xfce4-session`
 
 ## [1.0.1] - 2026-12-19
 

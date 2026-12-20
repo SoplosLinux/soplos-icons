@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="linear-gradient-1" x1="14.001" y1="18.281" x2="105.116" y2="115.192" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c" />
+      <stop offset="1" stop-color="#e85318" />
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="30.033" y1="35.168" x2="90.52" y2="99.503" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c" />
+      <stop offset="1" stop-color="#e85318" />
+    </linearGradient>
+    <clipPath id="globe-clip">
+      <circle cx="62.549" cy="63.925" r="32" />
+    </clipPath>
+  </defs>
+  <title>map-globe.svg</title>
+  <g id="Layer_1">
+    
+    <ellipse cx="62.549" cy="63.925" rx="56.451" ry="53.075" fill="#181a1e" />
+    <ellipse cx="62.549" cy="63.925" rx="48.548" ry="45.644" fill="#262930" stroke="url(#linear-gradient-1)" stroke-width="5.5" />
+
+    
+    <g clip-path="url(#globe-clip)">
+      <circle cx="62.549" cy="63.925" r="32" fill="#262930" />
+
+      
+      <path d="M 35 45 C 42 40, 52 42, 55 49 C 57 54, 51 60, 46 62 C 41 64, 34 57, 35 45 Z" fill="url(#linear-gradient-2)" opacity="0.92" />
+      <path d="M 65 39 C 75 37, 88 42, 92 52 C 94 58, 86 63, 79 61 C 72 59, 64 51, 65 39 Z" fill="url(#linear-gradient-2)" opacity="0.92" />
+      <path d="M 48 69 C 55 68, 61 74, 59 84 C 57 90, 49 93, 45 87 C 42 82, 43 72, 48 69 Z" fill="url(#linear-gradient-2)" opacity="0.92" />
+      <path d="M 73 68 C 82 69, 89 76, 86 85 C 83 91, 74 90, 70 83 C 68 78, 69 70, 73 68 Z" fill="url(#linear-gradient-2)" opacity="0.92" />
+
+      
+      <circle cx="62.549" cy="63.925" r="32" fill="none" stroke="url(#linear-gradient-2)" stroke-width="4.2" />
+      <ellipse cx="62.549" cy="63.925" rx="15.5" ry="32" fill="none" stroke="#262930" stroke-width="6.5" />
+      <ellipse cx="62.549" cy="63.925" rx="15.5" ry="32" fill="none" stroke="url(#linear-gradient-2)" stroke-width="3.2" />
+      <line x1="28" y1="63.925" x2="97" y2="63.925" stroke="#262930" stroke-width="6.5" />
+      <line x1="28" y1="63.925" x2="97" y2="63.925" stroke="url(#linear-gradient-2)" stroke-width="3.2" />
+      <line x1="34" y1="48" x2="91" y2="48" stroke="#262930" stroke-width="5.5" />
+      <line x1="34" y1="48" x2="91" y2="48" stroke="url(#linear-gradient-2)" stroke-width="2.5" />
+      <line x1="34" y1="80" x2="91" y2="80" stroke="#262930" stroke-width="5.5" />
+      <line x1="34" y1="80" x2="91" y2="80" stroke="url(#linear-gradient-2)" stroke-width="2.5" />
+    </g>
+  </g>
+</svg>
