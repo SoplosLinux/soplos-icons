@@ -2,6 +2,11 @@
 
 All notable changes to Soplos Icons are documented in this file.
 
+## [1.0.1-2] - 2026-12-20
+
+### Added
+- Apps `plasma-symbolic`,`plasmashell`,`tools-report-bug`,`get-hot-new-stuff`
+
 ## [1.0.1-1] - 2026-12-20
 
 ### Added

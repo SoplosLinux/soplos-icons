@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="linear-gradient-1" x1="14.001" y1="18.281" x2="105.116" y2="115.192" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c" />
+      <stop offset="1" stop-color="#e85318" />
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="30.033" y1="35.168" x2="90.52" y2="99.503" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c" />
+      <stop offset="1" stop-color="#e85318" />
+    </linearGradient>
+    <linearGradient id="screen-grad" x1="28" y1="32" x2="100" y2="82" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#262930" />
+      <stop offset="1" stop-color="#181a1e" />
+    </linearGradient>
+  </defs>
+  <title>plasmashell.svg</title>
+  <g id="Layer_1">
+    
+    <ellipse cx="62.549" cy="63.925" rx="56.451" ry="53.075" fill="#181a1e" />
+    <ellipse cx="62.549" cy="63.925" rx="48.548" ry="45.644" fill="#262930" stroke="url(#linear-gradient-1)" stroke-width="5.5" />
+
+    
+    <rect x="25" y="29" width="75" height="52" rx="5" fill="url(#screen-grad)" stroke="url(#linear-gradient-2)" stroke-width="4.5" />
+
+    
+    <path d="M 52 81 H 73 L 78 95 H 47 Z" fill="url(#linear-gradient-2)" />
+    <rect x="38" y="94" width="49" height="5.5" rx="2.5" fill="url(#linear-gradient-2)" />
+
+    
+    <rect x="27.5" y="71" width="70" height="7.5" rx="1.5" fill="url(#linear-gradient-2)" />
+
+    
+    
+    <rect x="32" y="37" width="24" height="17" rx="2" fill="#181a1e" stroke="url(#linear-gradient-2)" stroke-width="2" />
+    <rect x="34.5" y="40" width="19" height="3" rx="0.8" fill="#ffd24c" />
+    <line x1="34.5" y1="46" x2="51" y2="46" stroke="#e85318" stroke-width="2" stroke-linecap="round" />
+    <line x1="34.5" y1="50" x2="45" y2="50" stroke="#e85318" stroke-width="2" stroke-linecap="round" />
+
+    
+    <rect x="63" y="37" width="14" height="12" rx="1.5" fill="#181a1e" stroke="#ffd24c" stroke-width="1.5" />
+    <circle cx="85" cy="43" r="4" fill="url(#linear-gradient-2)" />
+    <circle cx="85" cy="54" r="4" fill="url(#linear-gradient-2)" />
+
+    
+    <circle cx="32" cy="74.75" r="1.8" fill="#181a1e" />
+    <circle cx="85" cy="74.75" r="1.5" fill="#181a1e" />
+    <rect x="89" y="73" width="6" height="3.5" rx="0.8" fill="#181a1e" />
+  </g>
+</svg>

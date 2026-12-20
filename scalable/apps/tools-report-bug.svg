@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="linear-gradient-1" x1="20" y1="14" x2="108" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c" />
+      <stop offset="1" stop-color="#e85318" />
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="32" y1="24" x2="96" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c" />
+      <stop offset="1" stop-color="#e85318" />
+    </linearGradient>
+  </defs>
+  <title>tools-report-bug.svg</title>
+  <g id="Layer_1">
+    
+    <path d="M 48 34 L 34 18 M 80 34 L 94 18" fill="none" stroke="url(#linear-gradient-1)" stroke-width="6.5" stroke-linecap="round" />
+
+    
+    <path d="M 38 56 L 18 48 M 36 74 L 14 74 M 40 92 L 22 104" fill="none" stroke="url(#linear-gradient-1)" stroke-width="6.5" stroke-linecap="round" />
+    <path d="M 90 56 L 110 48 M 92 74 L 114 74 M 88 92 L 106 104" fill="none" stroke="url(#linear-gradient-1)" stroke-width="6.5" stroke-linecap="round" />
+
+    
+    <ellipse cx="64" cy="72" rx="28" ry="34" fill="#262930" stroke="url(#linear-gradient-2)" stroke-width="5.5" />
+
+    
+    <path d="M 44 46 C 44 33, 84 33, 84 46 C 84 52, 76 55, 64 55 C 52 55, 44 52, 44 46 Z" fill="#181a1e" stroke="url(#linear-gradient-2)" stroke-width="5.5" stroke-linejoin="round" />
+
+    
+    <line x1="64" y1="56" x2="64" y2="104" stroke="url(#linear-gradient-2)" stroke-width="4.5" stroke-linecap="round" />
+
+    
+    <circle cx="51" cy="72" r="4.5" fill="#ffd24c" />
+    <circle cx="77" cy="72" r="4.5" fill="#ffd24c" />
+    <circle cx="52" cy="88" r="4.5" fill="#e85318" />
+    <circle cx="76" cy="88" r="4.5" fill="#e85318" />
+  </g>
+</svg>

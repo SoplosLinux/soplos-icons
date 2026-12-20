@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="linear-gradient-1" x1="20" y1="16" x2="108" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c" />
+      <stop offset="1" stop-color="#e85318" />
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="28" y1="24" x2="100" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c" />
+      <stop offset="1" stop-color="#e85318" />
+    </linearGradient>
+  </defs>
+  <title>plasma-symbolic.svg</title>
+  <g id="Layer_1">
+    
+    <g fill="#181a1e" stroke="#181a1e" stroke-width="10" stroke-linejoin="round">
+      <circle cx="38" cy="34" r="10.5" />
+      <circle cx="29" cy="68" r="8" />
+      <circle cx="52" cy="99" r="12" />
+      <polygon points="56,22 72,22 99,58 74,84 98,108 82,108 55,82 77,58" />
+    </g>
+
+    
+    <circle cx="38" cy="34" r="10.5" fill="url(#linear-gradient-1)" />
+    <circle cx="29" cy="68" r="8" fill="url(#linear-gradient-1)" />
+    <circle cx="52" cy="99" r="12" fill="url(#linear-gradient-1)" />
+
+    
+    <path d="M 56 22
+             H 72
+             L 99 58
+             L 74 84
+             L 98 108
+             H 82
+             L 55 82
+             L 77 58 Z" fill="url(#linear-gradient-2)" />
+  </g>
+</svg>
