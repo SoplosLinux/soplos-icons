@@ -2,6 +2,14 @@
 
 All notable changes to Soplos Icons are documented in this file.
 
+## [1.0.2] - Not yed published
+
+### Added
+- Many xfce apps
+
+### Changed
+Remove unnecesary files
+
 ## [1.0.1] - 2026-12-19
 
 ### Added
