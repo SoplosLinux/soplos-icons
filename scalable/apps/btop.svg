@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    
+    <linearGradient id="bgDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#484E5A" />
+      <stop offset="100%" stop-color="#272B33" />
+    </linearGradient>
+
+    
+    <linearGradient id="panelBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#161A21" />
+      <stop offset="100%" stop-color="#262B35" />
+    </linearGradient>
+
+    
+    <linearGradient id="widgetBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1C212A" />
+      <stop offset="100%" stop-color="#1E232E" />
+    </linearGradient>
+
+    
+    <linearGradient id="soplosOrange" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFD54F" />
+      <stop offset="48%" stop-color="#FF9800" />
+      <stop offset="100%" stop-color="#E65100" />
+    </linearGradient>
+
+    
+    <linearGradient id="soplosWarm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF3C4" />
+      <stop offset="100%" stop-color="#FF6D00" />
+    </linearGradient>
+
+    
+    <linearGradient id="graphArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF9800" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#E65100" stop-opacity="0.02" />
+    </linearGradient>
+
+    
+    <clipPath id="clipCpuGraph">
+      <rect x="3" y="2" width="76" height="19" rx="3.5" />
+    </clipPath>
+
+    
+    <clipPath id="clipNetGraph">
+      <rect x="3" y="2" width="28" height="11" rx="2.5" />
+    </clipPath>
+
+    
+    <filter id="dropShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+
+    
+    <filter id="widgetShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1.5" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  
+  <ellipse cx="64" cy="112" rx="46" ry="6.5" fill="#000000" opacity="0.28" />
+
+  
+  <g filter="url(#dropShadow)">
+    <rect x="12" y="18" width="104" height="84" rx="16" fill="url(#bgDark)" />
+    
+    <path d="M 28 18 L 100 18 A 16 16 0 0 1 116 34 L 116 37 A 16 16 0 0 0 100 21 L 28 21 A 16 16 0 0 0 12 37 L 12 34 A 16 16 0 0 1 28 18 Z" fill="#FFFFFF" opacity="0.16" />
+  </g>
+
+  
+  <rect x="19" y="25" width="90" height="70" rx="10" fill="url(#panelBg)" />
+
+  
+  <g filter="url(#widgetShadow)">
+    
+    <rect x="23" y="29" width="38" height="15" rx="4.5" fill="url(#widgetBg)" stroke="#2B323D" stroke-width="1" />
+    <rect x="27" y="34" width="7" height="3" rx="1" fill="url(#soplosOrange)" />
+    <rect x="36" y="34" width="10" height="3" rx="1" fill="url(#soplosOrange)" />
+    <rect x="48" y="34" width="9" height="3" rx="1" fill="#FFD54F" opacity="0.75" />
+    <rect x="27" y="39" width="12" height="3" rx="1" fill="url(#soplosOrange)" />
+    <rect x="41" y="39" width="6" height="3" rx="1" fill="#FF9800" opacity="0.5" />
+    <rect x="49" y="39" width="8" height="3" rx="1" fill="#14181F" />
+
+    
+    <rect x="65" y="29" width="40" height="15" rx="4.5" fill="url(#widgetBg)" stroke="#2B323D" stroke-width="1" />
+    <rect x="69" y="34" width="32" height="4" rx="2" fill="#14181F" />
+    <rect x="69" y="34" width="22" height="4" rx="2" fill="url(#soplosOrange)" />
+    <rect x="69" y="40" width="32" height="2" rx="1" fill="#14181F" />
+    <rect x="69" y="40" width="10" height="2" rx="1" fill="#FF9800" opacity="0.8" />
+
+    
+    <g transform="translate(23, 48)">
+      <rect x="0" y="0" width="82" height="23" rx="5" fill="url(#widgetBg)" stroke="#2B323D" stroke-width="1" />
+      <g clip-path="url(#clipCpuGraph)">
+        <path d="M 3 21 L 3 15 Q 11 7, 18 13 T 32 9 T 46 15 T 58 6 T 69 12 L 79 15 L 79 21 Z" fill="url(#graphArea)" />
+        <path d="M 3 15 Q 11 7, 18 13 T 32 9 T 46 15 T 58 6 T 69 12 L 79 15" fill="none" stroke="url(#soplosOrange)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 3 18 Q 14 12, 22 16 T 38 13 T 53 17 T 67 12 L 79 16" fill="none" stroke="#FFD54F" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+      </g>
+    </g>
+
+    
+    <rect x="23" y="75" width="44" height="15" rx="4.5" fill="url(#widgetBg)" stroke="#2B323D" stroke-width="1" />
+    <rect x="27" y="79" width="16" height="2" rx="1" fill="#FF9800" opacity="0.85" />
+    <rect x="46" y="79" width="6" height="2" rx="1" fill="#FFD54F" opacity="0.7" />
+    <rect x="54" y="79" width="9" height="2" rx="1" fill="#545D6E" />
+
+    <rect x="27" y="83" width="12" height="2" rx="1" fill="url(#soplosOrange)" />
+    <rect x="42" y="83" width="8" height="2" rx="1" fill="#545D6E" opacity="0.6" />
+    <rect x="52" y="83" width="11" height="2" rx="1" fill="#545D6E" opacity="0.4" />
+
+    <rect x="27" y="87" width="18" height="2" rx="1" fill="url(#soplosOrange)" opacity="0.9" />
+    <rect x="48" y="87" width="5" height="2" rx="1" fill="#FFD54F" opacity="0.6" />
+    <rect x="55" y="87" width="8" height="2" rx="1" fill="#545D6E" opacity="0.4" />
+
+    
+    <g transform="translate(71, 75)">
+      <rect x="0" y="0" width="34" height="15" rx="4.5" fill="url(#widgetBg)" stroke="#2B323D" stroke-width="1" />
+      <g clip-path="url(#clipNetGraph)">
+        <path d="M 4 11 Q 8 5, 12 9 T 20 6 T 28 10 L 30 9" fill="none" stroke="url(#soplosWarm)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      
+      <polygon points="6,5 8,2.5 10,5" fill="#FFD54F" opacity="0.85" />
+      <polygon points="24,10.5 26,13 28,10.5" fill="#FF9800" opacity="0.85" />
+    </g>
+  </g>
+</svg>
