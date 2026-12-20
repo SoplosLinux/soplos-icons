@@ -5,7 +5,7 @@ All notable changes to Soplos Icons are documented in this file.
 ## [1.0.2] - Not yed published
 
 ### Added
-- Many xfce apps
+- Apps `imagemagick` ,`org.xfce.about`, `apps/scalable/debian-reference`,`mugshot`,`org.xfce.parole`,`org.xfce.ristretto`,`vmware`,`lightdm-gtk-greeter-settings`,`org.xfce.webbrowser`,`multimedia-volume-control`,`applications-other`,`emblem-favorite`,`mini-xterm`,`htop`,`btop`
 
 ### Changed
 Remove unnecesary files
