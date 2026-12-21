@@ -6,6 +6,7 @@ All notable changes to Soplos Icons are documented in this file.
 
 ### Added
 - Category `plasmashell`, `kde`, `help-about-symbolic`, `accessories-text-editor-symbolic`, `utilities-terminal-symbolic`,`preferences-desktop-accessibility-symbolic`, `user-desktop-symbolic`, `system-file-manager-symbolic` `preferences-desktop-peripherals-symbolic`, `office-calendar-symbolic`, `x-symbolic`, `applications-toys-symbolic`
+- Apps `org.telegram.desktop`
 
 - Category symbolic link icons
 
