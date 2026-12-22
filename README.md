@@ -1,6 +1,6 @@
 # Soplos Icons
 
-![Version](https://img.shields.io/badge/version-1.0.1--2-blue)
+![Version](https://img.shields.io/badge/version-1.0.1--3-blue)
 ![License](https://img.shields.io/badge/license-CC%20BY--SA%204.0-green)
 ![Platform](https://img.shields.io/badge/platform-Linux-lightgrey)
 ![Format](https://img.shields.io/badge/icons-SVG-orange)
@@ -48,7 +48,7 @@ On Soplos Linux and other Debian-based systems, the `soplos-icons` package
 installs the theme for every user in `/usr/share/icons/Soplos/`:
 
 ```bash
-sudo apt install ./soplos-icons_1.0.1-2_all.deb
+sudo apt install ./soplos-icons_1.0.1-3_all.deb
 ```
 
 It has no hard dependencies and recommends `tela-soplos-icons`, which APT installs

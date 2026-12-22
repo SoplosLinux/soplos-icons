@@ -2,9 +2,15 @@
 
 All notable changes to Soplos Icons are documented in this file.
 
-## [1.0.1-3] - Not yet published
+## [1.0.1-3] - 2026-12-22
+
+### Changed
+- Apps `web-browser` and `org.xfce.webbrowser` (the same drawing): a generic browser window with a globe, in the style of the theme, instead of the icon of Firefox that they were. With Chrome or any other browser the old one looked out of place.
+- App `plasma-symbolic` redrawn.
 
 ### Added
+- Apps `telegram`, `telegram-desktop` and `telegram-desktop-bin` (links to `org.telegram.desktop`) and the symbolic status icon `org.telegram-desktop-symbolic`.
+- Category `applications-all` and `bookmarks`.
 - Category `plasmashell`, `kde`, `help-about-symbolic`, `accessories-text-editor-symbolic`, `utilities-terminal-symbolic`,`preferences-desktop-accessibility-symbolic`, `user-desktop-symbolic`, `system-file-manager-symbolic` `preferences-desktop-peripherals-symbolic`, `office-calendar-symbolic`, `x-symbolic`, `applications-toys-symbolic`
 - Apps `org.telegram.desktop` and their links
 
