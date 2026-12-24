@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 128 128">
+  <defs>
+    <style>
+      .cls-1{fill:#000000;opacity:0.28}
+      .cls-2{fill:#11151b;opacity:0.62}
+      .cls-3{fill:url(#linear-gradient-1)}
+      .cls-4{fill:#ffffff;opacity:0.16}
+      .cls-5{fill:url(#linear-gradient-2)}
+      .cls-6{fill:#19191b;opacity:0.8}
+      .cls-7{fill:#d79c25}
+      .cls-8{fill:#000000;stroke:#ffe2a0;stroke-width:2.1;stroke-linecap:round}
+      .cls-9{fill:url(#linear-gradient-3)}
+      .cls-10{fill:none;stroke:#c0c0c0;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+      .cls-11{fill:#37373a}
+      .cls-12{fill:#101012;opacity:0.65}
+      .cls-13{fill:url(#linear-gradient-4)}
+      .cls-14{fill:#3c3b3e}
+      .cls-15{fill:#ffffff;opacity:0.065}
+      .cls-16{fill:#171719;stroke:#55545a;stroke-width:1.1}
+      .cls-17{fill:#27272a;stroke:#454449;stroke-width:0.8}
+      .cls-18{fill:#c0c0c0}
+      .cls-19{fill:url(#linear-gradient-5);stroke:#464348;stroke-width:0.9}
+      .cls-20{fill:url(#linear-gradient-6);stroke:#5b5a60;stroke-width:0.9}
+      .cls-21{fill:none;stroke:#ffffff;stroke-opacity:0.075;stroke-width:0.7}
+      .cls-22{fill:url(#linear-gradient-7)}
+      .cls-23{fill:none;stroke:url(#linear-gradient-8);stroke-width:3.3;stroke-linecap:round;stroke-linejoin:round}
+      .cls-24{fill:#fec431}
+      .cls-25{fill:#000000;stroke:#9a989e;stroke-width:1.5;stroke-linecap:round;opacity:0.6}
+    </style>
+    <linearGradient id="linear-gradient-1" x1="12" y1="18" x2="12" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#484e5a"/>
+      <stop offset="1" stop-color="#272b33"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="19" y1="25" x2="86.846" y2="112.231" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#161a21"/>
+      <stop offset="1" stop-color="#262b35"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="24.125" y1="34.48" x2="24.125" y2="82.386" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d8d8dc"/>
+      <stop offset="0.5" stop-color="#929298"/>
+      <stop offset="1" stop-color="#56565c"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="29.333" y1="35.336" x2="66.456" y2="100.418" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fec431"/>
+      <stop offset="0.47" stop-color="#ff7d2e"/>
+      <stop offset="1" stop-color="#ef5a33"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-5" x1="43.654" y1="54.584" x2="50.962" y2="62.388" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fec431"/>
+      <stop offset="0.47" stop-color="#ff7d2e"/>
+      <stop offset="1" stop-color="#ef5a33"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-6" x1="61.447" y1="44.746" x2="61.447" y2="74.687" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#27272a"/>
+      <stop offset="1" stop-color="#171719"/>
+    </linearGradient>
+    <clipPath id="clip-path-1">
+      <path d="M65.787 45.601 L92.693 45.601 C94.611 45.601 96.165 47.133 96.165 49.023 L96.165 71.265 C96.165 73.155 94.611 74.687 92.693 74.687 L65.787 74.687 C63.869 74.687 62.315 73.155 62.315 71.265 L62.315 49.023 C62.315 47.133 63.869 45.601 65.787 45.601 Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-7" x1="65.787" y1="49.879" x2="65.787" y2="72.12" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff7d2e" stop-opacity="0.36"/>
+      <stop offset="1" stop-color="#ff7d2e" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-8" x1="65.787" y1="49.879" x2="92.693" y2="49.879" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff7d2e"/>
+      <stop offset="1" stop-color="#fec431"/>
+    </linearGradient>
+  </defs>
+  <title>NVTOP — Soplos Linux</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <ellipse cx="64" cy="112" rx="46" ry="6.5" class="cls-1"/>
+    <path d="M28 21 L100 21 C108.837 21 116 28.163 116 37 L116 89 C116 97.837 108.837 105 100 105 L28 105 C19.163 105 12 97.837 12 89 L12 37 C12 28.163 19.163 21 28 21 Z" class="cls-2"/>
+    <path d="M28 18 L100 18 C108.837 18 116 25.163 116 34 L116 86 C116 94.837 108.837 102 100 102 L28 102 C19.163 102 12 94.837 12 86 L12 34 C12 25.163 19.163 18 28 18 Z" class="cls-3"/>
+    <path d="M28 18 L100 18 C108.837 18 116 25.163 116 34 L116 37 C116 28.163 108.837 21 100 21 L28 21 C19.163 21 12 28.163 12 37 L12 34 C12 25.163 19.163 18 28 18 Z" class="cls-4"/>
+    <path d="M29 25 L99 25 C104.523 25 109 29.477 109 35 L109 85 C109 90.523 104.523 95 99 95 L29 95 C23.477 95 19 90.523 19 85 L19 35 C19 29.477 23.477 25 29 25 Z" class="cls-5"/>
+    <path d="M43.22 78.108 L84.014 78.108 L84.014 85.807 L70.127 85.807 L70.127 88.374 L44.088 88.374 C43.129 88.374 42.352 87.608 42.352 86.663 L42.352 79.819 Z" class="cls-6"/>
+    <polygon points="43.22,77.253 84.014,77.253 84.014,84.097 70.127,84.097 70.127,86.663 43.22,86.663" class="cls-7"/>
+    <path d="M47.56 78.964 L47.56 84.097 M51.9 78.964 L51.9 84.097 M56.239 78.964 L56.239 84.097 M60.579 78.964 L60.579 84.097 M64.919 78.964 L64.919 84.097 M73.598 78.964 L73.598 82.386 M77.938 78.964 L77.938 82.386" class="cls-8"/>
+    <path d="M26.729 34.48 L31.069 34.48 L31.069 82.386 L26.729 82.386 C25.291 82.386 24.125 81.237 24.125 79.819 L24.125 37.047 C24.125 35.629 25.291 34.48 26.729 34.48 Z" class="cls-9"/>
+    <polyline points="24.125,39.613 24.125,33.625 31.937,33.625" class="cls-10"/>
+    <path d="M26.295 47.312 L28.465 47.312 C28.944 47.312 29.333 47.695 29.333 48.168 L29.333 55.011 C29.333 55.484 28.944 55.867 28.465 55.867 L26.295 55.867 C25.816 55.867 25.427 55.484 25.427 55.011 L25.427 48.168 C25.427 47.695 25.816 47.312 26.295 47.312 Z" class="cls-11"/>
+    <path d="M26.295 59.288 L28.465 59.288 C28.944 59.288 29.333 59.671 29.333 60.144 L29.333 66.988 C29.333 67.46 28.944 67.843 28.465 67.843 L26.295 67.843 C25.816 67.843 25.427 67.46 25.427 66.988 L25.427 60.144 C25.427 59.671 25.816 59.288 26.295 59.288 Z" class="cls-11"/>
+    <path d="M38.88 37.902 L96.165 37.902 C100.959 37.902 104.845 41.732 104.845 46.457 L104.845 74.687 C104.845 79.411 100.959 83.241 96.165 83.241 L38.88 83.241 C34.087 83.241 30.201 79.411 30.201 74.687 L30.201 46.457 C30.201 41.732 34.087 37.902 38.88 37.902 Z" class="cls-12"/>
+    <path d="M37.144 35.336 L97.033 35.336 C101.347 35.336 104.845 38.783 104.845 43.035 L104.845 72.976 C104.845 77.228 101.347 80.675 97.033 80.675 L37.144 80.675 C32.83 80.675 29.333 77.228 29.333 72.976 L29.333 43.035 C29.333 38.783 32.83 35.336 37.144 35.336 Z" class="cls-13"/>
+    <path d="M38.012 37.902 L96.165 37.902 C99.521 37.902 102.241 40.583 102.241 43.89 L102.241 72.12 C102.241 75.427 99.521 78.108 96.165 78.108 L38.012 78.108 C34.657 78.108 31.937 75.427 31.937 72.12 L31.937 43.89 C31.937 40.583 34.657 37.902 38.012 37.902 Z" class="cls-14"/>
+    <path d="M38.88 38.758 L95.297 38.758 C98.653 38.758 101.373 41.439 101.373 44.746 L101.373 45.601 L32.805 45.601 L32.805 44.746 C32.805 41.439 35.525 38.758 38.88 38.758 Z" class="cls-15"/>
+    <ellipse cx="47.56" cy="58.433" rx="13.453" ry="13.259" class="cls-16"/>
+    <ellipse cx="47.56" cy="58.433" rx="10.589" ry="10.436" class="cls-17"/>
+    <g>
+      <path d="M47.56 55.011 C45.13 52.359 46.171 48.253 49.035 47.654 C51.813 47.056 54.851 49.365 55.458 51.162 C51.9 50.221 49.99 52.274 49.296 55.268 Z" class="cls-18"/>
+      <path d="M50.862 57.376 C52.67 54.278 56.954 53.986 58.417 56.485 C59.853 58.904 58.563 62.465 57.017 63.59 C56.825 59.963 54.254 58.808 51.15 59.082 Z" class="cls-18"/>
+      <path d="M49.6 61.201 C53.148 61.939 54.754 65.864 52.794 68.008 C50.904 70.101 47.069 69.993 45.506 68.891 C48.946 67.591 49.267 64.824 48.043 61.999 Z" class="cls-18"/>
+      <path d="M45.519 61.201 C45.904 64.755 42.612 67.473 39.938 66.298 C37.334 65.174 36.254 61.545 36.833 59.74 C39.151 62.563 41.92 62.008 44.268 59.988 Z" class="cls-18"/>
+      <path d="M44.258 57.376 C40.948 58.834 37.308 56.589 37.615 53.719 C37.895 50.931 41.063 48.797 42.984 48.782 C40.976 51.827 42.367 54.252 45.042 55.828 Z" class="cls-18"/>
+    </g>
+    <ellipse cx="47.56" cy="58.433" rx="3.906" ry="3.85" class="cls-19"/>
+    <path d="M65.787 44.746 L92.693 44.746 C95.09 44.746 97.033 46.661 97.033 49.023 L97.033 70.409 C97.033 72.772 95.09 74.687 92.693 74.687 L65.787 74.687 C63.39 74.687 61.447 72.772 61.447 70.409 L61.447 49.023 C61.447 46.661 63.39 44.746 65.787 44.746 Z" class="cls-20"/>
+    <g clip-path="url(#clip-path-1)">
+      <path d="M64.051 53.3 L94.429 53.3 M64.051 60.144 L94.429 60.144 M64.051 66.988 L94.429 66.988 M70.995 47.312 L70.995 72.976 M79.674 47.312 L79.674 72.976 M88.354 47.312 L88.354 72.976" class="cls-21"/>
+      <polygon points="65.787,66.132 70.995,61.855 75.334,64.421 80.542,52.445 84.882,60.144 89.222,55.011 92.693,49.879 92.693,72.12 65.787,72.12" class="cls-22"/>
+      <polyline points="65.787,66.132 70.995,61.855 75.334,64.421 80.542,52.445 84.882,60.144 89.222,55.011 92.693,49.879" class="cls-23"/>
+      <ellipse cx="92.693" cy="49.879" rx="1.909" ry="1.882" class="cls-24"/>
+    </g>
+    <line x1="64.051" y1="41.324" x2="77.07" y2="41.324" class="cls-25"/>
+  </g>
+</svg>

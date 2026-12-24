@@ -2,6 +2,11 @@
 
 All notable changes to Soplos Icons are documented in this file.
 
+## [1.0.1-4] - Not yet published
+
+### Added
+- Apps `nvtop`
+
 ## [1.0.1-3] - 2026-12-22
 
 ### Changed
