@@ -9,7 +9,7 @@ All notable changes to Soplos Icons are documented in this file.
 
 ### Changed
 - Improve telegram status icons
-- Change `document-properties` for better lightdm-gtk-greeter visibility
+- `document-properties`. `preferences-desktop-accessibility` for better lightdm-gtk-greeter visibility
 
 ## [1.0.1-3] - 2026-12-22
 
