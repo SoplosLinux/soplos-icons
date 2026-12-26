@@ -5,7 +5,7 @@ All notable changes to Soplos Icons are documented in this file.
 ## [1.0.1-4] - Not yet published
 
 ### Added
-- Apps `nvtop`
+- Apps `nvtop`, `org.xfce.PanelProfiles`, `org.xfce.ScreenSaver`,`org.xfce.xfdashboard`
 
 ### Changed
 - Improve telegram status icons
