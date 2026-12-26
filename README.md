@@ -48,7 +48,7 @@ On Soplos Linux and other Debian-based systems, the `soplos-icons` package
 installs the theme for every user in `/usr/share/icons/Soplos/`:
 
 ```bash
-sudo apt install ./soplos-icons_1.0.1-3_all.deb
+sudo apt install ./soplos-icons_1.0.1-4_all.deb
 ```
 
 It has no hard dependencies and recommends `tela-soplos-icons`, which APT installs

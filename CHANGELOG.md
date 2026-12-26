@@ -2,7 +2,7 @@
 
 All notable changes to Soplos Icons are documented in this file.
 
-## [1.0.1-4] - Not yet published
+## [1.0.1-4] - 2026-12-27
 
 ### Added
 - Apps `nvtop`, `org.xfce.PanelProfiles`, `org.xfce.ScreenSaver`,`org.xfce.xfdashboard`
