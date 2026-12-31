@@ -2,6 +2,12 @@
 
 All notable changes to Soplos Icons are documented in this file.
 
+## [1.0.1-5] - Not yet published
+
+### Changed
+- Actions `compass`
+
+
 ## [1.0.1-4] - 2026-12-27
 
 ### Added
