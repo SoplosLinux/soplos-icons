@@ -1,25 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
   <defs>
-    <linearGradient id="linear-gradient-1" x1="14.001" y1="18.281" x2="105.116" y2="115.192" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#ffd24c" />
-      <stop offset="1" stop-color="#e85318" />
+    <linearGradient id="linear-gradient-1" x1="14" y1="18" x2="105" y2="115" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c"/>
+      <stop offset="1" stop-color="#e85318"/>
     </linearGradient>
-    <linearGradient id="linear-gradient-2" x1="30.033" y1="35.168" x2="90.52" y2="99.503" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#ffd24c" />
-      <stop offset="1" stop-color="#e85318" />
+    <linearGradient id="linear-gradient-2" x1="30" y1="38" x2="91" y2="103" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd24c"/>
+      <stop offset="1" stop-color="#e85318"/>
     </linearGradient>
   </defs>
   <title>user-desktop-symbolic.svg</title>
   <g id="Layer_1">
-    
-    <ellipse cx="62.549" cy="63.925" rx="56.451" ry="53.075" fill="#181a1e" />
-    <ellipse cx="62.549" cy="63.925" rx="48.548" ry="45.644" fill="#262930" stroke="url(#linear-gradient-1)" stroke-width="5.5" />
-
-    
-    <circle cx="62.549" cy="46" r="14.5" fill="url(#linear-gradient-2)" />
-    <path d="M 34 94
-             C 34 76, 46.5 66, 62.549 66
-             C 78.598 66, 91.1 76, 91.1 94
-             Z" fill="url(#linear-gradient-2)" />
+    <ellipse cx="62.549" cy="63.925" rx="56.451" ry="53.075" fill="#181a1e"/>
+    <ellipse cx="62.549" cy="63.925" rx="48.548" ry="45.644" fill="#262930" stroke="url(#linear-gradient-1)" stroke-width="5.5"/>
+    <path d="M37 35 L88 35 C92.418 35 96 38.582 96 43 L96 73 C96 77.418 92.418 81 88 81 L37 81 C32.582 81 29 77.418 29 73 L29 43 C29 38.582 32.582 35 37 35 Z" fill="#181a1e" stroke="url(#linear-gradient-2)" stroke-width="4.5" stroke-linejoin="round"/>
+    <polygon points="52,81 47,97 78,97 73,81" fill="#181a1e" stroke="url(#linear-gradient-2)" stroke-width="4.5" stroke-linejoin="round"/>
+    <line x1="41" y1="97" x2="84" y2="97" fill="#000000" stroke="url(#linear-gradient-2)" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M40 39 L85 39 C87.209 39 89 40.791 89 43 L89 67 C89 69.209 87.209 71 85 71 L40 71 C37.791 71 36 69.209 36 67 L36 43 C36 40.791 37.791 39 40 39 Z" fill="#181a1e"/>
+    <path d="M43 47 L52 47 C53.105 47 54 47.895 54 49 L54 55 C54 56.105 53.105 57 52 57 L43 57 C41.895 57 41 56.105 41 55 L41 49 C41 47.895 41.895 47 43 47 Z" fill="url(#linear-gradient-2)"/>
+    <path d="M60 47 L69 47 C70.105 47 71 47.895 71 49 L71 55 C71 56.105 70.105 57 69 57 L60 57 C58.895 57 58 56.105 58 55 L58 49 C58 47.895 58.895 47 60 47 Z" fill="url(#linear-gradient-2)"/>
+    <path d="M43 61 L52 61 C53.105 61 54 61.895 54 63 L54 67 C54 68.105 53.105 69 52 69 L43 69 C41.895 69 41 68.105 41 67 L41 63 C41 61.895 41.895 61 43 61 Z" fill="#ffd24c"/>
+    <path d="M60 61 L82 61 C83.105 61 84 61.895 84 63 L84 67 C84 68.105 83.105 69 82 69 L60 69 C58.895 69 58 68.105 58 67 L58 63 C58 61.895 58.895 61 60 61 Z" fill="url(#linear-gradient-2)"/>
   </g>
 </svg>

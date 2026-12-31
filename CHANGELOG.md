@@ -6,6 +6,7 @@ All notable changes to Soplos Icons are documented in this file.
 
 ### Changed
 - Actions `compass`
+- Categories `user-desktop-symbolic`
 
 
 ## [1.0.1-4] - 2026-12-27
