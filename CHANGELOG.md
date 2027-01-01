@@ -4,6 +4,9 @@ All notable changes to Soplos Icons are documented in this file.
 
 ## [1.0.1-5] - Not yet published
 
+### Added
+- Apps `mailcraft`
+
 ### Changed
 - Actions `compass`
 - Categories `user-desktop-symbolic`
