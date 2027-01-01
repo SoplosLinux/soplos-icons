@@ -2,7 +2,7 @@
 
 All notable changes to Soplos Icons are documented in this file.
 
-## [1.0.1-5] - Not yet published
+## [1.0.1-5] - 2027-01-01
 
 ### Added
 - Apps `mailcraft`,`gridcraft`,`pdfcraft`,`photocraft`,`vectorcraft`,`wordcraft`
