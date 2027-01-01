@@ -5,7 +5,7 @@ All notable changes to Soplos Icons are documented in this file.
 ## [1.0.1-5] - Not yet published
 
 ### Added
-- Apps `mailcraft`
+- Apps `mailcraft`,`gridcraft`,`pdfcraft`,`photocraft`,`vectorcraft`,`wordcraft`
 
 ### Changed
 - Actions `compass`

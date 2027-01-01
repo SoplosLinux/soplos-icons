@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    
+    <linearGradient id="soplos-gradient" x1="20" y1="18" x2="108" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffb03a" />
+      <stop offset="0.45" stop-color="#f57c00" />
+      <stop offset="1" stop-color="#e64a19" />
+    </linearGradient>
+    
+    <linearGradient id="board-gradient" x1="64" y1="18" x2="64" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#42464d" />
+      <stop offset="1" stop-color="#2a2d33" />
+    </linearGradient>
+    
+    <filter id="drop-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+  <title>vectorcraft.svg</title>
+
+  <g id="vectorcraft-icon" filter="url(#drop-shadow)">
+    
+    <rect x="18" y="18" width="92" height="92" rx="18" fill="url(#board-gradient)" stroke="#212326" stroke-width="2" />
+    <rect x="26" y="26" width="76" height="76" rx="12" fill="#1e2024" stroke="#3c4047" stroke-width="1.5" />
+
+    
+    <path d="M 34 86 C 34 46, 54 34, 64 34 C 74 34, 94 46, 94 86" fill="none" stroke="#4a4e56" stroke-width="2.5" stroke-dasharray="5 4" />
+
+    
+    <path d="M 34 86 C 34 48, 52 36, 64 36 C 76 36, 94 48, 94 86" fill="none" stroke="url(#soplos-gradient)" stroke-width="6.5" stroke-linecap="round" />
+
+    
+    <line x1="34" y1="86" x2="34" y2="54" stroke="#ffb03a" stroke-width="2.2" stroke-linecap="round" />
+    <line x1="94" y1="86" x2="94" y2="54" stroke="#ffb03a" stroke-width="2.2" stroke-linecap="round" />
+
+    
+    <path d="M 64 26 L 78 66 L 70 76 L 64 98 L 58 76 L 50 66 Z" fill="#36393f" stroke="#212326" stroke-width="2.2" stroke-linejoin="round" />
+    <path d="M 64 26 L 78 66 L 70 76 L 64 98 Z" fill="url(#soplos-gradient)" opacity="0.92" />
+    <circle cx="64" cy="64" r="6" fill="#1e2024" stroke="#ffffff" stroke-width="2" />
+
+    
+    <rect x="28" y="80" width="12" height="12" rx="2.5" fill="#2a2d33" stroke="#ffb03a" stroke-width="2.5" />
+    <rect x="88" y="80" width="12" height="12" rx="2.5" fill="#2a2d33" stroke="#ffb03a" stroke-width="2.5" />
+    <circle cx="34" cy="54" r="3.5" fill="#ffffff" />
+    <circle cx="94" cy="54" r="3.5" fill="#ffffff" />
+
+    
+    <g transform="translate(99, 25)">
+      <path d="M 0 -7 C 0 -1, 1 0, 7 0 C 1 0, 0 1, 0 7 C 0 1, -1 0, -7 0 C -1 0, 0 -1, 0 -7 Z" fill="#ffb03a" />
+      <circle cx="0" cy="0" r="1.4" fill="#ffffff" />
+    </g>
+  </g>
+</svg>

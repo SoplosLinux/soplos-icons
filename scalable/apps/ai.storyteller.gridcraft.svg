@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    
+    <linearGradient id="soplos-gradient" x1="18" y1="16" x2="110" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffb03a" />
+      <stop offset="0.45" stop-color="#f57c00" />
+      <stop offset="1" stop-color="#e64a19" />
+    </linearGradient>
+    
+    <linearGradient id="sheet-gradient" x1="64" y1="14" x2="64" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3c424b" />
+      <stop offset="1" stop-color="#272b32" />
+    </linearGradient>
+  </defs>
+  <title>gridcraft.svg</title>
+
+  <g id="gridcraft-icon">
+    
+    <rect x="16" y="16" width="96" height="96" rx="14" fill="url(#sheet-gradient)" stroke="#1a1c20" stroke-width="3.5" stroke-linejoin="round" />
+
+    
+    <path d="M 16 30 C 16 22.3 22.3 16 30 16 H 98 C 105.7 16 112 22.3 112 30 V 38 H 16 Z" fill="#202328" />
+    <line x1="18" y1="38" x2="110" y2="38" stroke="#1a1c20" stroke-width="2.5" />
+
+    
+    <rect x="26" y="23" width="38" height="8" rx="4" fill="url(#soplos-gradient)" />
+    <circle cx="96" cy="27" r="3.5" fill="#ffb03a" />
+
+    
+    
+    <rect x="24" y="46" width="24" height="16" rx="3" fill="#1e2024" stroke="#4a4e56" stroke-width="1.8" />
+    <rect x="52" y="46" width="24" height="16" rx="3" fill="#1e2024" stroke="#4a4e56" stroke-width="1.8" />
+    <rect x="80" y="46" width="24" height="16" rx="3" fill="#1e2024" stroke="#4a4e56" stroke-width="1.8" />
+
+    
+    <rect x="24" y="66" width="24" height="16" rx="3" fill="#1e2024" stroke="#4a4e56" stroke-width="1.8" />
+    
+    <rect x="52" y="66" width="24" height="16" rx="3" fill="url(#soplos-gradient)" stroke="#1a1c20" stroke-width="2" />
+    <rect x="80" y="66" width="24" height="16" rx="3" fill="#1e2024" stroke="#4a4e56" stroke-width="1.8" />
+
+    
+    <rect x="24" y="86" width="24" height="16" rx="3" fill="#1e2024" stroke="#4a4e56" stroke-width="1.8" />
+    <rect x="52" y="86" width="24" height="16" rx="3" fill="#1e2024" stroke="#4a4e56" stroke-width="1.8" />
+    <rect x="80" y="86" width="24" height="16" rx="3" fill="#1e2024" stroke="#4a4e56" stroke-width="1.8" />
+
+    
+    <rect x="29" y="51.5" width="14" height="5" rx="2" fill="#7a808a" />
+    <rect x="57" y="51.5" width="14" height="5" rx="2" fill="#7a808a" />
+    <rect x="85" y="51.5" width="14" height="5" rx="2" fill="#7a808a" />
+
+    <rect x="29" y="71.5" width="14" height="5" rx="2" fill="#5c616a" />
+    <rect x="85" y="71.5" width="14" height="5" rx="2" fill="#f09436" />
+
+    <rect x="29" y="91.5" width="14" height="5" rx="2" fill="#5c616a" />
+    <rect x="57" y="91.5" width="14" height="5" rx="2" fill="#f09436" />
+    <rect x="85" y="91.5" width="14" height="5" rx="2" fill="#ffb03a" />
+
+    
+    <rect x="74" y="74" width="38" height="36" rx="7" fill="#202328" stroke="#1a1c20" stroke-width="2.5" />
+    <rect x="81" y="93" width="6" height="11" rx="2" fill="#f57c00" />
+    <rect x="90" y="86" width="6" height="18" rx="2" fill="#ffb03a" />
+    <rect x="99" y="80" width="6" height="24" rx="2" fill="url(#soplos-gradient)" />
+
+    
+    <g transform="translate(106, 20)">
+      <path d="M 0 -7 C 0 -1.5, 1.5 0, 7 0 C 1.5 0, 0 1.5, 0 7 C 0 1.5, -1.5 0, -7 0 C -1.5 0, 0 -1.5, 0 -7 Z" fill="#ffb03a" />
+      <circle cx="0" cy="0" r="1.4" fill="#ffffff" />
+    </g>
+  </g>
+</svg>

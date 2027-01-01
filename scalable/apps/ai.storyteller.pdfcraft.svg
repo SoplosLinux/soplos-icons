@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    
+    <linearGradient id="soplos-gradient" x1="20" y1="14" x2="112" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffb03a" />
+      <stop offset="0.45" stop-color="#f57c00" />
+      <stop offset="1" stop-color="#e64a19" />
+    </linearGradient>
+    
+    <linearGradient id="doc-gradient" x1="64" y1="14" x2="64" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3c424b" />
+      <stop offset="1" stop-color="#272b32" />
+    </linearGradient>
+    
+    <linearGradient id="back-page" x1="64" y1="12" x2="64" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4e5560" />
+      <stop offset="1" stop-color="#323740" />
+    </linearGradient>
+  </defs>
+  <title>pdfcraft.svg</title>
+
+  <g id="pdfcraft-icon">
+    
+    <path d="M 34 12 H 76 L 96 32 V 96 C 96 101.5 91.5 106 86 106 H 34 C 28.5 106 24 101.5 24 96 V 22 C 24 16.5 28.5 12 34 12 Z" fill="url(#back-page)" stroke="#1a1c20" stroke-width="3" stroke-linejoin="round" />
+
+    
+    <path d="M 24 20 H 68 L 88 40 V 104 C 88 109.5 83.5 114 78 114 H 24 C 18.5 114 14 109.5 14 104 V 30 C 14 24.5 18.5 20 24 20 Z" fill="url(#doc-gradient)" stroke="#1a1c20" stroke-width="3.5" stroke-linejoin="round" />
+
+    
+    <path d="M 68 20 V 33 C 68 37.4 71.6 41 76 41 H 88 Z" fill="#555c67" stroke="#1a1c20" stroke-width="2.8" stroke-linejoin="round" />
+
+    
+    <rect x="24" y="34" width="32" height="5.5" rx="2.75" fill="#8b929d" />
+    <rect x="24" y="46" width="46" height="5" rx="2.5" fill="#5b616b" />
+    <rect x="24" y="56" width="40" height="5" rx="2.5" fill="#5b616b" />
+    <rect x="24" y="66" width="30" height="5" rx="2.5" fill="#5b616b" />
+
+    
+    <rect x="22" y="80" width="46" height="23" rx="6" fill="url(#soplos-gradient)" stroke="#1a1c20" stroke-width="2.5" />
+    
+    <g fill="#181a1e">
+      
+      <path d="M 29 97 V 85.5 H 34.5 C 37.4 85.5 39 87 39 89.3 C 39 91.6 37.4 93.1 34.5 93.1 H 32.3 V 97 Z M 32.3 90.6 H 34.3 C 35.6 90.6 36.2 90.1 36.2 89.3 C 36.2 88.5 35.6 88 34.3 88 H 32.3 Z" />
+      
+      <path d="M 41.5 97 V 85.5 H 46.2 C 49.9 85.5 52 87.6 52 91.25 C 52 94.9 49.9 97 46.2 97 Z M 44.8 94.4 H 46 C 47.9 94.4 48.9 93.3 48.9 91.25 C 48.9 89.2 47.9 88.1 46 88.1 H 44.8 Z" />
+      
+      <path d="M 54.5 97 V 85.5 H 62.5 V 88.1 H 57.8 V 90.1 H 61.8 V 92.6 H 57.8 V 97 Z" />
+    </g>
+
+    
+    <g transform="translate(92, 84) rotate(38)">
+      <rect x="-6.5" y="-26" width="13" height="36" rx="3" fill="url(#soplos-gradient)" stroke="#1a1c20" stroke-width="2.6" />
+      <rect x="-6.5" y="-26" width="13" height="8" rx="2.5" fill="#555c67" stroke="#1a1c20" stroke-width="2.2" />
+      <path d="M -6.5 10 L 0 23 L 6.5 10 Z" fill="#ffd24c" stroke="#1a1c20" stroke-width="2.4" stroke-linejoin="round" />
+      <circle cx="0" cy="18.5" r="2" fill="#1a1c20" />
+    </g>
+
+    
+    <g transform="translate(105, 22)">
+      <path d="M 0 -7 C 0 -1.5, 1.5 0, 7 0 C 1.5 0, 0 1.5, 0 7 C 0 1.5, -1.5 0, -7 0 C -1.5 0, 0 -1.5, 0 -7 Z" fill="#ffb03a" />
+      <circle cx="0" cy="0" r="1.4" fill="#ffffff" />
+    </g>
+  </g>
+</svg>
