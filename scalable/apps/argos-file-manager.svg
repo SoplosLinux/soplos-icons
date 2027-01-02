@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="clip-path-1">
+      <path d="M-32.958 94.843 L157.542 94.843 L157.542 128 L-32.958 128 Z"/>
+    </clipPath>
+    <filter id="filter-1" filterUnits="userSpaceOnUse" x="-3.928" y="95.03" width="118.038" height="16.613" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="1.171" color-interpolation-filters="linearRGB"/></filter>
+    <linearGradient id="linear-gradient-1" x1="8.241" y1="15.011" x2="8.241" y2="42.561" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc400"/>
+      <stop offset="0.52" stop-color="#ffae00"/>
+      <stop offset="1" stop-color="#ed7900"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="10.338" y1="17.152" x2="10.338" y2="35.487" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffdf35"/>
+      <stop offset="1" stop-color="#ff9b00"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="53.57" y1="17.804" x2="53.57" y2="25.621" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#aeb8bf"/>
+      <stop offset="0.48" stop-color="#65717a"/>
+      <stop offset="1" stop-color="#8d989f"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="64.251" y1="32.881" x2="64.251" y2="111.34" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#434c57"/>
+      <stop offset="0.5" stop-color="#2b313a"/>
+      <stop offset="1" stop-color="#1a1e24"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-5" x1="113.426" y1="39.675" x2="113.426" y2="44.515" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#aeb8bf"/>
+      <stop offset="0.48" stop-color="#65717a"/>
+      <stop offset="1" stop-color="#8d989f"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-6" x1="42.148" y1="109.758" x2="42.148" y2="116.366" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#aeb8bf"/>
+      <stop offset="0.48" stop-color="#65717a"/>
+      <stop offset="1" stop-color="#8d989f"/>
+    </linearGradient>
+    <filter id="filter-2" filterUnits="userSpaceOnUse" x="10.283" y="46.021" width="108.348" height="60.488" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.074"/><feOffset dx="0" dy="0.928" result="shadow"/><feFlood flood-color="#ff7b00" flood-opacity="0.35"/><feComposite in2="shadow" operator="in" result="paint"/><feMerge><feMergeNode in="paint"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="linear-gradient-7" x1="64.457" y1="52.171" x2="64.457" y2="100.359" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffbe1a"/>
+      <stop offset="0.55" stop-color="#ff9900"/>
+      <stop offset="1" stop-color="#e85d04"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-8" x1="64.457" y1="58.36" x2="64.457" y2="94.17" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd23f"/>
+      <stop offset="0.55" stop-color="#ffa70f"/>
+      <stop offset="1" stop-color="#eb7805"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-9" x1="64.457" y1="69.081" x2="64.457" y2="83.449" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd6b8"/>
+      <stop offset="1" stop-color="#f39e74"/>
+    </linearGradient>
+  </defs>
+  <title>Argos — icono vectorial</title>
+  <g id="Layer_1">
+    <g clip-path="url(#clip-path-1)">
+      <g filter="url(#filter-1)">
+        <ellipse cx="55.091" cy="103.336" rx="53.505" ry="2.792" fill="#000000" opacity="0.28"/>
+      </g>
+    </g>
+    <path d="M8.241 42.561 L8.241 22.271 C8.241 18.176 11.523 15.011 15.533 15.011 L44.883 15.011 C47.891 15.011 50.534 16.221 52.631 18.455 L57.643 24.132 C59.102 25.715 61.016 26.553 63.113 26.553 L116.252 26.553 C119.807 26.553 122.724 29.53 122.724 33.16 L122.724 42.561 Z" fill="url(#linear-gradient-1)" stroke="#d87900" stroke-width="1.074" stroke-linejoin="round"/>
+    <path d="M10.338 22.271 C10.338 19.293 12.616 17.152 15.533 17.152 L44.153 17.152 C46.615 17.152 48.528 17.989 50.351 19.945 L55.183 25.25 C57.278 27.576 59.831 28.692 63.113 28.692 L115.888 28.692 C118.531 28.692 120.627 30.833 120.627 33.532 L120.627 35.487 L10.338 35.487 Z" fill="url(#linear-gradient-2)" opacity="0.8"/>
+    <path d="M55.16 17.804 L112.583 17.804 C115.682 17.804 117.961 20.13 117.961 23.295 L117.961 25.621 L63.727 25.621 C61.449 25.621 59.443 24.784 57.894 22.922 L53.792 18.455 C53.155 17.804 53.975 17.804 55.16 17.804 Z" fill="url(#linear-gradient-3)" stroke="#657078" stroke-width="0.879"/>
+    <path d="M59.443 19.013 L112.127 19.013 C114.224 19.013 115.865 20.596 115.865 22.736 L115.865 23.481 L64.366 23.481 C62.725 23.481 61.449 22.829 60.264 21.619 L57.894 19.013 Z" fill="#cbd1d5" opacity="0.55"/>
+    <path d="M1.132 50.007 C1.132 46.097 4.231 42.746 8.059 42.746 L48.438 42.746 C50.807 42.746 53.086 41.816 54.727 39.955 L58.647 35.86 C60.378 33.812 62.839 32.881 65.391 32.881 L119.989 32.881 C124.182 32.881 127.372 36.325 127.372 40.606 L119.807 104.081 C119.351 108.268 116.069 111.34 112.059 111.34 L15.351 111.34 C11.523 111.34 8.241 108.548 7.603 104.639 Z" fill="url(#linear-gradient-4)" stroke="#38414c" stroke-width="1.221" stroke-linejoin="round"/>
+    <path d="M3.228 50.192 C3.228 47.401 5.324 45.073 8.241 45.073 L48.893 45.073 C51.992 45.073 54.727 43.77 56.823 41.443 L60.378 37.628 C61.655 36.138 63.477 35.301 65.391 35.301 L119.807 35.301 C123.088 35.301 125.458 38 125.458 41.258 L125.002 45.445 C124.638 42.654 122.45 40.606 119.624 40.606 L64.753 40.606 C62.474 40.606 60.378 41.443 58.828 43.119 L54.909 47.401 C52.995 49.355 50.534 50.565 47.8 50.565 L8.241 50.565 C5.963 50.565 4.048 51.868 3.228 53.822 Z" fill="#566170" opacity="0.55"/>
+    <path d="M115.797 39.675 L121.448 39.675 C122.076 39.675 122.678 39.93 123.123 40.383 C123.567 40.838 123.817 41.453 123.817 42.095 L123.817 42.095 C123.817 42.736 123.567 43.352 123.123 43.806 C122.678 44.259 122.076 44.515 121.448 44.515 L115.797 44.515 C115.168 44.515 114.565 44.259 114.12 43.806 C113.676 43.352 113.426 42.736 113.426 42.095 L113.426 42.095 C113.426 41.453 113.676 40.838 114.12 40.383 C114.565 39.93 115.168 39.675 115.797 39.675 Z" fill="url(#linear-gradient-5)" stroke="#4a4c52" stroke-width="0.683"/>
+    <path d="M116.343 40.513 L121.356 40.513 C122.111 40.513 122.724 41.138 122.724 41.909 L122.724 41.909 C122.724 42.68 122.111 43.305 121.356 43.305 L116.343 43.305 C115.588 43.305 114.976 42.68 114.976 41.909 L114.976 41.909 C114.976 41.138 115.588 40.513 116.343 40.513 Z" fill="#d5dce0" opacity="0.45"/>
+    <path d="M42.148 116.366 L42.148 113.388 C42.148 111.34 43.789 109.758 45.703 109.758 L82.163 109.758 C84.168 109.758 85.717 111.34 85.717 113.388 L85.717 116.366 Z" fill="url(#linear-gradient-6)" stroke="#4a4c52" stroke-width="0.879"/>
+    <path d="M44.609 112.736 C44.609 111.527 45.52 110.689 46.706 110.689 L81.524 110.689 C82.709 110.689 83.53 111.527 83.53 112.736" fill="none" stroke="#cbd2d6" stroke-width="0.683" opacity="0.65"/>
+    <g filter="url(#filter-2)">
+      <g>
+        <path d="M16.615 76.265 C17.157 75.049 18.347 74.055 19.646 73.17 C32.202 58.913 48.654 52.171 64.457 52.171 C80.26 52.171 96.712 58.913 109.268 73.17 C110.566 74.055 111.757 75.049 112.298 76.265 C112.623 76.928 112.515 77.702 111.974 78.365 C110.675 79.581 109.484 80.686 108.293 81.791 C95.738 94.833 79.827 100.359 64.457 100.359 C49.087 100.359 33.176 94.833 20.62 81.791 C19.43 80.686 18.239 79.581 16.94 78.365 C16.399 77.702 16.291 76.928 16.615 76.265 Z" fill="url(#linear-gradient-7)"/>
+        <path d="M22.677 76.597 C34.258 62.56 49.087 56.592 64.457 56.592 C79.827 56.592 94.655 62.56 106.237 76.597 C94.655 89.97 79.827 95.938 64.457 95.938 C49.087 95.938 34.258 89.97 22.677 76.597 Z" fill="#1e2228"/>
+        <ellipse cx="64.457" cy="76.265" rx="17.535" ry="17.905" fill="url(#linear-gradient-8)"/>
+        <polygon points="64.457,56.592 59.586,69.413 69.328,69.413" fill="#1e2228"/>
+        <polygon points="64.457,95.938 59.586,83.117 69.328,83.117" fill="#1e2228"/>
+        <polygon points="45.19,76.265 57.746,71.291 57.746,81.238" fill="#1e2228"/>
+        <polygon points="83.723,76.265 71.168,71.291 71.168,81.238" fill="#1e2228"/>
+        <ellipse cx="64.457" cy="76.265" rx="8.551" ry="8.731" fill="#1e2228"/>
+        <ellipse cx="64.457" cy="76.265" rx="5.953" ry="6.079" fill="none" stroke="url(#linear-gradient-9)" stroke-width="2.436"/>
+        <ellipse cx="64.457" cy="76.265" rx="3.68" ry="3.758" fill="#1e2228"/>
+      </g>
+    </g>
+  </g>
+</svg>

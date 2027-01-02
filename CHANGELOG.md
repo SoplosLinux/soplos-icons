@@ -2,6 +2,12 @@
 
 All notable changes to Soplos Icons are documented in this file.
 
+
+## [1.0.1-6] - Not yet published
+### Added
+- Apps `argos-file-manager`
+
+
 ## [1.0.1-5] - 2027-01-01
 
 ### Added
